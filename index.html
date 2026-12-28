@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0c101d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="CodeDeck">
+<link rel="manifest" href="./manifest.json">
+<link rel="apple-touch-icon" href="./icons/icon-192.svg">
+<link rel="stylesheet" href="./style.css">
+<title>CodeDeck — 7言語学習アプリ</title>
+</head>
+<body>
+<div class="app">
+  <header>
+    <h1>CodeDeck <span style="font-size:14px;color:var(--muted);font-weight:600;">7言語マスター</span></h1>
+    <div class="stats">
+      <button class="install-btn" id="install-btn" type="button">📲 インストール</button>
+      <div class="pill">⚡ XP: <span id="xp">0</span></div>
+      <div class="pill">🔥 連続正解: <span id="streak">0</span></div>
+      <div class="pill warn">🔁 要復習: <span id="mistake-count">0</span>問</div>
+    </div>
+  </header>
+
+  <div class="ios-tip" id="ios-tip">
+    iPhone / iPad の Safari では、共有ボタン（□↑）→「ホーム画面に追加」からアプリとしてインストールできます。
+  </div>
+
+  <div class="mode-bar">
+    <button class="mode-btn active" id="mode-quiz" type="button" onclick="setMode('quiz')">📝 クイズ</button>
+    <button class="mode-btn review" id="mode-review" type="button" onclick="setMode('review')">🔁 復習モード (<span id="review-badge">0</span>)</button>
+    <button class="mode-btn" id="mode-guide" type="button" onclick="setMode('guide')">📘 解説カード</button>
+  </div>
+
+  <div class="lang-bar" id="lang-bar"></div>
+  <div class="card" id="main-card"></div>
+  <div class="progress-grid" id="progress-grid"></div>
+</div>
+<script src="./script.js"></script>
+</body>
+</html>
