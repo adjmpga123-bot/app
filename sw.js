@@ -1,4 +1,4 @@
-const CACHE_NAME = "codedeck-v8";
+const CACHE_NAME = "codedeck-v10";
 const ASSETS = [
   "./",
   "./index.html",
