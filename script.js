@@ -132,6 +132,19 @@ function normalizeExternalQuestion(raw) {
   return null;
 }
 
+function showLoadError(msg) {
+  console.error("[CodeDeck]", msg);
+  let el = document.getElementById("load-error-banner");
+  if (!el) {
+    el = document.createElement("div");
+    el.id = "load-error-banner";
+    el.style.cssText = "margin:12px 0;padding:10px 12px;border-radius:10px;background:rgba(239,68,68,.18);color:#fecaca;font-size:12px;";
+    const grid = document.getElementById("progress-grid");
+    if (grid && grid.parentNode) grid.parentNode.insertBefore(el, grid);
+  }
+  el.textContent = msg;
+}
+
 async function loadExternalLessons() {
   const uniqueUrls = [...new Set(Object.values(EXTERNAL_SOURCES))];
   const cache = new Map();
@@ -140,12 +153,19 @@ async function loadExternalLessons() {
     uniqueUrls.map(async (url) => {
       try {
         const res = await fetch(`${url}?v=${Date.now()}`, { cache: "no-store" });
-        if (!res.ok) return;
-        const data = await res.json();
-        if (Array.isArray(data)) {
-          cache.set(url, data.map(normalizeExternalQuestion).filter(Boolean));
+        if (!res.ok) {
+          showLoadError(`JSON読み込み失敗 (${res.status}): ${url}`);
+          return;
         }
-      } catch (_) {}
+        const data = await res.json();
+        if (!Array.isArray(data)) {
+          showLoadError(`JSON形式エラー (配列ではありません): ${url}`);
+          return;
+        }
+        cache.set(url, data.map(normalizeExternalQuestion).filter(Boolean));
+      } catch (err) {
+        showLoadError(`JSON通信/構文エラー: ${url} (${err.message})`);
+      }
     })
   );
 
