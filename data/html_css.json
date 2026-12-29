@@ -1,402 +1,3506 @@
-[
-  {
-    "id": 1,
-    "level": "basic",
-    "question": "HTML5で文書がHTML5であることを宣言する記述はどれ？",
-    "options": ["<!DOCTYPE html>", "<html5>", "<meta charset=\"html5\">", "<?xml version=\"1.0\"?>"],
-    "answer": 0,
-    "explanation": "HTML5の文書型宣言は <!DOCTYPE html> です。"
-  },
-  {
-    "id": 2,
-    "level": "basic",
-    "question": "HTMLで最も大きな見出しを表すタグはどれ？",
-    "options": ["<head>", "<h1>", "<header>", "<h6>"],
-    "answer": 1,
-    "explanation": "見出しタグは h1〜h6 まであり、h1 が最も重要で大きな見出しを表します。"
-  },
-  {
-    "id": 3,
-    "level": "basic",
-    "question": "段落を表すHTMLタグはどれ？",
-    "options": ["<br>", "<p>", "<div>", "<span>"],
-    "answer": 1,
-    "explanation": "<p> は段落（paragraph）を表す要素です。"
-  },
-  {
-    "id": 4,
-    "level": "basic",
-    "question": "ハイパーリンクを作成するタグはどれ？",
-    "options": ["<link>", "<a>", "<href>", "<url>"],
-    "answer": 1,
-    "explanation": "リンクは <a> タグと href 属性を使って作成します。"
-  },
-  {
-    "id": 5,
-    "level": "basic",
-    "question": "画像を表示するために必須となる属性の組み合わせはどれ？",
-    "options": ["href と title", "src と alt", "url と name", "link と rel"],
-    "answer": 1,
-    "explanation": "<img> では画像パスの src と代替テキストの alt を指定するのが基本です。"
-  },
-  {
-    "id": 6,
-    "level": "basic",
-    "question": "順序なしリスト（箇条書き）を作るタグはどれ？",
-    "options": ["<ol>", "<ul>", "<li>", "<dl>"],
-    "answer": 1,
-    "explanation": "<ul> は順序なしリスト、その中の各項目は <li> で表します。"
-  },
-  {
-    "id": 7,
-    "level": "basic",
-    "question": "番号付きリストを作るタグはどれ？",
-    "options": ["<ul>", "<ol>", "<menu>", "<list>"],
-    "answer": 1,
-    "explanation": "<ol> は順序あり（番号付き）リストを表します。"
-  },
-  {
-    "id": 8,
-    "level": "basic",
-    "question": "HTMLで改行を入れるための空要素はどれ？",
-    "options": ["<hr>", "<br>", "<lb>", "<newline>"],
-    "answer": 1,
-    "explanation": "<br> はテキスト内の改行を表します。<hr> は区切り線です。"
-  },
-  {
-    "id": 9,
-    "level": "basic",
-    "question": "外部CSSファイルをHTMLに読み込む正しい記述はどれ？",
-    "options": ["<style src=\"style.css\">", "<link rel=\"stylesheet\" href=\"style.css\">", "<script href=\"style.css\">", "<css file=\"style.css\">"],
-    "answer": 1,
-    "explanation": "外部スタイルシートは <link rel=\"stylesheet\" href=\"style.css\"> で読み込みます。"
-  },
-  {
-    "id": 10,
-    "level": "basic",
-    "question": "文字コードをUTF-8に指定するmetaタグはどれ？",
-    "options": ["<meta encoding=\"utf-8\">", "<meta charset=\"UTF-8\">", "<meta lang=\"utf-8\">", "<meta type=\"utf-8\">"],
-    "answer": 1,
-    "explanation": "<meta charset=\"UTF-8\"> で文字エンコーディングを指定します。"
-  },
-  {
-    "id": 11,
-    "level": "basic",
-    "question": "HTMLコメントの正しい書き方はどれ？",
-    "options": ["// コメント", "/* コメント */", "<!-- コメント -->", "# コメント"],
-    "answer": 2,
-    "explanation": "HTMLのコメントは <!-- と --> で囲みます。"
-  },
-  {
-    "id": 12,
-    "level": "basic",
-    "question": "CSSコメントの正しい書き方はどれ？",
-    "options": ["<!-- コメント -->", "// コメント", "/* コメント */", "' コメント"],
-    "answer": 2,
-    "explanation": "CSSのコメントは /* と */ で囲みます。"
-  },
-  {
-    "id": 13,
-    "level": "basic",
-    "question": "CSSでクラス名「card」を指定するセレクタはどれ？",
-    "options": ["#card", ".card", "*card", "@card"],
-    "answer": 1,
-    "explanation": "クラスセレクタはドット（.）を先頭に付けます。# はIDセレクタです。"
-  },
-  {
-    "id": 14,
-    "level": "basic",
-    "question": "CSSでID「header」を指定するセレクタはどれ？",
-    "options": [".header", "#header", "$header", ":header"],
-    "answer": 1,
-    "explanation": "IDセレクタはシャープ（#）を先頭に付けます。"
-  },
-  {
-    "id": 15,
-    "level": "basic",
-    "question": "文字色を変更するCSSプロパティはどれ？",
-    "options": ["font-color", "text-color", "color", "foreground"],
-    "answer": 2,
-    "explanation": "文字色は color プロパティで指定します。"
-  },
-  {
-    "id": 16,
-    "level": "basic",
-    "question": "背景色を指定するCSSプロパティはどれ？",
-    "options": ["bg-color", "background-color", "surface-color", "fill"],
-    "answer": 1,
-    "explanation": "背景色は background-color（または background）で指定します。"
-  },
-  {
-    "id": 17,
-    "level": "basic",
-    "question": "要素の「内側」の余白を指定するプロパティはどれ？",
-    "options": ["margin", "padding", "gap", "inset"],
-    "answer": 1,
-    "explanation": "padding は枠線（border）の内側の余白、margin は外側の余白です。"
-  },
-  {
-    "id": 18,
-    "level": "basic",
-    "question": "要素の「外側」の余白を指定するプロパティはどれ？",
-    "options": ["padding", "margin", "outline", "spacing"],
-    "answer": 1,
-    "explanation": "margin は要素の外側の余白を指定します。"
-  },
-  {
-    "id": 19,
-    "level": "basic",
-    "question": "文字サイズを指定するCSSプロパティはどれ？",
-    "options": ["text-size", "font-size", "size", "type-scale"],
-    "answer": 1,
-    "explanation": "フォントサイズは font-size プロパティで指定します。"
-  },
-  {
-    "id": 20,
-    "level": "basic",
-    "question": "文字を太字にするCSSプロパティと値の組み合わせはどれ？",
-    "options": ["font-style: bold;", "font-weight: bold;", "text-weight: 700;", "font-bold: true;"],
-    "answer": 1,
-    "explanation": "太さは font-weight で指定します。bold は 700 相当です。"
-  },
-  {
-    "id": 21,
-    "level": "basic",
-    "question": "リンクを新しいタブで開くために<a>タグに付ける属性はどれ？",
-    "options": ["window=\"new\"", "target=\"_blank\"", "open=\"tab\"", "rel=\"new\""],
-    "answer": 1,
-    "explanation": "target=\"_blank\" を指定すると新しいタブ/ウィンドウで開きます。"
-  },
-  {
-    "id": 22,
-    "level": "basic",
-    "question": "ページ内のナビゲーションリンク群を表すセマンティック要素はどれ？",
-    "options": ["<menu>", "<nav>", "<aside>", "<section>"],
-    "answer": 1,
-    "explanation": "<nav> は主要なナビゲーションブロックを表すセマンティック要素です。"
-  },
-  {
-    "id": 23,
-    "level": "basic",
-    "question": "ページの主要コンテンツを囲む要素はどれ？",
-    "options": ["<main>", "<body>", "<article>", "<content>"],
-    "answer": 0,
-    "explanation": "<main> は文書内の中心的なコンテンツを表します。"
-  },
-  {
-    "id": 24,
-    "level": "basic",
-    "question": "フォームの入力欄を作るタグはどれ？",
-    "options": ["<field>", "<input>", "<textbox>", "<enter>"],
-    "answer": 1,
-    "explanation": "<input> は type 属性に応じてテキスト欄、チェックボックス、ボタンなどになります。"
-  },
-  {
-    "id": 25,
-    "level": "basic",
-    "question": "入力欄と紐づけるラベル要素はどれ？",
-    "options": ["<caption>", "<label>", "<tag>", "<legend>"],
-    "answer": 1,
-    "explanation": "<label for=\"id\"> を使うとクリック領域が広がり、アクセシビリティも向上します。"
-  },
-  {
-    "id": 26,
-    "level": "basic",
-    "question": "表（テーブル）の1行を表すタグはどれ？",
-    "options": ["<td>", "<th>", "<tr>", "<row>"],
-    "answer": 2,
-    "explanation": "<tr> は table row（行）、<td> はデータセル、<th> は見出しセルです。"
-  },
-  {
-    "id": 27,
-    "level": "basic",
-    "question": "CSSで要素を非表示にしつつレイアウト上のスペースも消す指定はどれ？",
-    "options": ["visibility: hidden;", "opacity: 0;", "display: none;", "clip-path: inset(100%);"],
-    "answer": 2,
-    "explanation": "display: none; は描画もレイアウト占有も行いません。visibility: hidden; は枠が残ります。"
-  },
-  {
-    "id": 28,
-    "level": "basic",
-    "question": "widthやheightにpaddingとborderを含めて計算させる指定はどれ？",
-    "options": ["box-sizing: content-box;", "box-sizing: border-box;", "box-model: total;", "layout: border;"],
-    "answer": 1,
-    "explanation": "box-sizing: border-box; にすると指定幅の中にpaddingとborderが収まります。"
-  },
-  {
-    "id": 29,
-    "level": "basic",
-    "question": "角丸を作るCSSプロパティはどれ？",
-    "options": ["corner-radius", "border-radius", "round-border", "edge-curve"],
-    "answer": 1,
-    "explanation": "border-radius で四隅の丸みを指定します。"
-  },
-  {
-    "id": 30,
-    "level": "basic",
-    "question": "フレックスボックスを有効にする指定はどれ？",
-    "options": ["display: flexbox;", "display: flex;", "layout: flex;", "position: flex;"],
-    "answer": 1,
-    "explanation": "親要素に display: flex; を指定するとフレックスコンテナになります。"
-  },
-  {
-    "id": 31,
-    "level": "basic",
-    "question": "Flexboxで主軸方向の揃え方を指定するプロパティはどれ？",
-    "options": ["align-items", "justify-content", "flex-wrap", "place-self"],
-    "answer": 1,
-    "explanation": "justify-content は主軸、align-items は交差軸の揃え方を制御します。"
-  },
-  {
-    "id": 32,
-    "level": "basic",
-    "question": "Flexboxで交差軸方向の揃え方を指定するプロパティはどれ？",
-    "options": ["justify-content", "align-items", "flex-direction", "order"],
-    "answer": 1,
-    "explanation": "align-items は交差軸（通常は縦方向）の揃え方を指定します。"
-  },
-  {
-    "id": 33,
-    "level": "basic",
-    "question": "CSS Gridを有効にする指定はどれ？",
-    "options": ["display: grid;", "display: table;", "grid: enable;", "layout: grid;"],
-    "answer": 0,
-    "explanation": "親要素に display: grid; を指定してグリッドレイアウトを使います。"
-  },
-  {
-    "id": 34,
-    "level": "basic",
-    "question": "ルート要素（<html>）のフォントサイズを基準にする単位はどれ？",
-    "options": ["em", "rem", "vh", "ch"],
-    "answer": 1,
-    "explanation": "rem は root em の略で、<html> の font-size を基準にします。"
-  },
-  {
-    "id": 35,
-    "level": "basic",
-    "question": "ビューポートの高さの1%を表す単位はどれ？",
-    "options": ["vw", "vh", "%", "vmin"],
-    "answer": 1,
-    "explanation": "vh は viewport height の1%、vw は viewport width の1%です。"
-  },
-  {
-    "id": 36,
-    "level": "basic",
-    "question": "モバイル対応で画面幅に合わせるために必要なmetaタグはどれ？",
-    "options": ["<meta name=\"mobile\">", "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">", "<meta name=\"responsive\">", "<meta name=\"scale\" content=\"1\">"],
-    "answer": 1,
-    "explanation": "viewport の width=device-width, initial-scale=1.0 がレスポンシブの基本です。"
-  },
-  {
-    "id": 37,
-    "level": "basic",
-    "question": "メディアクエリで画面幅600px以下に適用する書き方はどれ？",
-    "options": ["@media (min-width: 600px) {}", "@media (max-width: 600px) {}", "@screen (max: 600px) {}", "@responsive 600px {}"],
-    "answer": 1,
-    "explanation": "max-width: 600px は「600px以下」の条件になります。"
-  },
-  {
-    "id": 38,
-    "level": "basic",
-    "question": "要素をスクロール位置に固定しつつ通常フローの領域も保つpositionはどれ？",
-    "options": ["static", "relative", "absolute", "sticky"],
-    "answer": 3,
-    "explanation": "position: sticky; は通常配置から始まり、しきい値に達すると固定されます。"
-  },
-  {
-    "id": 39,
-    "level": "basic",
-    "question": "重なり順（前後関係）を指定するCSSプロパティはどれ？",
-    "options": ["z-index", "layer-order", "depth", "stack"],
-    "answer": 0,
-    "explanation": "z-index は positioned 要素や flex/grid アイテムの重なり順を指定します。"
-  },
-  {
-    "id": 40,
-    "level": "basic",
-    "question": "ホバー時のスタイルを指定する擬似クラスはどれ？",
-    "options": [":active", ":hover", ":focus", ":visited"],
-    "answer": 1,
-    "explanation": ":hover はマウスポインタが要素に乗っている状態をMATCHします。"
-  },
-  {
-    "id": 41,
-    "level": "basic",
-    "question": "要素の直前に疑似要素を生成する記述はどれ？",
-    "options": ["::before", ":prepend", "::start", ":first-child"],
-    "answer": 0,
-    "explanation": "::before は content プロパティと組み合わせて要素の前に装飾を挿入します。"
-  },
-  {
-    "id": 42,
-    "level": "basic",
-    "question": "CSS変数を定義するときの接頭辞はどれ？",
-    "options": ["$", "@", "--", "%"],
-    "answer": 2,
-    "explanation": "カスタムプロパティ（CSS変数）は --主語: 値; の形式で定義し、var(--主語) で参照します。"
-  },
-  {
-    "id": 43,
-    "level": "basic",
-    "question": "テキストの水平揃えを中央にする指定はどれ？",
-    "options": ["align-text: center;", "text-align: center;", "justify: center;", "font-align: center;"],
-    "answer": 1,
-    "explanation": "text-align: center; でインライン内容やテキストを中央揃えにします。"
-  },
-  {
-    "id": 44,
-    "level": "basic",
-    "question": "下線などのテキスト装飾を消す指定はどれ？",
-    "options": ["text-decoration: none;", "underline: none;", "font-decoration: off;", "border-bottom: none;"],
-    "answer": 0,
-    "explanation": "リンクの下線を消すときなどに text-decoration: none; を使います。"
-  },
-  {
-    "id": 45,
-    "level": "basic",
-    "question": "要素の透過度（0〜1）を指定するプロパティはどれ？",
-    "options": ["alpha", "opacity", "transparent", "visibility"],
-    "answer": 1,
-    "explanation": "opacity: 0; で完全透明、opacity: 1; で不透明になります。"
-  },
-  {
-    "id": 46,
-    "level": "basic",
-    "question": "画像のアスペクト比を保ちつつ枠いっぱいにトリミングして収める指定はどれ？",
-    "options": ["object-fit: cover;", "object-fit: contain;", "background-size: auto;", "resize: fill;"],
-    "answer": 0,
-    "explanation": "object-fit: cover; は比率を維持したまま領域を覆います。"
-  },
-  {
-    "id": 47,
-    "level": "basic",
-    "question": "CSSプロパティの変化を滑らかにアニメーションさせるプロパティはどれ？",
-    "options": ["animation-ease", "transition", "morph", "tween"],
-    "answer": 1,
-    "explanation": "transition で対象プロパティ・時間・イージングを指定して滑らかに変化させます。"
-  },
-  {
-    "id": 48,
-    "level": "basic",
-    "question": "複数行テキストやはみ出た要素のスクロール制御を行うプロパティはどれ？",
-    "options": ["overflow", "scroll", "clip", "wrap"],
-    "answer": 0,
-    "explanation": "overflow: auto / hidden / scroll などで領域外のはみ出しを制御します。"
-  },
-  {
-    "id": 49,
-    "level": "basic",
-    "question": "チェックボックスを作る<input>のtype属性はどれ？",
-    "options": ["check", "checkbox", "toggle", "tick"],
-    "answer": 1,
-    "explanation": "<input type=\"checkbox\"> でチェックボックスを作成します。"
-  },
-  {
-    "id": 50,
-    "level": "basic",
-    "question": "フォーム送信ボタンを作る要素として適切なのはどれ？",
-    "options": ["<button type=\"submit\">", "<a type=\"submit\">", "<label type=\"submit\">", "<form type=\"button\">"],
-    "answer": 0,
-    "explanation": "フォーム送信には <button type=\"submit\"> または <input type=\"submit\"> を使います。"
-  }
-]
+{
+  "language": "html_css",
+  "total": 500,
+  "problems": [
+    {
+      "id": 1,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "HTML5基本テンプレート",
+      "prompt": "DOCTYPE宣言、lang属性、文字コード指定を含む最小限のHTML文書を作成せよ。"
+    },
+    {
+      "id": 2,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "見出しと段落",
+      "prompt": "h1〜h6とp要素を適切に使い分け、記事のアウトラインを構成せよ。"
+    },
+    {
+      "id": 3,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リスト要素",
+      "prompt": "順序ありリスト（ol）と順序なしリスト（ul）、定義リスト（dl）を実装せよ。"
+    },
+    {
+      "id": 4,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リンクと属性",
+      "prompt": "外部リンクを別タブで開き、noopener/noreferrerを付与するaタグを作成せよ。"
+    },
+    {
+      "id": 5,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "画像と代替テキスト",
+      "prompt": "alt属性・width・heightを指定したimg要素とpicture要素による出し分けを記述せよ。"
+    },
+    {
+      "id": 6,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "セマンティックレイアウト",
+      "prompt": "header, nav, main, article, aside, footerを用いたページ骨格を作成せよ。"
+    },
+    {
+      "id": 7,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "表組みの基本",
+      "prompt": "caption, thead, tbody, tfoot, th(scope)を使ったアクセシブルなtableを作成せよ。"
+    },
+    {
+      "id": 8,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "フォーム入力要素",
+      "prompt": "labelとinputを紐付け、text, email, password, checkbox, radioを配置せよ。"
+    },
+    {
+      "id": 9,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メディア埋め込み",
+      "prompt": "video/audio要素にフォールバックとキャプション（track）を設定せよ。"
+    },
+    {
+      "id": 10,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メタタグとOGP",
+      "prompt": "viewport設定、description、Open Graph Protocolのmetaタグを記述せよ。"
+    },
+    {
+      "id": 11,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "HTML5基本テンプレート（バリエーション 2）",
+      "prompt": "DOCTYPE宣言、lang属性、文字コード指定を含む最小限のHTML文書を作成せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 12,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "見出しと段落（バリエーション 2）",
+      "prompt": "h1〜h6とp要素を適切に使い分け、記事のアウトラインを構成せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 13,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リスト要素（バリエーション 2）",
+      "prompt": "順序ありリスト（ol）と順序なしリスト（ul）、定義リスト（dl）を実装せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 14,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リンクと属性（バリエーション 2）",
+      "prompt": "外部リンクを別タブで開き、noopener/noreferrerを付与するaタグを作成せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 15,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "画像と代替テキスト（バリエーション 2）",
+      "prompt": "alt属性・width・heightを指定したimg要素とpicture要素による出し分けを記述せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 16,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "セマンティックレイアウト（バリエーション 2）",
+      "prompt": "header, nav, main, article, aside, footerを用いたページ骨格を作成せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 17,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "表組みの基本（バリエーション 2）",
+      "prompt": "caption, thead, tbody, tfoot, th(scope)を使ったアクセシブルなtableを作成せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 18,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "フォーム入力要素（バリエーション 2）",
+      "prompt": "labelとinputを紐付け、text, email, password, checkbox, radioを配置せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 19,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メディア埋め込み（バリエーション 2）",
+      "prompt": "video/audio要素にフォールバックとキャプション（track）を設定せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 20,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メタタグとOGP（バリエーション 2）",
+      "prompt": "viewport設定、description、Open Graph Protocolのmetaタグを記述せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 21,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "HTML5基本テンプレート（バリエーション 3）",
+      "prompt": "DOCTYPE宣言、lang属性、文字コード指定を含む最小限のHTML文書を作成せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 22,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "見出しと段落（バリエーション 3）",
+      "prompt": "h1〜h6とp要素を適切に使い分け、記事のアウトラインを構成せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 23,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リスト要素（バリエーション 3）",
+      "prompt": "順序ありリスト（ol）と順序なしリスト（ul）、定義リスト（dl）を実装せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 24,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リンクと属性（バリエーション 3）",
+      "prompt": "外部リンクを別タブで開き、noopener/noreferrerを付与するaタグを作成せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 25,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "画像と代替テキスト（バリエーション 3）",
+      "prompt": "alt属性・width・heightを指定したimg要素とpicture要素による出し分けを記述せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 26,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "セマンティックレイアウト（バリエーション 3）",
+      "prompt": "header, nav, main, article, aside, footerを用いたページ骨格を作成せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 27,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "表組みの基本（バリエーション 3）",
+      "prompt": "caption, thead, tbody, tfoot, th(scope)を使ったアクセシブルなtableを作成せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 28,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "フォーム入力要素（バリエーション 3）",
+      "prompt": "labelとinputを紐付け、text, email, password, checkbox, radioを配置せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 29,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メディア埋め込み（バリエーション 3）",
+      "prompt": "video/audio要素にフォールバックとキャプション（track）を設定せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 30,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メタタグとOGP（バリエーション 3）",
+      "prompt": "viewport設定、description、Open Graph Protocolのmetaタグを記述せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 31,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "HTML5基本テンプレート（バリエーション 4）",
+      "prompt": "DOCTYPE宣言、lang属性、文字コード指定を含む最小限のHTML文書を作成せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 32,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "見出しと段落（バリエーション 4）",
+      "prompt": "h1〜h6とp要素を適切に使い分け、記事のアウトラインを構成せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 33,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リスト要素（バリエーション 4）",
+      "prompt": "順序ありリスト（ol）と順序なしリスト（ul）、定義リスト（dl）を実装せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 34,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リンクと属性（バリエーション 4）",
+      "prompt": "外部リンクを別タブで開き、noopener/noreferrerを付与するaタグを作成せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 35,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "画像と代替テキスト（バリエーション 4）",
+      "prompt": "alt属性・width・heightを指定したimg要素とpicture要素による出し分けを記述せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 36,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "セマンティックレイアウト（バリエーション 4）",
+      "prompt": "header, nav, main, article, aside, footerを用いたページ骨格を作成せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 37,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "表組みの基本（バリエーション 4）",
+      "prompt": "caption, thead, tbody, tfoot, th(scope)を使ったアクセシブルなtableを作成せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 38,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "フォーム入力要素（バリエーション 4）",
+      "prompt": "labelとinputを紐付け、text, email, password, checkbox, radioを配置せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 39,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メディア埋め込み（バリエーション 4）",
+      "prompt": "video/audio要素にフォールバックとキャプション（track）を設定せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 40,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メタタグとOGP（バリエーション 4）",
+      "prompt": "viewport設定、description、Open Graph Protocolのmetaタグを記述せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 41,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "HTML5基本テンプレート（バリエーション 5）",
+      "prompt": "DOCTYPE宣言、lang属性、文字コード指定を含む最小限のHTML文書を作成せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 42,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "見出しと段落（バリエーション 5）",
+      "prompt": "h1〜h6とp要素を適切に使い分け、記事のアウトラインを構成せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 43,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リスト要素（バリエーション 5）",
+      "prompt": "順序ありリスト（ol）と順序なしリスト（ul）、定義リスト（dl）を実装せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 44,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リンクと属性（バリエーション 5）",
+      "prompt": "外部リンクを別タブで開き、noopener/noreferrerを付与するaタグを作成せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 45,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "画像と代替テキスト（バリエーション 5）",
+      "prompt": "alt属性・width・heightを指定したimg要素とpicture要素による出し分けを記述せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 46,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "セマンティックレイアウト（バリエーション 5）",
+      "prompt": "header, nav, main, article, aside, footerを用いたページ骨格を作成せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 47,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "表組みの基本（バリエーション 5）",
+      "prompt": "caption, thead, tbody, tfoot, th(scope)を使ったアクセシブルなtableを作成せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 48,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "フォーム入力要素（バリエーション 5）",
+      "prompt": "labelとinputを紐付け、text, email, password, checkbox, radioを配置せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 49,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メディア埋め込み（バリエーション 5）",
+      "prompt": "video/audio要素にフォールバックとキャプション（track）を設定せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 50,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メタタグとOGP（バリエーション 5）",
+      "prompt": "viewport設定、description、Open Graph Protocolのmetaタグを記述せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 51,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "HTML5基本テンプレート（バリエーション 6）",
+      "prompt": "DOCTYPE宣言、lang属性、文字コード指定を含む最小限のHTML文書を作成せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 52,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "見出しと段落（バリエーション 6）",
+      "prompt": "h1〜h6とp要素を適切に使い分け、記事のアウトラインを構成せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 53,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リスト要素（バリエーション 6）",
+      "prompt": "順序ありリスト（ol）と順序なしリスト（ul）、定義リスト（dl）を実装せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 54,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リンクと属性（バリエーション 6）",
+      "prompt": "外部リンクを別タブで開き、noopener/noreferrerを付与するaタグを作成せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 55,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "画像と代替テキスト（バリエーション 6）",
+      "prompt": "alt属性・width・heightを指定したimg要素とpicture要素による出し分けを記述せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 56,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "セマンティックレイアウト（バリエーション 6）",
+      "prompt": "header, nav, main, article, aside, footerを用いたページ骨格を作成せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 57,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "表組みの基本（バリエーション 6）",
+      "prompt": "caption, thead, tbody, tfoot, th(scope)を使ったアクセシブルなtableを作成せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 58,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "フォーム入力要素（バリエーション 6）",
+      "prompt": "labelとinputを紐付け、text, email, password, checkbox, radioを配置せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 59,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メディア埋め込み（バリエーション 6）",
+      "prompt": "video/audio要素にフォールバックとキャプション（track）を設定せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 60,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メタタグとOGP（バリエーション 6）",
+      "prompt": "viewport設定、description、Open Graph Protocolのmetaタグを記述せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 61,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "HTML5基本テンプレート（バリエーション 7）",
+      "prompt": "DOCTYPE宣言、lang属性、文字コード指定を含む最小限のHTML文書を作成せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 62,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "見出しと段落（バリエーション 7）",
+      "prompt": "h1〜h6とp要素を適切に使い分け、記事のアウトラインを構成せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 63,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リスト要素（バリエーション 7）",
+      "prompt": "順序ありリスト（ol）と順序なしリスト（ul）、定義リスト（dl）を実装せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 64,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リンクと属性（バリエーション 7）",
+      "prompt": "外部リンクを別タブで開き、noopener/noreferrerを付与するaタグを作成せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 65,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "画像と代替テキスト（バリエーション 7）",
+      "prompt": "alt属性・width・heightを指定したimg要素とpicture要素による出し分けを記述せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 66,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "セマンティックレイアウト（バリエーション 7）",
+      "prompt": "header, nav, main, article, aside, footerを用いたページ骨格を作成せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 67,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "表組みの基本（バリエーション 7）",
+      "prompt": "caption, thead, tbody, tfoot, th(scope)を使ったアクセシブルなtableを作成せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 68,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "フォーム入力要素（バリエーション 7）",
+      "prompt": "labelとinputを紐付け、text, email, password, checkbox, radioを配置せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 69,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メディア埋め込み（バリエーション 7）",
+      "prompt": "video/audio要素にフォールバックとキャプション（track）を設定せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 70,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メタタグとOGP（バリエーション 7）",
+      "prompt": "viewport設定、description、Open Graph Protocolのmetaタグを記述せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 71,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "HTML5基本テンプレート（バリエーション 8）",
+      "prompt": "DOCTYPE宣言、lang属性、文字コード指定を含む最小限のHTML文書を作成せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。"
+    },
+    {
+      "id": 72,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "見出しと段落（バリエーション 8）",
+      "prompt": "h1〜h6とp要素を適切に使い分け、記事のアウトラインを構成せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。"
+    },
+    {
+      "id": 73,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リスト要素（バリエーション 8）",
+      "prompt": "順序ありリスト（ol）と順序なしリスト（ul）、定義リスト（dl）を実装せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。"
+    },
+    {
+      "id": 74,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リンクと属性（バリエーション 8）",
+      "prompt": "外部リンクを別タブで開き、noopener/noreferrerを付与するaタグを作成せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。"
+    },
+    {
+      "id": 75,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "画像と代替テキスト（バリエーション 8）",
+      "prompt": "alt属性・width・heightを指定したimg要素とpicture要素による出し分けを記述せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。"
+    },
+    {
+      "id": 76,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "セマンティックレイアウト（バリエーション 8）",
+      "prompt": "header, nav, main, article, aside, footerを用いたページ骨格を作成せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。"
+    },
+    {
+      "id": 77,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "表組みの基本（バリエーション 8）",
+      "prompt": "caption, thead, tbody, tfoot, th(scope)を使ったアクセシブルなtableを作成せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。"
+    },
+    {
+      "id": 78,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "フォーム入力要素（バリエーション 8）",
+      "prompt": "labelとinputを紐付け、text, email, password, checkbox, radioを配置せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。"
+    },
+    {
+      "id": 79,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メディア埋め込み（バリエーション 8）",
+      "prompt": "video/audio要素にフォールバックとキャプション（track）を設定せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。"
+    },
+    {
+      "id": 80,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メタタグとOGP（バリエーション 8）",
+      "prompt": "viewport設定、description、Open Graph Protocolのmetaタグを記述せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。"
+    },
+    {
+      "id": 81,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "外部/内部/インラインCSS",
+      "prompt": "スタイル適用の優先順位（詳細度）を比較できるマークアップを作成せよ。"
+    },
+    {
+      "id": 82,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "属性セレクタ",
+      "prompt": "data-*属性やhrefの前方/後方一致セレクタで要素にスタイルを適用せよ。"
+    },
+    {
+      "id": 83,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "擬似クラス（状態）",
+      "prompt": ":hover, :focus-visible, :disabledの視覚的フィードバックを定義せよ。"
+    },
+    {
+      "id": 84,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "擬似要素（装飾）",
+      "prompt": "::before / ::afterを用いて引用符や必須バッジを表示せよ。"
+    },
+    {
+      "id": 85,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "カスタムプロパティ",
+      "prompt": ":rootでカラー・余白トークンを定義し、var()とフォールバックを使え。"
+    },
+    {
+      "id": 86,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "ボックスモデル",
+      "prompt": "box-sizing: border-boxを適用し、margin/padding/borderの挙動を整えよ。"
+    },
+    {
+      "id": 87,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "単位の使い分け",
+      "prompt": "px, rem, em, %, vw/vh, clamp()の特性を比較するタイポグラフィを作れ。"
+    },
+    {
+      "id": 88,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "背景とグラデーション",
+      "prompt": "linear-gradientとbackground-size/positionを組み合わせて背景を装飾せよ。"
+    },
+    {
+      "id": 89,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "枠線と角丸",
+      "prompt": "border-radiusとoutlineを使い、フォーカスリングを崩さず角丸ボタンを作れ。"
+    },
+    {
+      "id": 90,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "カスケード層（@layer）",
+      "prompt": "@layer reset, base, components, utilitiesで詳細度競合を制御せよ。"
+    },
+    {
+      "id": 91,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "外部/内部/インラインCSS（バリエーション 2）",
+      "prompt": "スタイル適用の優先順位（詳細度）を比較できるマークアップを作成せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 92,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "属性セレクタ（バリエーション 2）",
+      "prompt": "data-*属性やhrefの前方/後方一致セレクタで要素にスタイルを適用せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 93,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "擬似クラス（状態）（バリエーション 2）",
+      "prompt": ":hover, :focus-visible, :disabledの視覚的フィードバックを定義せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 94,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "擬似要素（装飾）（バリエーション 2）",
+      "prompt": "::before / ::afterを用いて引用符や必須バッジを表示せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 95,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "カスタムプロパティ（バリエーション 2）",
+      "prompt": ":rootでカラー・余白トークンを定義し、var()とフォールバックを使え。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 96,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "ボックスモデル（バリエーション 2）",
+      "prompt": "box-sizing: border-boxを適用し、margin/padding/borderの挙動を整えよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 97,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "単位の使い分け（バリエーション 2）",
+      "prompt": "px, rem, em, %, vw/vh, clamp()の特性を比較するタイポグラフィを作れ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 98,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "背景とグラデーション（バリエーション 2）",
+      "prompt": "linear-gradientとbackground-size/positionを組み合わせて背景を装飾せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 99,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "枠線と角丸（バリエーション 2）",
+      "prompt": "border-radiusとoutlineを使い、フォーカスリングを崩さず角丸ボタンを作れ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 100,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "カスケード層（@layer）（バリエーション 2）",
+      "prompt": "@layer reset, base, components, utilitiesで詳細度競合を制御せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 101,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "外部/内部/インラインCSS（バリエーション 3）",
+      "prompt": "スタイル適用の優先順位（詳細度）を比較できるマークアップを作成せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 102,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "属性セレクタ（バリエーション 3）",
+      "prompt": "data-*属性やhrefの前方/後方一致セレクタで要素にスタイルを適用せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 103,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "擬似クラス（状態）（バリエーション 3）",
+      "prompt": ":hover, :focus-visible, :disabledの視覚的フィードバックを定義せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 104,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "擬似要素（装飾）（バリエーション 3）",
+      "prompt": "::before / ::afterを用いて引用符や必須バッジを表示せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 105,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "カスタムプロパティ（バリエーション 3）",
+      "prompt": ":rootでカラー・余白トークンを定義し、var()とフォールバックを使え。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 106,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "ボックスモデル（バリエーション 3）",
+      "prompt": "box-sizing: border-boxを適用し、margin/padding/borderの挙動を整えよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 107,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "単位の使い分け（バリエーション 3）",
+      "prompt": "px, rem, em, %, vw/vh, clamp()の特性を比較するタイポグラフィを作れ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 108,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "背景とグラデーション（バリエーション 3）",
+      "prompt": "linear-gradientとbackground-size/positionを組み合わせて背景を装飾せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 109,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "枠線と角丸（バリエーション 3）",
+      "prompt": "border-radiusとoutlineを使い、フォーカスリングを崩さず角丸ボタンを作れ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 110,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "カスケード層（@layer）（バリエーション 3）",
+      "prompt": "@layer reset, base, components, utilitiesで詳細度競合を制御せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 111,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "外部/内部/インラインCSS（バリエーション 4）",
+      "prompt": "スタイル適用の優先順位（詳細度）を比較できるマークアップを作成せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 112,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "属性セレクタ（バリエーション 4）",
+      "prompt": "data-*属性やhrefの前方/後方一致セレクタで要素にスタイルを適用せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 113,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "擬似クラス（状態）（バリエーション 4）",
+      "prompt": ":hover, :focus-visible, :disabledの視覚的フィードバックを定義せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 114,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "擬似要素（装飾）（バリエーション 4）",
+      "prompt": "::before / ::afterを用いて引用符や必須バッジを表示せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 115,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "カスタムプロパティ（バリエーション 4）",
+      "prompt": ":rootでカラー・余白トークンを定義し、var()とフォールバックを使え。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 116,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "ボックスモデル（バリエーション 4）",
+      "prompt": "box-sizing: border-boxを適用し、margin/padding/borderの挙動を整えよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 117,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "単位の使い分け（バリエーション 4）",
+      "prompt": "px, rem, em, %, vw/vh, clamp()の特性を比較するタイポグラフィを作れ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 118,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "背景とグラデーション（バリエーション 4）",
+      "prompt": "linear-gradientとbackground-size/positionを組み合わせて背景を装飾せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 119,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "枠線と角丸（バリエーション 4）",
+      "prompt": "border-radiusとoutlineを使い、フォーカスリングを崩さず角丸ボタンを作れ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 120,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "カスケード層（@layer）（バリエーション 4）",
+      "prompt": "@layer reset, base, components, utilitiesで詳細度競合を制御せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 121,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "外部/内部/インラインCSS（バリエーション 5）",
+      "prompt": "スタイル適用の優先順位（詳細度）を比較できるマークアップを作成せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 122,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "属性セレクタ（バリエーション 5）",
+      "prompt": "data-*属性やhrefの前方/後方一致セレクタで要素にスタイルを適用せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 123,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "擬似クラス（状態）（バリエーション 5）",
+      "prompt": ":hover, :focus-visible, :disabledの視覚的フィードバックを定義せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 124,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "擬似要素（装飾）（バリエーション 5）",
+      "prompt": "::before / ::afterを用いて引用符や必須バッジを表示せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 125,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "カスタムプロパティ（バリエーション 5）",
+      "prompt": ":rootでカラー・余白トークンを定義し、var()とフォールバックを使え。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 126,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "ボックスモデル（バリエーション 5）",
+      "prompt": "box-sizing: border-boxを適用し、margin/padding/borderの挙動を整えよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 127,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "単位の使い分け（バリエーション 5）",
+      "prompt": "px, rem, em, %, vw/vh, clamp()の特性を比較するタイポグラフィを作れ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 128,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "背景とグラデーション（バリエーション 5）",
+      "prompt": "linear-gradientとbackground-size/positionを組み合わせて背景を装飾せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 129,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "枠線と角丸（バリエーション 5）",
+      "prompt": "border-radiusとoutlineを使い、フォーカスリングを崩さず角丸ボタンを作れ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 130,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "カスケード層（@layer）（バリエーション 5）",
+      "prompt": "@layer reset, base, components, utilitiesで詳細度競合を制御せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 131,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "外部/内部/インラインCSS（バリエーション 6）",
+      "prompt": "スタイル適用の優先順位（詳細度）を比較できるマークアップを作成せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 132,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "属性セレクタ（バリエーション 6）",
+      "prompt": "data-*属性やhrefの前方/後方一致セレクタで要素にスタイルを適用せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 133,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "擬似クラス（状態）（バリエーション 6）",
+      "prompt": ":hover, :focus-visible, :disabledの視覚的フィードバックを定義せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 134,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "擬似要素（装飾）（バリエーション 6）",
+      "prompt": "::before / ::afterを用いて引用符や必須バッジを表示せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 135,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "カスタムプロパティ（バリエーション 6）",
+      "prompt": ":rootでカラー・余白トークンを定義し、var()とフォールバックを使え。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 136,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "ボックスモデル（バリエーション 6）",
+      "prompt": "box-sizing: border-boxを適用し、margin/padding/borderの挙動を整えよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 137,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "単位の使い分け（バリエーション 6）",
+      "prompt": "px, rem, em, %, vw/vh, clamp()の特性を比較するタイポグラフィを作れ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 138,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "背景とグラデーション（バリエーション 6）",
+      "prompt": "linear-gradientとbackground-size/positionを組み合わせて背景を装飾せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 139,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "枠線と角丸（バリエーション 6）",
+      "prompt": "border-radiusとoutlineを使い、フォーカスリングを崩さず角丸ボタンを作れ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 140,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "カスケード層（@layer）（バリエーション 6）",
+      "prompt": "@layer reset, base, components, utilitiesで詳細度競合を制御せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 141,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "外部/内部/インラインCSS（バリエーション 7）",
+      "prompt": "スタイル適用の優先順位（詳細度）を比較できるマークアップを作成せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 142,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "属性セレクタ（バリエーション 7）",
+      "prompt": "data-*属性やhrefの前方/後方一致セレクタで要素にスタイルを適用せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 143,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "擬似クラス（状態）（バリエーション 7）",
+      "prompt": ":hover, :focus-visible, :disabledの視覚的フィードバックを定義せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 144,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "擬似要素（装飾）（バリエーション 7）",
+      "prompt": "::before / ::afterを用いて引用符や必須バッジを表示せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 145,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "カスタムプロパティ（バリエーション 7）",
+      "prompt": ":rootでカラー・余白トークンを定義し、var()とフォールバックを使え。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 146,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "ボックスモデル（バリエーション 7）",
+      "prompt": "box-sizing: border-boxを適用し、margin/padding/borderの挙動を整えよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 147,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "単位の使い分け（バリエーション 7）",
+      "prompt": "px, rem, em, %, vw/vh, clamp()の特性を比較するタイポグラフィを作れ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 148,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "背景とグラデーション（バリエーション 7）",
+      "prompt": "linear-gradientとbackground-size/positionを組み合わせて背景を装飾せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 149,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "枠線と角丸（バリエーション 7）",
+      "prompt": "border-radiusとoutlineを使い、フォーカスリングを崩さず角丸ボタンを作れ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 150,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "カスケード層（@layer）（バリエーション 7）",
+      "prompt": "@layer reset, base, components, utilitiesで詳細度競合を制御せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 151,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "外部/内部/インラインCSS（バリエーション 8）",
+      "prompt": "スタイル適用の優先順位（詳細度）を比較できるマークアップを作成せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。"
+    },
+    {
+      "id": 152,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "属性セレクタ（バリエーション 8）",
+      "prompt": "data-*属性やhrefの前方/後方一致セレクタで要素にスタイルを適用せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。"
+    },
+    {
+      "id": 153,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "擬似クラス（状態）（バリエーション 8）",
+      "prompt": ":hover, :focus-visible, :disabledの視覚的フィードバックを定義せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。"
+    },
+    {
+      "id": 154,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "擬似要素（装飾）（バリエーション 8）",
+      "prompt": "::before / ::afterを用いて引用符や必須バッジを表示せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。"
+    },
+    {
+      "id": 155,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "カスタムプロパティ（バリエーション 8）",
+      "prompt": ":rootでカラー・余白トークンを定義し、var()とフォールバックを使え。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。"
+    },
+    {
+      "id": 156,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "ボックスモデル（バリエーション 8）",
+      "prompt": "box-sizing: border-boxを適用し、margin/padding/borderの挙動を整えよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。"
+    },
+    {
+      "id": 157,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "単位の使い分け（バリエーション 8）",
+      "prompt": "px, rem, em, %, vw/vh, clamp()の特性を比較するタイポグラフィを作れ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。"
+    },
+    {
+      "id": 158,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "背景とグラデーション（バリエーション 8）",
+      "prompt": "linear-gradientとbackground-size/positionを組み合わせて背景を装飾せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。"
+    },
+    {
+      "id": 159,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "枠線と角丸（バリエーション 8）",
+      "prompt": "border-radiusとoutlineを使い、フォーカスリングを崩さず角丸ボタンを作れ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。"
+    },
+    {
+      "id": 160,
+      "section": "CSS基礎・セレクタ・カスケード",
+      "difficulty": "初級",
+      "title": "カスケード層（@layer）（バリエーション 8）",
+      "prompt": "@layer reset, base, components, utilitiesで詳細度競合を制御せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。"
+    },
+    {
+      "id": 161,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "レスポンシブ文字サイズ",
+      "prompt": "clamp(1rem, 2vw, 1.5rem)で滑らかに拡縮する見出しを作れ。"
+    },
+    {
+      "id": 162,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "行長と行間",
+      "prompt": "line-heightとmax-width(ch単位)を設定し、長文の可読性を最適化せよ。"
+    },
+    {
+      "id": 163,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "Webフォント読込",
+      "prompt": "@font-faceとfont-display: swapでFOITを抑制する設定を書け。"
+    },
+    {
+      "id": 164,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "テキスト省略",
+      "prompt": "単行のtext-overflow: ellipsisと複数行クランプ（-webkit-line-clamp）を実装せよ。"
+    },
+    {
+      "id": 165,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "カラー空間とコントラスト",
+      "prompt": "oklch()/hsl()でテーマカラーを設計し、WCAG AAコントラストを満たせ。"
+    },
+    {
+      "id": 166,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "影と奥行き",
+      "prompt": "box-shadowとdrop-shadow()の違いを活かし、カードとSVGに影を付けよ。"
+    },
+    {
+      "id": 167,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "ブレンドモード",
+      "prompt": "mix-blend-modeやbackground-blend-modeで写真とテキストを合成せよ。"
+    },
+    {
+      "id": 168,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "クリップとマスク",
+      "prompt": "clip-pathやmask-imageを用いて非矩形のバナー画像を表現せよ。"
+    },
+    {
+      "id": 169,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "変数によるダークモード",
+      "prompt": "prefers-color-schemeとdata-theme属性の両対応テーマを実装せよ。"
+    },
+    {
+      "id": 170,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "多言語・縦書き対応",
+      "prompt": "writing-modeと論理プロパティ（margin-inline, padding-block）を適用せよ。"
+    },
+    {
+      "id": 171,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "レスポンシブ文字サイズ（バリエーション 2）",
+      "prompt": "clamp(1rem, 2vw, 1.5rem)で滑らかに拡縮する見出しを作れ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 172,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "行長と行間（バリエーション 2）",
+      "prompt": "line-heightとmax-width(ch単位)を設定し、長文の可読性を最適化せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 173,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "Webフォント読込（バリエーション 2）",
+      "prompt": "@font-faceとfont-display: swapでFOITを抑制する設定を書け。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 174,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "テキスト省略（バリエーション 2）",
+      "prompt": "単行のtext-overflow: ellipsisと複数行クランプ（-webkit-line-clamp）を実装せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 175,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "カラー空間とコントラスト（バリエーション 2）",
+      "prompt": "oklch()/hsl()でテーマカラーを設計し、WCAG AAコントラストを満たせ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 176,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "影と奥行き（バリエーション 2）",
+      "prompt": "box-shadowとdrop-shadow()の違いを活かし、カードとSVGに影を付けよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 177,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "ブレンドモード（バリエーション 2）",
+      "prompt": "mix-blend-modeやbackground-blend-modeで写真とテキストを合成せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 178,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "クリップとマスク（バリエーション 2）",
+      "prompt": "clip-pathやmask-imageを用いて非矩形のバナー画像を表現せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 179,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "変数によるダークモード（バリエーション 2）",
+      "prompt": "prefers-color-schemeとdata-theme属性の両対応テーマを実装せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 180,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "多言語・縦書き対応（バリエーション 2）",
+      "prompt": "writing-modeと論理プロパティ（margin-inline, padding-block）を適用せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 181,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "レスポンシブ文字サイズ（バリエーション 3）",
+      "prompt": "clamp(1rem, 2vw, 1.5rem)で滑らかに拡縮する見出しを作れ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 182,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "行長と行間（バリエーション 3）",
+      "prompt": "line-heightとmax-width(ch単位)を設定し、長文の可読性を最適化せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 183,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "Webフォント読込（バリエーション 3）",
+      "prompt": "@font-faceとfont-display: swapでFOITを抑制する設定を書け。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 184,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "テキスト省略（バリエーション 3）",
+      "prompt": "単行のtext-overflow: ellipsisと複数行クランプ（-webkit-line-clamp）を実装せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 185,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "カラー空間とコントラスト（バリエーション 3）",
+      "prompt": "oklch()/hsl()でテーマカラーを設計し、WCAG AAコントラストを満たせ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 186,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "影と奥行き（バリエーション 3）",
+      "prompt": "box-shadowとdrop-shadow()の違いを活かし、カードとSVGに影を付けよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 187,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "ブレンドモード（バリエーション 3）",
+      "prompt": "mix-blend-modeやbackground-blend-modeで写真とテキストを合成せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 188,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "クリップとマスク（バリエーション 3）",
+      "prompt": "clip-pathやmask-imageを用いて非矩形のバナー画像を表現せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 189,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "変数によるダークモード（バリエーション 3）",
+      "prompt": "prefers-color-schemeとdata-theme属性の両対応テーマを実装せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 190,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "多言語・縦書き対応（バリエーション 3）",
+      "prompt": "writing-modeと論理プロパティ（margin-inline, padding-block）を適用せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 191,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "レスポンシブ文字サイズ（バリエーション 4）",
+      "prompt": "clamp(1rem, 2vw, 1.5rem)で滑らかに拡縮する見出しを作れ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 192,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "行長と行間（バリエーション 4）",
+      "prompt": "line-heightとmax-width(ch単位)を設定し、長文の可読性を最適化せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 193,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "Webフォント読込（バリエーション 4）",
+      "prompt": "@font-faceとfont-display: swapでFOITを抑制する設定を書け。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 194,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "テキスト省略（バリエーション 4）",
+      "prompt": "単行のtext-overflow: ellipsisと複数行クランプ（-webkit-line-clamp）を実装せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 195,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "カラー空間とコントラスト（バリエーション 4）",
+      "prompt": "oklch()/hsl()でテーマカラーを設計し、WCAG AAコントラストを満たせ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 196,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "影と奥行き（バリエーション 4）",
+      "prompt": "box-shadowとdrop-shadow()の違いを活かし、カードとSVGに影を付けよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 197,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "ブレンドモード（バリエーション 4）",
+      "prompt": "mix-blend-modeやbackground-blend-modeで写真とテキストを合成せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 198,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "クリップとマスク（バリエーション 4）",
+      "prompt": "clip-pathやmask-imageを用いて非矩形のバナー画像を表現せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 199,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "変数によるダークモード（バリエーション 4）",
+      "prompt": "prefers-color-schemeとdata-theme属性の両対応テーマを実装せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 200,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "多言語・縦書き対応（バリエーション 4）",
+      "prompt": "writing-modeと論理プロパティ（margin-inline, padding-block）を適用せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 201,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "レスポンシブ文字サイズ（バリエーション 5）",
+      "prompt": "clamp(1rem, 2vw, 1.5rem)で滑らかに拡縮する見出しを作れ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 202,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "行長と行間（バリエーション 5）",
+      "prompt": "line-heightとmax-width(ch単位)を設定し、長文の可読性を最適化せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 203,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "Webフォント読込（バリエーション 5）",
+      "prompt": "@font-faceとfont-display: swapでFOITを抑制する設定を書け。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 204,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "テキスト省略（バリエーション 5）",
+      "prompt": "単行のtext-overflow: ellipsisと複数行クランプ（-webkit-line-clamp）を実装せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 205,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "カラー空間とコントラスト（バリエーション 5）",
+      "prompt": "oklch()/hsl()でテーマカラーを設計し、WCAG AAコントラストを満たせ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 206,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "影と奥行き（バリエーション 5）",
+      "prompt": "box-shadowとdrop-shadow()の違いを活かし、カードとSVGに影を付けよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 207,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "ブレンドモード（バリエーション 5）",
+      "prompt": "mix-blend-modeやbackground-blend-modeで写真とテキストを合成せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 208,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "クリップとマスク（バリエーション 5）",
+      "prompt": "clip-pathやmask-imageを用いて非矩形のバナー画像を表現せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 209,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "変数によるダークモード（バリエーション 5）",
+      "prompt": "prefers-color-schemeとdata-theme属性の両対応テーマを実装せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 210,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "多言語・縦書き対応（バリエーション 5）",
+      "prompt": "writing-modeと論理プロパティ（margin-inline, padding-block）を適用せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 211,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "レスポンシブ文字サイズ（バリエーション 6）",
+      "prompt": "clamp(1rem, 2vw, 1.5rem)で滑らかに拡縮する見出しを作れ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 212,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "行長と行間（バリエーション 6）",
+      "prompt": "line-heightとmax-width(ch単位)を設定し、長文の可読性を最適化せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 213,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "Webフォント読込（バリエーション 6）",
+      "prompt": "@font-faceとfont-display: swapでFOITを抑制する設定を書け。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 214,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "テキスト省略（バリエーション 6）",
+      "prompt": "単行のtext-overflow: ellipsisと複数行クランプ（-webkit-line-clamp）を実装せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 215,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "カラー空間とコントラスト（バリエーション 6）",
+      "prompt": "oklch()/hsl()でテーマカラーを設計し、WCAG AAコントラストを満たせ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 216,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "影と奥行き（バリエーション 6）",
+      "prompt": "box-shadowとdrop-shadow()の違いを活かし、カードとSVGに影を付けよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 217,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "ブレンドモード（バリエーション 6）",
+      "prompt": "mix-blend-modeやbackground-blend-modeで写真とテキストを合成せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 218,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "クリップとマスク（バリエーション 6）",
+      "prompt": "clip-pathやmask-imageを用いて非矩形のバナー画像を表現せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 219,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "変数によるダークモード（バリエーション 6）",
+      "prompt": "prefers-color-schemeとdata-theme属性の両対応テーマを実装せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 220,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "多言語・縦書き対応（バリエーション 6）",
+      "prompt": "writing-modeと論理プロパティ（margin-inline, padding-block）を適用せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 221,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "レスポンシブ文字サイズ（バリエーション 7）",
+      "prompt": "clamp(1rem, 2vw, 1.5rem)で滑らかに拡縮する見出しを作れ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 222,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "行長と行間（バリエーション 7）",
+      "prompt": "line-heightとmax-width(ch単位)を設定し、長文の可読性を最適化せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 223,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "Webフォント読込（バリエーション 7）",
+      "prompt": "@font-faceとfont-display: swapでFOITを抑制する設定を書け。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 224,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "テキスト省略（バリエーション 7）",
+      "prompt": "単行のtext-overflow: ellipsisと複数行クランプ（-webkit-line-clamp）を実装せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 225,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "カラー空間とコントラスト（バリエーション 7）",
+      "prompt": "oklch()/hsl()でテーマカラーを設計し、WCAG AAコントラストを満たせ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 226,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "影と奥行き（バリエーション 7）",
+      "prompt": "box-shadowとdrop-shadow()の違いを活かし、カードとSVGに影を付けよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 227,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "ブレンドモード（バリエーション 7）",
+      "prompt": "mix-blend-modeやbackground-blend-modeで写真とテキストを合成せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 228,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "クリップとマスク（バリエーション 7）",
+      "prompt": "clip-pathやmask-imageを用いて非矩形のバナー画像を表現せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 229,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "変数によるダークモード（バリエーション 7）",
+      "prompt": "prefers-color-schemeとdata-theme属性の両対応テーマを実装せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 230,
+      "section": "タイポグラフィ・色・視覚表現",
+      "difficulty": "中級",
+      "title": "多言語・縦書き対応（バリエーション 7）",
+      "prompt": "writing-modeと論理プロパティ（margin-inline, padding-block）を適用せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 231,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Flexboxナビゲーション",
+      "prompt": "ロゴ左・メニュー右・検索中央のヘッダーをFlexboxで実装せよ。"
+    },
+    {
+      "id": 232,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Flex折り返しカード",
+      "prompt": "gapとflex-basisを用いて均等幅のカードグリッドを作成せよ。"
+    },
+    {
+      "id": 233,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Grid 12カラム",
+      "prompt": "repeat(12, minmax(0, 1fr))とgrid-columnで雑誌風レイアウトを組め。"
+    },
+    {
+      "id": 234,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Gridエリア配置",
+      "prompt": "grid-template-areasでPC/タブレット/モバイルの配置を切り替えよ。"
+    },
+    {
+      "id": 235,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Subgrid活用",
+      "prompt": "ネストしたカードのタイトル・本文・フッター高さを親Gridで揃えよ。"
+    },
+    {
+      "id": 236,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "スティッキーヘッダー",
+      "prompt": "position: stickyとscroll-margin-topでアンカー移動時の被りを防げ。"
+    },
+    {
+      "id": 237,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "アスペクト比維持",
+      "prompt": "aspect-ratioを使い、動画やサムネイルのレイアウトシフトを防げ。"
+    },
+    {
+      "id": 238,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "オーバーレイ配置",
+      "prompt": "position: relative/absoluteとz-indexでバッジを画像角に配置せよ。"
+    },
+    {
+      "id": 239,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Container Queries",
+      "prompt": "@containerを用いて親要素幅に応じたカードレイアウトを作れ。"
+    },
+    {
+      "id": 240,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "スクロールスナップ",
+      "prompt": "scroll-snap-typeとscroll-snap-alignで横スクロールカルーセルを作れ。"
+    },
+    {
+      "id": 241,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Flexboxナビゲーション（バリエーション 2）",
+      "prompt": "ロゴ左・メニュー右・検索中央のヘッダーをFlexboxで実装せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 242,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Flex折り返しカード（バリエーション 2）",
+      "prompt": "gapとflex-basisを用いて均等幅のカードグリッドを作成せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 243,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Grid 12カラム（バリエーション 2）",
+      "prompt": "repeat(12, minmax(0, 1fr))とgrid-columnで雑誌風レイアウトを組め。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 244,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Gridエリア配置（バリエーション 2）",
+      "prompt": "grid-template-areasでPC/タブレット/モバイルの配置を切り替えよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 245,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Subgrid活用（バリエーション 2）",
+      "prompt": "ネストしたカードのタイトル・本文・フッター高さを親Gridで揃えよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 246,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "スティッキーヘッダー（バリエーション 2）",
+      "prompt": "position: stickyとscroll-margin-topでアンカー移動時の被りを防げ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 247,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "アスペクト比維持（バリエーション 2）",
+      "prompt": "aspect-ratioを使い、動画やサムネイルのレイアウトシフトを防げ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 248,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "オーバーレイ配置（バリエーション 2）",
+      "prompt": "position: relative/absoluteとz-indexでバッジを画像角に配置せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 249,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Container Queries（バリエーション 2）",
+      "prompt": "@containerを用いて親要素幅に応じたカードレイアウトを作れ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 250,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "スクロールスナップ（バリエーション 2）",
+      "prompt": "scroll-snap-typeとscroll-snap-alignで横スクロールカルーセルを作れ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 251,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Flexboxナビゲーション（バリエーション 3）",
+      "prompt": "ロゴ左・メニュー右・検索中央のヘッダーをFlexboxで実装せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 252,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Flex折り返しカード（バリエーション 3）",
+      "prompt": "gapとflex-basisを用いて均等幅のカードグリッドを作成せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 253,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Grid 12カラム（バリエーション 3）",
+      "prompt": "repeat(12, minmax(0, 1fr))とgrid-columnで雑誌風レイアウトを組め。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 254,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Gridエリア配置（バリエーション 3）",
+      "prompt": "grid-template-areasでPC/タブレット/モバイルの配置を切り替えよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 255,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Subgrid活用（バリエーション 3）",
+      "prompt": "ネストしたカードのタイトル・本文・フッター高さを親Gridで揃えよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 256,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "スティッキーヘッダー（バリエーション 3）",
+      "prompt": "position: stickyとscroll-margin-topでアンカー移動時の被りを防げ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 257,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "アスペクト比維持（バリエーション 3）",
+      "prompt": "aspect-ratioを使い、動画やサムネイルのレイアウトシフトを防げ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 258,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "オーバーレイ配置（バリエーション 3）",
+      "prompt": "position: relative/absoluteとz-indexでバッジを画像角に配置せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 259,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Container Queries（バリエーション 3）",
+      "prompt": "@containerを用いて親要素幅に応じたカードレイアウトを作れ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 260,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "スクロールスナップ（バリエーション 3）",
+      "prompt": "scroll-snap-typeとscroll-snap-alignで横スクロールカルーセルを作れ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 261,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Flexboxナビゲーション（バリエーション 4）",
+      "prompt": "ロゴ左・メニュー右・検索中央のヘッダーをFlexboxで実装せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 262,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Flex折り返しカード（バリエーション 4）",
+      "prompt": "gapとflex-basisを用いて均等幅のカードグリッドを作成せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 263,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Grid 12カラム（バリエーション 4）",
+      "prompt": "repeat(12, minmax(0, 1fr))とgrid-columnで雑誌風レイアウトを組め。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 264,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Gridエリア配置（バリエーション 4）",
+      "prompt": "grid-template-areasでPC/タブレット/モバイルの配置を切り替えよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 265,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Subgrid活用（バリエーション 4）",
+      "prompt": "ネストしたカードのタイトル・本文・フッター高さを親Gridで揃えよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 266,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "スティッキーヘッダー（バリエーション 4）",
+      "prompt": "position: stickyとscroll-margin-topでアンカー移動時の被りを防げ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 267,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "アスペクト比維持（バリエーション 4）",
+      "prompt": "aspect-ratioを使い、動画やサムネイルのレイアウトシフトを防げ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 268,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "オーバーレイ配置（バリエーション 4）",
+      "prompt": "position: relative/absoluteとz-indexでバッジを画像角に配置せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 269,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Container Queries（バリエーション 4）",
+      "prompt": "@containerを用いて親要素幅に応じたカードレイアウトを作れ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 270,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "スクロールスナップ（バリエーション 4）",
+      "prompt": "scroll-snap-typeとscroll-snap-alignで横スクロールカルーセルを作れ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 271,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Flexboxナビゲーション（バリエーション 5）",
+      "prompt": "ロゴ左・メニュー右・検索中央のヘッダーをFlexboxで実装せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 272,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Flex折り返しカード（バリエーション 5）",
+      "prompt": "gapとflex-basisを用いて均等幅のカードグリッドを作成せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 273,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Grid 12カラム（バリエーション 5）",
+      "prompt": "repeat(12, minmax(0, 1fr))とgrid-columnで雑誌風レイアウトを組め。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 274,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Gridエリア配置（バリエーション 5）",
+      "prompt": "grid-template-areasでPC/タブレット/モバイルの配置を切り替えよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 275,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Subgrid活用（バリエーション 5）",
+      "prompt": "ネストしたカードのタイトル・本文・フッター高さを親Gridで揃えよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 276,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "スティッキーヘッダー（バリエーション 5）",
+      "prompt": "position: stickyとscroll-margin-topでアンカー移動時の被りを防げ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 277,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "アスペクト比維持（バリエーション 5）",
+      "prompt": "aspect-ratioを使い、動画やサムネイルのレイアウトシフトを防げ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 278,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "オーバーレイ配置（バリエーション 5）",
+      "prompt": "position: relative/absoluteとz-indexでバッジを画像角に配置せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 279,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Container Queries（バリエーション 5）",
+      "prompt": "@containerを用いて親要素幅に応じたカードレイアウトを作れ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 280,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "スクロールスナップ（バリエーション 5）",
+      "prompt": "scroll-snap-typeとscroll-snap-alignで横スクロールカルーセルを作れ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 281,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Flexboxナビゲーション（バリエーション 6）",
+      "prompt": "ロゴ左・メニュー右・検索中央のヘッダーをFlexboxで実装せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 282,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Flex折り返しカード（バリエーション 6）",
+      "prompt": "gapとflex-basisを用いて均等幅のカードグリッドを作成せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 283,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Grid 12カラム（バリエーション 6）",
+      "prompt": "repeat(12, minmax(0, 1fr))とgrid-columnで雑誌風レイアウトを組め。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 284,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Gridエリア配置（バリエーション 6）",
+      "prompt": "grid-template-areasでPC/タブレット/モバイルの配置を切り替えよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 285,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Subgrid活用（バリエーション 6）",
+      "prompt": "ネストしたカードのタイトル・本文・フッター高さを親Gridで揃えよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 286,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "スティッキーヘッダー（バリエーション 6）",
+      "prompt": "position: stickyとscroll-margin-topでアンカー移動時の被りを防げ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 287,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "アスペクト比維持（バリエーション 6）",
+      "prompt": "aspect-ratioを使い、動画やサムネイルのレイアウトシフトを防げ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 288,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "オーバーレイ配置（バリエーション 6）",
+      "prompt": "position: relative/absoluteとz-indexでバッジを画像角に配置せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 289,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Container Queries（バリエーション 6）",
+      "prompt": "@containerを用いて親要素幅に応じたカードレイアウトを作れ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 290,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "スクロールスナップ（バリエーション 6）",
+      "prompt": "scroll-snap-typeとscroll-snap-alignで横スクロールカルーセルを作れ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 291,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Flexboxナビゲーション（バリエーション 7）",
+      "prompt": "ロゴ左・メニュー右・検索中央のヘッダーをFlexboxで実装せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 292,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Flex折り返しカード（バリエーション 7）",
+      "prompt": "gapとflex-basisを用いて均等幅のカードグリッドを作成せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 293,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Grid 12カラム（バリエーション 7）",
+      "prompt": "repeat(12, minmax(0, 1fr))とgrid-columnで雑誌風レイアウトを組め。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 294,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Gridエリア配置（バリエーション 7）",
+      "prompt": "grid-template-areasでPC/タブレット/モバイルの配置を切り替えよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 295,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Subgrid活用（バリエーション 7）",
+      "prompt": "ネストしたカードのタイトル・本文・フッター高さを親Gridで揃えよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 296,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "スティッキーヘッダー（バリエーション 7）",
+      "prompt": "position: stickyとscroll-margin-topでアンカー移動時の被りを防げ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 297,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "アスペクト比維持（バリエーション 7）",
+      "prompt": "aspect-ratioを使い、動画やサムネイルのレイアウトシフトを防げ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 298,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "オーバーレイ配置（バリエーション 7）",
+      "prompt": "position: relative/absoluteとz-indexでバッジを画像角に配置せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 299,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "Container Queries（バリエーション 7）",
+      "prompt": "@containerを用いて親要素幅に応じたカードレイアウトを作れ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 300,
+      "section": "レイアウト（Flexbox・Grid・配置）",
+      "difficulty": "中級",
+      "title": "スクロールスナップ（バリエーション 7）",
+      "prompt": "scroll-snap-typeとscroll-snap-alignで横スクロールカルーセルを作れ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 301,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "アクセシブルな入力検証",
+      "prompt": ":valid / :invalid / :user-invalidとaria-describedbyでエラー表示を作れ。"
+    },
+    {
+      "id": 302,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "カスタムチェックボックス",
+      "prompt": "視覚的に隠したinputと擬似要素でキーボード操作可能なスイッチを作れ。"
+    },
+    {
+      "id": 303,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "アコーディオンUI",
+      "prompt": "details/summary要素（またはCSS Gridアニメーション）で開閉UIを作れ。"
+    },
+    {
+      "id": 304,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "モーダルダイアログ",
+      "prompt": "dialog要素と::backdropを用いて中央配置のモーダルを実装せよ。"
+    },
+    {
+      "id": 305,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "ツールチップ",
+      "prompt": "CSSのみでホバー/フォーカス時に表示される矢印付きツールチップを作れ。"
+    },
+    {
+      "id": 306,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "ステップインジケータ",
+      "prompt": "CSSカウンター（counter-reset / counter-increment）で番号を自動付与せよ。"
+    },
+    {
+      "id": 307,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "レスポンシブテーブル",
+      "prompt": "横スクロール対応またはモバイル時にカード表示へ変換する表を作れ。"
+    },
+    {
+      "id": 308,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "プログレスバー",
+      "prompt": "progress要素とストライプアニメーションで進捗表示を実装せよ。"
+    },
+    {
+      "id": 309,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "セレクト装飾",
+      "prompt": "appearance: noneとカスタム矢印でブラウザ差異を抑えたselectを作れ。"
+    },
+    {
+      "id": 310,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "キーボード操作対応",
+      "prompt": ":focus-withinを使って親コンテナの枠線を強調表示せよ。"
+    },
+    {
+      "id": 311,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "アクセシブルな入力検証（バリエーション 2）",
+      "prompt": ":valid / :invalid / :user-invalidとaria-describedbyでエラー表示を作れ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 312,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "カスタムチェックボックス（バリエーション 2）",
+      "prompt": "視覚的に隠したinputと擬似要素でキーボード操作可能なスイッチを作れ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 313,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "アコーディオンUI（バリエーション 2）",
+      "prompt": "details/summary要素（またはCSS Gridアニメーション）で開閉UIを作れ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 314,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "モーダルダイアログ（バリエーション 2）",
+      "prompt": "dialog要素と::backdropを用いて中央配置のモーダルを実装せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 315,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "ツールチップ（バリエーション 2）",
+      "prompt": "CSSのみでホバー/フォーカス時に表示される矢印付きツールチップを作れ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 316,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "ステップインジケータ（バリエーション 2）",
+      "prompt": "CSSカウンター（counter-reset / counter-increment）で番号を自動付与せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 317,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "レスポンシブテーブル（バリエーション 2）",
+      "prompt": "横スクロール対応またはモバイル時にカード表示へ変換する表を作れ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 318,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "プログレスバー（バリエーション 2）",
+      "prompt": "progress要素とストライプアニメーションで進捗表示を実装せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 319,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "セレクト装飾（バリエーション 2）",
+      "prompt": "appearance: noneとカスタム矢印でブラウザ差異を抑えたselectを作れ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 320,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "キーボード操作対応（バリエーション 2）",
+      "prompt": ":focus-withinを使って親コンテナの枠線を強調表示せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 321,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "アクセシブルな入力検証（バリエーション 3）",
+      "prompt": ":valid / :invalid / :user-invalidとaria-describedbyでエラー表示を作れ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 322,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "カスタムチェックボックス（バリエーション 3）",
+      "prompt": "視覚的に隠したinputと擬似要素でキーボード操作可能なスイッチを作れ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 323,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "アコーディオンUI（バリエーション 3）",
+      "prompt": "details/summary要素（またはCSS Gridアニメーション）で開閉UIを作れ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 324,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "モーダルダイアログ（バリエーション 3）",
+      "prompt": "dialog要素と::backdropを用いて中央配置のモーダルを実装せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 325,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "ツールチップ（バリエーション 3）",
+      "prompt": "CSSのみでホバー/フォーカス時に表示される矢印付きツールチップを作れ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 326,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "ステップインジケータ（バリエーション 3）",
+      "prompt": "CSSカウンター（counter-reset / counter-increment）で番号を自動付与せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 327,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "レスポンシブテーブル（バリエーション 3）",
+      "prompt": "横スクロール対応またはモバイル時にカード表示へ変換する表を作れ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 328,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "プログレスバー（バリエーション 3）",
+      "prompt": "progress要素とストライプアニメーションで進捗表示を実装せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 329,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "セレクト装飾（バリエーション 3）",
+      "prompt": "appearance: noneとカスタム矢印でブラウザ差異を抑えたselectを作れ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 330,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "キーボード操作対応（バリエーション 3）",
+      "prompt": ":focus-withinを使って親コンテナの枠線を強調表示せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 331,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "アクセシブルな入力検証（バリエーション 4）",
+      "prompt": ":valid / :invalid / :user-invalidとaria-describedbyでエラー表示を作れ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 332,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "カスタムチェックボックス（バリエーション 4）",
+      "prompt": "視覚的に隠したinputと擬似要素でキーボード操作可能なスイッチを作れ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 333,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "アコーディオンUI（バリエーション 4）",
+      "prompt": "details/summary要素（またはCSS Gridアニメーション）で開閉UIを作れ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 334,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "モーダルダイアログ（バリエーション 4）",
+      "prompt": "dialog要素と::backdropを用いて中央配置のモーダルを実装せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 335,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "ツールチップ（バリエーション 4）",
+      "prompt": "CSSのみでホバー/フォーカス時に表示される矢印付きツールチップを作れ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 336,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "ステップインジケータ（バリエーション 4）",
+      "prompt": "CSSカウンター（counter-reset / counter-increment）で番号を自動付与せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 337,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "レスポンシブテーブル（バリエーション 4）",
+      "prompt": "横スクロール対応またはモバイル時にカード表示へ変換する表を作れ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 338,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "プログレスバー（バリエーション 4）",
+      "prompt": "progress要素とストライプアニメーションで進捗表示を実装せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 339,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "セレクト装飾（バリエーション 4）",
+      "prompt": "appearance: noneとカスタム矢印でブラウザ差異を抑えたselectを作れ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 340,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "キーボード操作対応（バリエーション 4）",
+      "prompt": ":focus-withinを使って親コンテナの枠線を強調表示せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 341,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "アクセシブルな入力検証（バリエーション 5）",
+      "prompt": ":valid / :invalid / :user-invalidとaria-describedbyでエラー表示を作れ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 342,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "カスタムチェックボックス（バリエーション 5）",
+      "prompt": "視覚的に隠したinputと擬似要素でキーボード操作可能なスイッチを作れ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 343,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "アコーディオンUI（バリエーション 5）",
+      "prompt": "details/summary要素（またはCSS Gridアニメーション）で開閉UIを作れ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 344,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "モーダルダイアログ（バリエーション 5）",
+      "prompt": "dialog要素と::backdropを用いて中央配置のモーダルを実装せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 345,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "ツールチップ（バリエーション 5）",
+      "prompt": "CSSのみでホバー/フォーカス時に表示される矢印付きツールチップを作れ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 346,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "ステップインジケータ（バリエーション 5）",
+      "prompt": "CSSカウンター（counter-reset / counter-increment）で番号を自動付与せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 347,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "レスポンシブテーブル（バリエーション 5）",
+      "prompt": "横スクロール対応またはモバイル時にカード表示へ変換する表を作れ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 348,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "プログレスバー（バリエーション 5）",
+      "prompt": "progress要素とストライプアニメーションで進捗表示を実装せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 349,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "セレクト装飾（バリエーション 5）",
+      "prompt": "appearance: noneとカスタム矢印でブラウザ差異を抑えたselectを作れ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 350,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "キーボード操作対応（バリエーション 5）",
+      "prompt": ":focus-withinを使って親コンテナの枠線を強調表示せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 351,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "アクセシブルな入力検証（バリエーション 6）",
+      "prompt": ":valid / :invalid / :user-invalidとaria-describedbyでエラー表示を作れ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 352,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "カスタムチェックボックス（バリエーション 6）",
+      "prompt": "視覚的に隠したinputと擬似要素でキーボード操作可能なスイッチを作れ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 353,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "アコーディオンUI（バリエーション 6）",
+      "prompt": "details/summary要素（またはCSS Gridアニメーション）で開閉UIを作れ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 354,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "モーダルダイアログ（バリエーション 6）",
+      "prompt": "dialog要素と::backdropを用いて中央配置のモーダルを実装せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 355,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "ツールチップ（バリエーション 6）",
+      "prompt": "CSSのみでホバー/フォーカス時に表示される矢印付きツールチップを作れ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 356,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "ステップインジケータ（バリエーション 6）",
+      "prompt": "CSSカウンター（counter-reset / counter-increment）で番号を自動付与せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 357,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "レスポンシブテーブル（バリエーション 6）",
+      "prompt": "横スクロール対応またはモバイル時にカード表示へ変換する表を作れ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 358,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "プログレスバー（バリエーション 6）",
+      "prompt": "progress要素とストライプアニメーションで進捗表示を実装せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 359,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "セレクト装飾（バリエーション 6）",
+      "prompt": "appearance: noneとカスタム矢印でブラウザ差異を抑えたselectを作れ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 360,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "キーボード操作対応（バリエーション 6）",
+      "prompt": ":focus-withinを使って親コンテナの枠線を強調表示せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 361,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "アクセシブルな入力検証（バリエーション 7）",
+      "prompt": ":valid / :invalid / :user-invalidとaria-describedbyでエラー表示を作れ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 362,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "カスタムチェックボックス（バリエーション 7）",
+      "prompt": "視覚的に隠したinputと擬似要素でキーボード操作可能なスイッチを作れ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 363,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "アコーディオンUI（バリエーション 7）",
+      "prompt": "details/summary要素（またはCSS Gridアニメーション）で開閉UIを作れ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 364,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "モーダルダイアログ（バリエーション 7）",
+      "prompt": "dialog要素と::backdropを用いて中央配置のモーダルを実装せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 365,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "ツールチップ（バリエーション 7）",
+      "prompt": "CSSのみでホバー/フォーカス時に表示される矢印付きツールチップを作れ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 366,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "ステップインジケータ（バリエーション 7）",
+      "prompt": "CSSカウンター（counter-reset / counter-increment）で番号を自動付与せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 367,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "レスポンシブテーブル（バリエーション 7）",
+      "prompt": "横スクロール対応またはモバイル時にカード表示へ変換する表を作れ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 368,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "プログレスバー（バリエーション 7）",
+      "prompt": "progress要素とストライプアニメーションで進捗表示を実装せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 369,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "セレクト装飾（バリエーション 7）",
+      "prompt": "appearance: noneとカスタム矢印でブラウザ差異を抑えたselectを作れ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 370,
+      "section": "フォーム・インタラクション・UI部品",
+      "difficulty": "中級",
+      "title": "キーボード操作対応（バリエーション 7）",
+      "prompt": ":focus-withinを使って親コンテナの枠線を強調表示せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 371,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "GPU合成アニメーション",
+      "prompt": "transformとopacityのみを使い、60fpsを維持するスライドを作れ。"
+    },
+    {
+      "id": 372,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "イージング設計",
+      "prompt": "cubic-bezier()やlinear()カーブで自然なバウンス・減速を表現せよ。"
+    },
+    {
+      "id": 373,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "@starting-style入門",
+      "prompt": "DOM追加やpopover表示時のフェードインをCSSのみで実装せよ。"
+    },
+    {
+      "id": 374,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "スクロール連動アニメ",
+      "prompt": "animation-timeline: scroll()/view()でパララックスや進捗バーを作れ。"
+    },
+    {
+      "id": 375,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "SVGストローク描画",
+      "prompt": "stroke-dasharrayとstroke-dashoffsetで線画アニメーションを作れ。"
+    },
+    {
+      "id": 376,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "レスポンシブSVG",
+      "prompt": "viewBoxとpreserveAspectRatioを適切に設定し、拡大縮小に対応せよ。"
+    },
+    {
+      "id": 377,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "モーション配慮",
+      "prompt": "@media (prefers-reduced-motion: reduce)でアニメーションを抑制せよ。"
+    },
+    {
+      "id": 378,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "スケルトンローディング",
+      "prompt": "グラデーション移動で読み込み中のプレースホルダーを作れ。"
+    },
+    {
+      "id": 379,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "3Dカードフリップ",
+      "prompt": "perspective, transform-style: preserve-3d, backface-visibilityで裏表反転を作れ。"
+    },
+    {
+      "id": 380,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "キーフレーム状態制御",
+      "prompt": "animation-play-stateとhoverを組み合わせて一時停止・再開を実装せよ。"
+    },
+    {
+      "id": 381,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "GPU合成アニメーション（バリエーション 2）",
+      "prompt": "transformとopacityのみを使い、60fpsを維持するスライドを作れ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 382,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "イージング設計（バリエーション 2）",
+      "prompt": "cubic-bezier()やlinear()カーブで自然なバウンス・減速を表現せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 383,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "@starting-style入門（バリエーション 2）",
+      "prompt": "DOM追加やpopover表示時のフェードインをCSSのみで実装せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 384,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "スクロール連動アニメ（バリエーション 2）",
+      "prompt": "animation-timeline: scroll()/view()でパララックスや進捗バーを作れ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 385,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "SVGストローク描画（バリエーション 2）",
+      "prompt": "stroke-dasharrayとstroke-dashoffsetで線画アニメーションを作れ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 386,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "レスポンシブSVG（バリエーション 2）",
+      "prompt": "viewBoxとpreserveAspectRatioを適切に設定し、拡大縮小に対応せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 387,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "モーション配慮（バリエーション 2）",
+      "prompt": "@media (prefers-reduced-motion: reduce)でアニメーションを抑制せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 388,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "スケルトンローディング（バリエーション 2）",
+      "prompt": "グラデーション移動で読み込み中のプレースホルダーを作れ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 389,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "3Dカードフリップ（バリエーション 2）",
+      "prompt": "perspective, transform-style: preserve-3d, backface-visibilityで裏表反転を作れ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 390,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "キーフレーム状態制御（バリエーション 2）",
+      "prompt": "animation-play-stateとhoverを組み合わせて一時停止・再開を実装せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 391,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "GPU合成アニメーション（バリエーション 3）",
+      "prompt": "transformとopacityのみを使い、60fpsを維持するスライドを作れ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 392,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "イージング設計（バリエーション 3）",
+      "prompt": "cubic-bezier()やlinear()カーブで自然なバウンス・減速を表現せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 393,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "@starting-style入門（バリエーション 3）",
+      "prompt": "DOM追加やpopover表示時のフェードインをCSSのみで実装せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 394,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "スクロール連動アニメ（バリエーション 3）",
+      "prompt": "animation-timeline: scroll()/view()でパララックスや進捗バーを作れ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 395,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "SVGストローク描画（バリエーション 3）",
+      "prompt": "stroke-dasharrayとstroke-dashoffsetで線画アニメーションを作れ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 396,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "レスポンシブSVG（バリエーション 3）",
+      "prompt": "viewBoxとpreserveAspectRatioを適切に設定し、拡大縮小に対応せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 397,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "モーション配慮（バリエーション 3）",
+      "prompt": "@media (prefers-reduced-motion: reduce)でアニメーションを抑制せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 398,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "スケルトンローディング（バリエーション 3）",
+      "prompt": "グラデーション移動で読み込み中のプレースホルダーを作れ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 399,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "3Dカードフリップ（バリエーション 3）",
+      "prompt": "perspective, transform-style: preserve-3d, backface-visibilityで裏表反転を作れ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 400,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "キーフレーム状態制御（バリエーション 3）",
+      "prompt": "animation-play-stateとhoverを組み合わせて一時停止・再開を実装せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 401,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "GPU合成アニメーション（バリエーション 4）",
+      "prompt": "transformとopacityのみを使い、60fpsを維持するスライドを作れ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 402,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "イージング設計（バリエーション 4）",
+      "prompt": "cubic-bezier()やlinear()カーブで自然なバウンス・減速を表現せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 403,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "@starting-style入門（バリエーション 4）",
+      "prompt": "DOM追加やpopover表示時のフェードインをCSSのみで実装せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 404,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "スクロール連動アニメ（バリエーション 4）",
+      "prompt": "animation-timeline: scroll()/view()でパララックスや進捗バーを作れ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 405,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "SVGストローク描画（バリエーション 4）",
+      "prompt": "stroke-dasharrayとstroke-dashoffsetで線画アニメーションを作れ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 406,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "レスポンシブSVG（バリエーション 4）",
+      "prompt": "viewBoxとpreserveAspectRatioを適切に設定し、拡大縮小に対応せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 407,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "モーション配慮（バリエーション 4）",
+      "prompt": "@media (prefers-reduced-motion: reduce)でアニメーションを抑制せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 408,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "スケルトンローディング（バリエーション 4）",
+      "prompt": "グラデーション移動で読み込み中のプレースホルダーを作れ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 409,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "3Dカードフリップ（バリエーション 4）",
+      "prompt": "perspective, transform-style: preserve-3d, backface-visibilityで裏表反転を作れ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 410,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "キーフレーム状態制御（バリエーション 4）",
+      "prompt": "animation-play-stateとhoverを組み合わせて一時停止・再開を実装せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 411,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "GPU合成アニメーション（バリエーション 5）",
+      "prompt": "transformとopacityのみを使い、60fpsを維持するスライドを作れ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 412,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "イージング設計（バリエーション 5）",
+      "prompt": "cubic-bezier()やlinear()カーブで自然なバウンス・減速を表現せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 413,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "@starting-style入門（バリエーション 5）",
+      "prompt": "DOM追加やpopover表示時のフェードインをCSSのみで実装せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 414,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "スクロール連動アニメ（バリエーション 5）",
+      "prompt": "animation-timeline: scroll()/view()でパララックスや進捗バーを作れ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 415,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "SVGストローク描画（バリエーション 5）",
+      "prompt": "stroke-dasharrayとstroke-dashoffsetで線画アニメーションを作れ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 416,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "レスポンシブSVG（バリエーション 5）",
+      "prompt": "viewBoxとpreserveAspectRatioを適切に設定し、拡大縮小に対応せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 417,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "モーション配慮（バリエーション 5）",
+      "prompt": "@media (prefers-reduced-motion: reduce)でアニメーションを抑制せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 418,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "スケルトンローディング（バリエーション 5）",
+      "prompt": "グラデーション移動で読み込み中のプレースホルダーを作れ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 419,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "3Dカードフリップ（バリエーション 5）",
+      "prompt": "perspective, transform-style: preserve-3d, backface-visibilityで裏表反転を作れ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 420,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "キーフレーム状態制御（バリエーション 5）",
+      "prompt": "animation-play-stateとhoverを組み合わせて一時停止・再開を実装せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 421,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "GPU合成アニメーション（バリエーション 6）",
+      "prompt": "transformとopacityのみを使い、60fpsを維持するスライドを作れ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 422,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "イージング設計（バリエーション 6）",
+      "prompt": "cubic-bezier()やlinear()カーブで自然なバウンス・減速を表現せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 423,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "@starting-style入門（バリエーション 6）",
+      "prompt": "DOM追加やpopover表示時のフェードインをCSSのみで実装せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 424,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "スクロール連動アニメ（バリエーション 6）",
+      "prompt": "animation-timeline: scroll()/view()でパララックスや進捗バーを作れ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 425,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "SVGストローク描画（バリエーション 6）",
+      "prompt": "stroke-dasharrayとstroke-dashoffsetで線画アニメーションを作れ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 426,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "レスポンシブSVG（バリエーション 6）",
+      "prompt": "viewBoxとpreserveAspectRatioを適切に設定し、拡大縮小に対応せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 427,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "モーション配慮（バリエーション 6）",
+      "prompt": "@media (prefers-reduced-motion: reduce)でアニメーションを抑制せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 428,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "スケルトンローディング（バリエーション 6）",
+      "prompt": "グラデーション移動で読み込み中のプレースホルダーを作れ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 429,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "3Dカードフリップ（バリエーション 6）",
+      "prompt": "perspective, transform-style: preserve-3d, backface-visibilityで裏表反転を作れ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 430,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "キーフレーム状態制御（バリエーション 6）",
+      "prompt": "animation-play-stateとhoverを組み合わせて一時停止・再開を実装せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 431,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "GPU合成アニメーション（バリエーション 7）",
+      "prompt": "transformとopacityのみを使い、60fpsを維持するスライドを作れ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 432,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "イージング設計（バリエーション 7）",
+      "prompt": "cubic-bezier()やlinear()カーブで自然なバウンス・減速を表現せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 433,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "@starting-style入門（バリエーション 7）",
+      "prompt": "DOM追加やpopover表示時のフェードインをCSSのみで実装せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 434,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "スクロール連動アニメ（バリエーション 7）",
+      "prompt": "animation-timeline: scroll()/view()でパララックスや進捗バーを作れ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 435,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "SVGストローク描画（バリエーション 7）",
+      "prompt": "stroke-dasharrayとstroke-dashoffsetで線画アニメーションを作れ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 436,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "レスポンシブSVG（バリエーション 7）",
+      "prompt": "viewBoxとpreserveAspectRatioを適切に設定し、拡大縮小に対応せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 437,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "モーション配慮（バリエーション 7）",
+      "prompt": "@media (prefers-reduced-motion: reduce)でアニメーションを抑制せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 438,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "スケルトンローディング（バリエーション 7）",
+      "prompt": "グラデーション移動で読み込み中のプレースホルダーを作れ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 439,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "3Dカードフリップ（バリエーション 7）",
+      "prompt": "perspective, transform-style: preserve-3d, backface-visibilityで裏表反転を作れ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 440,
+      "section": "アニメーション・トランジション・SVG",
+      "difficulty": "上級",
+      "title": "キーフレーム状態制御（バリエーション 7）",
+      "prompt": "animation-play-stateとhoverを組み合わせて一時停止・再開を実装せよ。 エッジケース（長文・空要素・折り返し）を検証すること。"
+    },
+    {
+      "id": 441,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "スキップリンク",
+      "prompt": "キーボード操作時に本文へ直接ジャンプできるSkip to contentを実装せよ。"
+    },
+    {
+      "id": 442,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "ランドマークとARIA",
+      "prompt": "role/aria-label/aria-liveを適切に使い、スクリーンリーダー対応を行え。"
+    },
+    {
+      "id": 443,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "画像最適化（LCP）",
+      "prompt": "fetchpriority, decoding, sizesを設計してLCP画像を高速化せよ。"
+    },
+    {
+      "id": 444,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "クリティカルCSS",
+      "prompt": "ファーストビューに必要なスタイルを抽出し、レンダリングブロックを削減せよ。"
+    },
+    {
+      "id": 445,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "印刷用スタイルシート",
+      "prompt": "@media printでナビゲーションを隠し、改ページとURL表示を整えよ。"
+    },
+    {
+      "id": 446,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "構造化データ",
+      "prompt": "JSON-LD（Article/BreadcrumbList）をHTMLに組み込み検索リッチリザルトに対応せよ。"
+    },
+    {
+      "id": 447,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "高コントラストモード",
+      "prompt": "@media (forced-colors: active)でWindowsハイコントラスト表示を保護せよ。"
+    },
+    {
+      "id": 448,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "レイアウトシフト防止",
+      "prompt": "動的バナーやフォント切替によるCLSを最小化する設計を行え。"
+    },
+    {
+      "id": 449,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "フォームオートコンプリート",
+      "prompt": "autocomplete属性を適切に設定し、入力補助とセキュリティを両立せよ。"
+    },
+    {
+      "id": 450,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "SVGアクセシビリティ",
+      "prompt": "装飾用SVGにaria-hidden=\"true\"、意味のあるSVGにrole=\"img\"とtitleを付与せよ。"
+    },
+    {
+      "id": 451,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "スキップリンク（バリエーション 2）",
+      "prompt": "キーボード操作時に本文へ直接ジャンプできるSkip to contentを実装せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 452,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "ランドマークとARIA（バリエーション 2）",
+      "prompt": "role/aria-label/aria-liveを適切に使い、スクリーンリーダー対応を行え。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 453,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "画像最適化（LCP）（バリエーション 2）",
+      "prompt": "fetchpriority, decoding, sizesを設計してLCP画像を高速化せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 454,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "クリティカルCSS（バリエーション 2）",
+      "prompt": "ファーストビューに必要なスタイルを抽出し、レンダリングブロックを削減せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 455,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "印刷用スタイルシート（バリエーション 2）",
+      "prompt": "@media printでナビゲーションを隠し、改ページとURL表示を整えよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 456,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "構造化データ（バリエーション 2）",
+      "prompt": "JSON-LD（Article/BreadcrumbList）をHTMLに組み込み検索リッチリザルトに対応せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 457,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "高コントラストモード（バリエーション 2）",
+      "prompt": "@media (forced-colors: active)でWindowsハイコントラスト表示を保護せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 458,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "レイアウトシフト防止（バリエーション 2）",
+      "prompt": "動的バナーやフォント切替によるCLSを最小化する設計を行え。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 459,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "フォームオートコンプリート（バリエーション 2）",
+      "prompt": "autocomplete属性を適切に設定し、入力補助とセキュリティを両立せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 460,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "SVGアクセシビリティ（バリエーション 2）",
+      "prompt": "装飾用SVGにaria-hidden=\"true\"、意味のあるSVGにrole=\"img\"とtitleを付与せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。"
+    },
+    {
+      "id": 461,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "スキップリンク（バリエーション 3）",
+      "prompt": "キーボード操作時に本文へ直接ジャンプできるSkip to contentを実装せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 462,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "ランドマークとARIA（バリエーション 3）",
+      "prompt": "role/aria-label/aria-liveを適切に使い、スクリーンリーダー対応を行え。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 463,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "画像最適化（LCP）（バリエーション 3）",
+      "prompt": "fetchpriority, decoding, sizesを設計してLCP画像を高速化せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 464,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "クリティカルCSS（バリエーション 3）",
+      "prompt": "ファーストビューに必要なスタイルを抽出し、レンダリングブロックを削減せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 465,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "印刷用スタイルシート（バリエーション 3）",
+      "prompt": "@media printでナビゲーションを隠し、改ページとURL表示を整えよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 466,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "構造化データ（バリエーション 3）",
+      "prompt": "JSON-LD（Article/BreadcrumbList）をHTMLに組み込み検索リッチリザルトに対応せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 467,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "高コントラストモード（バリエーション 3）",
+      "prompt": "@media (forced-colors: active)でWindowsハイコントラスト表示を保護せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 468,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "レイアウトシフト防止（バリエーション 3）",
+      "prompt": "動的バナーやフォント切替によるCLSを最小化する設計を行え。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 469,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "フォームオートコンプリート（バリエーション 3）",
+      "prompt": "autocomplete属性を適切に設定し、入力補助とセキュリティを両立せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 470,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "SVGアクセシビリティ（バリエーション 3）",
+      "prompt": "装飾用SVGにaria-hidden=\"true\"、意味のあるSVGにrole=\"img\"とtitleを付与せよ。 ブラウザ互換性とフォールバック挙動を明記すること。"
+    },
+    {
+      "id": 471,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "スキップリンク（バリエーション 4）",
+      "prompt": "キーボード操作時に本文へ直接ジャンプできるSkip to contentを実装せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 472,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "ランドマークとARIA（バリエーション 4）",
+      "prompt": "role/aria-label/aria-liveを適切に使い、スクリーンリーダー対応を行え。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 473,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "画像最適化（LCP）（バリエーション 4）",
+      "prompt": "fetchpriority, decoding, sizesを設計してLCP画像を高速化せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 474,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "クリティカルCSS（バリエーション 4）",
+      "prompt": "ファーストビューに必要なスタイルを抽出し、レンダリングブロックを削減せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 475,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "印刷用スタイルシート（バリエーション 4）",
+      "prompt": "@media printでナビゲーションを隠し、改ページとURL表示を整えよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 476,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "構造化データ（バリエーション 4）",
+      "prompt": "JSON-LD（Article/BreadcrumbList）をHTMLに組み込み検索リッチリザルトに対応せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 477,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "高コントラストモード（バリエーション 4）",
+      "prompt": "@media (forced-colors: active)でWindowsハイコントラスト表示を保護せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 478,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "レイアウトシフト防止（バリエーション 4）",
+      "prompt": "動的バナーやフォント切替によるCLSを最小化する設計を行え。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 479,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "フォームオートコンプリート（バリエーション 4）",
+      "prompt": "autocomplete属性を適切に設定し、入力補助とセキュリティを両立せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 480,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "SVGアクセシビリティ（バリエーション 4）",
+      "prompt": "装飾用SVGにaria-hidden=\"true\"、意味のあるSVGにrole=\"img\"とtitleを付与せよ。 キーボード操作とフォーカス可視化を満たすこと。"
+    },
+    {
+      "id": 481,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "スキップリンク（バリエーション 5）",
+      "prompt": "キーボード操作時に本文へ直接ジャンプできるSkip to contentを実装せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 482,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "ランドマークとARIA（バリエーション 5）",
+      "prompt": "role/aria-label/aria-liveを適切に使い、スクリーンリーダー対応を行え。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 483,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "画像最適化（LCP）（バリエーション 5）",
+      "prompt": "fetchpriority, decoding, sizesを設計してLCP画像を高速化せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 484,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "クリティカルCSS（バリエーション 5）",
+      "prompt": "ファーストビューに必要なスタイルを抽出し、レンダリングブロックを削減せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 485,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "印刷用スタイルシート（バリエーション 5）",
+      "prompt": "@media printでナビゲーションを隠し、改ページとURL表示を整えよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 486,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "構造化データ（バリエーション 5）",
+      "prompt": "JSON-LD（Article/BreadcrumbList）をHTMLに組み込み検索リッチリザルトに対応せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 487,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "高コントラストモード（バリエーション 5）",
+      "prompt": "@media (forced-colors: active)でWindowsハイコントラスト表示を保護せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 488,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "レイアウトシフト防止（バリエーション 5）",
+      "prompt": "動的バナーやフォント切替によるCLSを最小化する設計を行え。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 489,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "フォームオートコンプリート（バリエーション 5）",
+      "prompt": "autocomplete属性を適切に設定し、入力補助とセキュリティを両立せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 490,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "SVGアクセシビリティ（バリエーション 5）",
+      "prompt": "装飾用SVGにaria-hidden=\"true\"、意味のあるSVGにrole=\"img\"とtitleを付与せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。"
+    },
+    {
+      "id": 491,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "スキップリンク（バリエーション 6）",
+      "prompt": "キーボード操作時に本文へ直接ジャンプできるSkip to contentを実装せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 492,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "ランドマークとARIA（バリエーション 6）",
+      "prompt": "role/aria-label/aria-liveを適切に使い、スクリーンリーダー対応を行え。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 493,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "画像最適化（LCP）（バリエーション 6）",
+      "prompt": "fetchpriority, decoding, sizesを設計してLCP画像を高速化せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 494,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "クリティカルCSS（バリエーション 6）",
+      "prompt": "ファーストビューに必要なスタイルを抽出し、レンダリングブロックを削減せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 495,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "印刷用スタイルシート（バリエーション 6）",
+      "prompt": "@media printでナビゲーションを隠し、改ページとURL表示を整えよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 496,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "構造化データ（バリエーション 6）",
+      "prompt": "JSON-LD（Article/BreadcrumbList）をHTMLに組み込み検索リッチリザルトに対応せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 497,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "高コントラストモード（バリエーション 6）",
+      "prompt": "@media (forced-colors: active)でWindowsハイコントラスト表示を保護せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 498,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "レイアウトシフト防止（バリエーション 6）",
+      "prompt": "動的バナーやフォント切替によるCLSを最小化する設計を行え。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 499,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "フォームオートコンプリート（バリエーション 6）",
+      "prompt": "autocomplete属性を適切に設定し、入力補助とセキュリティを両立せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    },
+    {
+      "id": 500,
+      "section": "アクセシビリティ・SEO・パフォーマンス",
+      "difficulty": "上級",
+      "title": "SVGアクセシビリティ（バリエーション 6）",
+      "prompt": "装飾用SVGにaria-hidden=\"true\"、意味のあるSVGにrole=\"img\"とtitleを付与せよ。 再利用可能なCSS変数とコンポーネント分割を設計すること。"
+    }
+  ]
+}
