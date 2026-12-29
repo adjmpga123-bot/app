@@ -1,0 +1,22 @@
+[
+  { "id": 1, "level": "basic", "question": "リストの長さを取得する組み込み関数はどれ？", "code": "len([1, 2, 3])", "options": ["len()", "size()", "count()", "length()"], "answer": 0, "explanation": "シーケンスやコレクションの要素数は len() で取得します。" },
+  { "id": 2, "level": "basic", "question": "文字列を空白で分割してリストにするメソッドは？", "code": "\"a b c\".____()", "options": ["split", "slice", "explode", "tokenize"], "answer": 0, "explanation": "split() は区切り文字で分割したリストを返します。" },
+  { "id": 3, "level": "basic", "question": "リストの末尾要素を取り出して削除するメソッドは？", "code": "x = [1, 2, 3]\nx.____()", "options": ["pop", "shift", "remove_last", "pull"], "answer": 0, "explanation": "pop() は末尾（または指定インデックス）の要素を取り出します。" },
+  { "id": 4, "level": "basic", "question": "例外を捕捉するための構文はどれ？", "options": ["try / except", "try / catch", "attempt / rescue", "guard / handle"], "answer": 0, "explanation": "Pythonの例外処理は try / except を使います。" },
+  { "id": 5, "level": "basic", "question": "重複を許さない集合を作るリテラルはどれ？", "code": "s = {1, 2, 2, 3}", "options": ["set", "tuple", "dict", "frozenset_lit"], "answer": 0, "explanation": "{要素, ...} で set（集合）が作れます。" },
+  { "id": 6, "level": "basic", "question": "整数除算（切り捨て除算）の演算子は？", "code": "7 ____ 2", "options": ["//", "/", "%", "**"], "answer": 0, "explanation": "// は商の整数部分（床除算）を返します。" },
+  { "id": 7, "level": "basic", "question": "べき乗を表す演算子は？", "code": "2 ____ 3", "options": ["**", "^", "pow", "^^"], "answer": 0, "explanation": "Pythonでは ** でべき乗を計算します。" },
+  { "id": 8, "level": "basic", "question": "Noneかどうかを判定するときの推奨比較は？", "code": "if x ____ None:", "options": ["is", "==", "===", "eq"], "answer": 0, "explanation": "None との同一性判定は is を使うのがPEP 8の推奨です。" },
+  { "id": 9, "level": "basic", "question": "無名関数（ラムダ式）を定義するキーワードは？", "code": "f = ____ x: x * 2", "options": ["lambda", "fn", "arrow", "def"], "answer": 0, "explanation": "短い無名関数は lambda 引数: 式 で書きます。" },
+  { "id": 10, "level": "basic", "question": "インデックスと要素を同時に取り出す関数は？", "code": "for i, v in ____(items):", "options": ["enumerate", "zip", "range", "items"], "answer": 0, "explanation": "enumerate() は (インデックス, 要素) のタプルを生成します。" },
+  { "id": 11, "level": "intermediate", "question": "複数イテラブルを要素ごとに束ねる関数は？", "code": "for a, b in ____(xs, ys):", "options": ["zip", "pair", "merge", "concat"], "answer": 0, "explanation": "zip() で複数シーケンスを並列に走査できます。" },
+  { "id": 12, "level": "intermediate", "question": "辞書のキー・値ペアを反復するメソッドは？", "code": "for k, v in d.____():", "options": ["items", "entries", "pairs", "kv"], "answer": 0, "explanation": "dict.items() は (key, value) のビューを返します。" },
+  { "id": 13, "level": "intermediate", "question": "イテラブルの全要素が真か判定する関数は？", "code": "all(conds)", "options": ["all()", "any()", "every()", "some()"], "answer": 0, "explanation": "all() は全て真なら True、any() は1つでも真なら True です。" },
+  { "id": 14, "level": "intermediate", "question": "リストを書き換えずに昇順の新リストを返す関数は？", "code": "b = ____(a)", "options": ["sorted", "sort", "order", "arrange"], "answer": 0, "explanation": "sorted() は新リストを返し、list.sort() はインプレースで並び替えます。" },
+  { "id": 15, "level": "intermediate", "question": "文字列リストをカンマ区切りで結合する書き方は？", "code": "____.join(['a', 'b'])", "options": ["','", "join(',')", "list(',')", "sep(',')"], "answer": 0, "explanation": "区切り文字側で .join(iterable) を呼び出します。" },
+  { "id": 16, "level": "intermediate", "question": "関数やメソッドを包む構文 @decorator の目的は？", "options": ["振る舞いの拡張・ラップ", "型キャスト", "非同期化", "メモリ解放"], "answer": 0, "explanation": "デコレータは関数を受け取って別の関数を返す高階関数の糖衣構文です。" },
+  { "id": 17, "level": "intermediate", "question": "ジェネレータ関数から値を返すキーワードは？", "options": ["yield", "return_stream", "emit", "pipe"], "answer": 0, "explanation": "yield を使うと状態を保持したまま遅延評価できます。" },
+  { "id": 18, "level": "intermediate", "question": "可変長の位置引数をタプルで受け取る記法は？", "code": "def f(____args):", "options": ["*", "**", "&", "@"], "answer": 0, "explanation": "*args は位置引数タプル、**kwargs はキーワード引数辞書を受け取ります。" },
+  { "id": 19, "level": "intermediate", "question": "データクラスを簡潔に定義するデコレータは？", "options": ["@dataclass", "@record", "@struct", "@model"], "answer": 0, "explanation": "dataclasses モジュールの @dataclass で __init__ や __repr__ を自動生成できます。" },
+  { "id": 20, "level": "intermediate", "question": "仮想環境（標準ライブラリ）を作成するコマンドは？", "code": "python -m ____ .venv", "options": ["venv", "env", "pipenv", "conda"], "answer": 0, "explanation": "標準の仮想環境作成モジュールは venv です。" }
+]
