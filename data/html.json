@@ -1,22 +1,4006 @@
-[
-  { "id": 1, "level": "basic", "question": "HTML5の文書型宣言として正しいものは？", "options": ["<!DOCTYPE html>", "<html5>", "<doctype html5>", "<?html?>"], "answer": 0, "explanation": "HTML5では <!DOCTYPE html> を先頭に書きます。" },
-  { "id": 2, "level": "basic", "question": "ブラウザのタブに表示されるタイトルを指定するタグは？", "options": ["<title>", "<meta>", "<head>", "<caption>"], "answer": 0, "explanation": "<title> は <head> 内に記述します。" },
-  { "id": 3, "level": "basic", "question": "水平線（区切り）を表す空要素は？", "options": ["<hr>", "<br>", "<line>", "<divider>"], "answer": 0, "explanation": "<hr> はテーマの区切りを表す要素です。" },
-  { "id": 4, "level": "basic", "question": "番号付きリストを作るタグは？", "options": ["<ol>", "<ul>", "<dl>", "<menu>"], "answer": 0, "explanation": "<ol> は順序ありリスト、<ul> は順序なしリストです。" },
-  { "id": 5, "level": "basic", "question": "テーブルの見出しセルを表すタグは？", "options": ["<th>", "<td>", "<tr>", "<thead>"], "answer": 0, "explanation": "<th> は見出しセル、<td> はデータセルです。" },
-  { "id": 6, "level": "basic", "question": "外部リンクで opener 経由の脆弱性を防ぐ属性値は？", "code": "<a href='...' target='_blank' rel='____'>", "options": ["noopener", "nofollow", "noreferrer_only", "sandbox"], "answer": 0, "explanation": "noopener（必要に応じて noreferrer）を指定します。" },
-  { "id": 7, "level": "basic", "question": "ドロップダウン選択欄を作る要素は？", "options": ["<select>", "<dropdown>", "<datalist>", "<combo>"], "answer": 0, "explanation": "<select> と <option> を組み合わせて使います。" },
-  { "id": 8, "level": "basic", "question": "複数行テキスト入力欄を作る要素は？", "options": ["<textarea>", "<input type='multi'>", "<multiline>", "<textbox>"], "answer": 0, "explanation": "複数行の入力には <textarea> を使います。" },
-  { "id": 9, "level": "basic", "question": "記事や独立した投稿単位を表す要素は？", "options": ["<article>", "<aside>", "<nav>", "<footer>"], "answer": 0, "explanation": "<article> は自己完結したコンテンツを表します。" },
-  { "id": 10, "level": "basic", "question": "補足情報やサイドバーを表す要素は？", "options": ["<aside>", "<main>", "<section>", "<header>"], "answer": 0, "explanation": "<aside> は本文と間接的に関連する補足領域です。" },
-  { "id": 11, "level": "intermediate", "question": "開閉可能なアコーディオンUIを作る要素の組み合わせは？", "options": ["<details> と <summary>", "<accordion> と <title>", "<fold> と <label>", "<dialog> と <open>"], "answer": 0, "explanation": "<details> の中に <summary> を置くと標準で開閉できます。" },
-  { "id": 12, "level": "intermediate", "question": "画面幅やDPIに応じて画像を出し分ける要素は？", "options": ["<picture>", "<canvas>", "<source-set>", "<figure>"], "answer": 0, "explanation": "<picture> と <source media='...'> でレスポンシブ画像を制御できます。" },
-  { "id": 13, "level": "intermediate", "question": "入力欄のプレースホルダと別で必須を示す属性は？", "options": ["required", "mandatory", "must", "valid"], "answer": 0, "explanation": "required 属性で送信時の必須チェックが有効になります。" },
-  { "id": 14, "level": "intermediate", "question": "ラベル要素とinputを明示的に紐づける属性は？", "code": "<label ____='mail'>メール</label>", "options": ["for", "target", "link", "idref"], "answer": 0, "explanation": "label の for 属性と input の id を一致させます。" },
-  { "id": 15, "level": "intermediate", "question": "スクリプトのHTML解析ブロックを防ぎつつ順序実行する属性は？", "code": "<script src='app.js' ____></script>", "options": ["defer", "async_sync", "inline", "lock"], "answer": 0, "explanation": "defer はHTMLパース完了後に記述順で実行します。" },
-  { "id": 16, "level": "intermediate", "question": "カスタムデータ属性の正しい命名プレフィックスは？", "options": ["data-", "custom-", "meta-", "x-"], "answer": 0, "explanation": "data- で始まる属性は JS の dataset から参照できます。" },
-  { "id": 17, "level": "intermediate", "question": "フォームの送信先URLを指定する属性は？", "code": "<form ____='/submit' method='post'>", "options": ["action", "to", "href", "endpoint"], "answer": 0, "explanation": "action 属性に送信先URLを指定します。" },
-  { "id": 18, "level": "intermediate", "question": "SVGの描画領域を定義する要素は？", "options": ["<svg>", "<vector>", "<draw>", "<path-root>"], "answer": 0, "explanation": "<svg> 内に <path> や <circle> を配置します。" },
-  { "id": 19, "level": "intermediate", "question": "モーダルダイアログを扱う標準要素は？", "options": ["<dialog>", "<modal>", "<popup>", "<sheet>"], "answer": 0, "explanation": "<dialog> は showModal() でモーダル表示できます。" },
-  { "id": 20, "level": "intermediate", "question": "検索エンジンにインデックスさせないmeta指定は？", "options": ["noindex", "nofollow-page", "hidden-bot", "skip-crawl"], "answer": 0, "explanation": "<meta name='robots' content='noindex'> で検索除外を指定します。" }
-]
+{
+  "language": "html",
+  "total": 500,
+  "problems": [
+    {
+      "id": 1,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "HTML5基本テンプレート",
+      "prompt": "DOCTYPE宣言、lang属性、文字コード指定を含む最小限のHTML文書を作成せよ。",
+      "language": "html"
+    },
+    {
+      "id": 2,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "見出しと段落",
+      "prompt": "h1〜h6とp要素を適切に使い分け、記事のアウトラインを構成せよ。",
+      "language": "html"
+    },
+    {
+      "id": 3,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リスト要素",
+      "prompt": "順序ありリスト（ol）と順序なしリスト（ul）、定義リスト（dl）を実装せよ。",
+      "language": "html"
+    },
+    {
+      "id": 4,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リンクと属性",
+      "prompt": "外部リンクを別タブで開き、noopener/noreferrerを付与するaタグを作成せよ。",
+      "language": "html"
+    },
+    {
+      "id": 5,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "画像と代替テキスト",
+      "prompt": "alt属性・width・heightを指定したimg要素とpicture要素による出し分けを記述せよ。",
+      "language": "html"
+    },
+    {
+      "id": 6,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "セマンティックレイアウト",
+      "prompt": "header, nav, main, article, aside, footerを用いたページ骨格を作成せよ。",
+      "language": "html"
+    },
+    {
+      "id": 7,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "表組みの基本",
+      "prompt": "caption, thead, tbody, tfoot, th(scope)を使ったアクセシブルなtableを作成せよ。",
+      "language": "html"
+    },
+    {
+      "id": 8,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "フォーム入力要素",
+      "prompt": "labelとinputを紐付け、text, email, password, checkbox, radioを配置せよ。",
+      "language": "html"
+    },
+    {
+      "id": 9,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メディア埋め込み",
+      "prompt": "video/audio要素にフォールバックとキャプション（track）を設定せよ。",
+      "language": "html"
+    },
+    {
+      "id": 10,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メタタグとOGP",
+      "prompt": "viewport設定、description、Open Graph Protocolのmetaタグを記述せよ。",
+      "language": "html"
+    },
+    {
+      "id": 11,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "fieldsetとlegend",
+      "prompt": "関連する入力群をfieldset/legendでグループ化し、支援技術に伝えよ。",
+      "language": "html"
+    },
+    {
+      "id": 12,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "datalist補完",
+      "prompt": "inputとdatalistを組み合わせて候補付きテキスト入力を実装せよ。",
+      "language": "html"
+    },
+    {
+      "id": 13,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "出力要素output",
+      "prompt": "計算結果やスライダー値を動的に示すoutput要素を配置せよ。",
+      "language": "html"
+    },
+    {
+      "id": 14,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "ネイティブ検証属性",
+      "prompt": "required, pattern, min, max, minlength, maxlengthを適切に設定せよ。",
+      "language": "html"
+    },
+    {
+      "id": 15,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "detailsとsummary",
+      "prompt": "JSなしで開閉できるFAQや注釈ブロックを実装せよ。",
+      "language": "html"
+    },
+    {
+      "id": 16,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "dialogモーダル",
+      "prompt": "showModal()前提のdialog要素と閉じるボタン・キャンセル挙動を設計せよ。",
+      "language": "html"
+    },
+    {
+      "id": 17,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "popover属性",
+      "prompt": "popover属性とpopovertargetを用いた軽量ポップオーバーを実装せよ。",
+      "language": "html"
+    },
+    {
+      "id": 18,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "autocomplete設計",
+      "prompt": "住所・決済・認証フォームに適切なautocompleteトークンを付与せよ。",
+      "language": "html"
+    },
+    {
+      "id": 19,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "inputmodeとtype",
+      "prompt": "数字・電話・検索・URL入力に最適なtypeとinputmodeを選定せよ。",
+      "language": "html"
+    },
+    {
+      "id": 20,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "複数ファイルアップロード",
+      "prompt": "accept, multiple, capture属性を用いたファイル選択UIを構成せよ。",
+      "language": "html"
+    },
+    {
+      "id": 21,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "レスポンシブpicture",
+      "prompt": "アートディレクションとWebP/AVIFフォールバックをpictureで記述せよ。",
+      "language": "html"
+    },
+    {
+      "id": 22,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "srcsetとsizes",
+      "prompt": "高DPIディスプレイとレイアウト幅に応じたsrcset/sizesを設計せよ。",
+      "language": "html"
+    },
+    {
+      "id": 23,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "iframeサンドボックス",
+      "prompt": "外部埋め込みにsandbox属性とallow属性を最小権限で付与せよ。",
+      "language": "html"
+    },
+    {
+      "id": 24,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "SVGインライン構造",
+      "prompt": "title, desc, viewBoxを備えたアクセシブルなインラインSVGを書け。",
+      "language": "html"
+    },
+    {
+      "id": 25,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "SVG再利用symbol",
+      "prompt": "defs/symbolとuseでアイコンスプライトを定義・参照せよ。",
+      "language": "html"
+    },
+    {
+      "id": 26,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "canvasフォールバック",
+      "prompt": "canvas要素に代替テキストとリサイズ対応の初期構造を用意せよ。",
+      "language": "html"
+    },
+    {
+      "id": 27,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "WebVTT字幕",
+      "prompt": "複数言語のtrack要素とkind属性（subtitles/captions/descriptions）を設定せよ。",
+      "language": "html"
+    },
+    {
+      "id": 28,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "遅延読み込み",
+      "prompt": "loading=\"lazy\"とdecoding=\"async\"の適用基準をマークアップで示せ。",
+      "language": "html"
+    },
+    {
+      "id": 29,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "figureとfigcaption",
+      "prompt": "図表・コード例・引用にfigure/figcaptionを適切に紐付けよ。",
+      "language": "html"
+    },
+    {
+      "id": 30,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "外部リソース整合性",
+      "prompt": "script/linkにcrossoriginとintegrity（SRI）を設定せよ。",
+      "language": "html"
+    },
+    {
+      "id": 31,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "ランドマーク設計",
+      "prompt": "banner, navigation, main, complementary, contentinfoの重複を避けよ。",
+      "language": "html"
+    },
+    {
+      "id": 32,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "WAI-ARIAロール",
+      "prompt": "tablist/tab/tabpanelのセマンティックなHTML構造と属性を設計せよ。",
+      "language": "html"
+    },
+    {
+      "id": 33,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "ライブリージョン",
+      "prompt": "aria-live, role=\"status\", role=\"alert\"の使い分けをマークアップせよ。",
+      "language": "html"
+    },
+    {
+      "id": 34,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "多言語とhreflang",
+      "prompt": "link rel=\"alternate\" hreflangとlang属性による国際化対応を記述せよ。",
+      "language": "html"
+    },
+    {
+      "id": 35,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "正規化とインデックス制御",
+      "prompt": "canonical, robots meta, noindex/nofollowを適切に配置せよ。",
+      "language": "html"
+    },
+    {
+      "id": 36,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "JSON-LD構造化データ",
+      "prompt": "Article, Organization, FAQPageのJSON-LDをHTMLに組み込め。",
+      "language": "html"
+    },
+    {
+      "id": 37,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "プリロードとプリコネクト",
+      "prompt": "rel=\"preload\", rel=\"preconnect\", modulepreloadを設計せよ。",
+      "language": "html"
+    },
+    {
+      "id": 38,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "フォームエラー関連付け",
+      "prompt": "aria-invalidとaria-describedbyでエラー文言を紐付けよ。",
+      "language": "html"
+    },
+    {
+      "id": 39,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "スキップリンク構造",
+      "prompt": "先頭付近に本文へ飛ぶアンカーリンクとターゲット要素を配置せよ。",
+      "language": "html"
+    },
+    {
+      "id": 40,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "印刷・引用メタ情報",
+      "prompt": "time要素のdatetime属性、cite属性、q/blockquoteを正しく使え。",
+      "language": "html"
+    },
+    {
+      "id": 41,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "template要素",
+      "prompt": "クライアント描画用の再利用可能なHTML断片をtemplateで定義せよ。",
+      "language": "html"
+    },
+    {
+      "id": 42,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "slotとShadow DOM構造",
+      "prompt": "名前付きslotとフォールバックコンテンツをHTMLで設計せよ。",
+      "language": "html"
+    },
+    {
+      "id": 43,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "カスタムデータ属性",
+      "prompt": "data-*属性で状態・ID・設定値を安全に表現せよ。",
+      "language": "html"
+    },
+    {
+      "id": 44,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "inert属性による非活性化",
+      "prompt": "背景コンテンツの操作・フォーカスをinert属性で抑止せよ。",
+      "language": "html"
+    },
+    {
+      "id": 45,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "CSPとnonce配置",
+      "prompt": "インラインスクリプト/スタイル制御を前提としたHTML構造を整えよ。",
+      "language": "html"
+    },
+    {
+      "id": 46,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "referrerPolicy制御",
+      "prompt": "リンク・画像・iframeごとのreferrerpolicy属性を設計せよ。",
+      "language": "html"
+    },
+    {
+      "id": 47,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "フォーム送信制御",
+      "prompt": "method, enctype, novalidate, formactionの使い分けを示せ。",
+      "language": "html"
+    },
+    {
+      "id": 48,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "番号付き引用と脚注",
+      "prompt": "sup/aによる脚注参照とol/liによる参照リストを相互リンクせよ。",
+      "language": "html"
+    },
+    {
+      "id": 49,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "ルビと発音注釈",
+      "prompt": "ruby, rt, rpを用いて日本語・多言語のルビ表記を実装せよ。",
+      "language": "html"
+    },
+    {
+      "id": 50,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "HTMLバリデーション設計",
+      "prompt": "曖昧なdiv乱用を排し、HTML Living Standard準拠の文書を作れ。",
+      "language": "html"
+    },
+    {
+      "id": 51,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "HTML5基本テンプレート（バリエーション 2）",
+      "prompt": "DOCTYPE宣言、lang属性、文字コード指定を含む最小限のHTML文書を作成せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 52,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "見出しと段落（バリエーション 2）",
+      "prompt": "h1〜h6とp要素を適切に使い分け、記事のアウトラインを構成せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 53,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リスト要素（バリエーション 2）",
+      "prompt": "順序ありリスト（ol）と順序なしリスト（ul）、定義リスト（dl）を実装せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 54,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リンクと属性（バリエーション 2）",
+      "prompt": "外部リンクを別タブで開き、noopener/noreferrerを付与するaタグを作成せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 55,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "画像と代替テキスト（バリエーション 2）",
+      "prompt": "alt属性・width・heightを指定したimg要素とpicture要素による出し分けを記述せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 56,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "セマンティックレイアウト（バリエーション 2）",
+      "prompt": "header, nav, main, article, aside, footerを用いたページ骨格を作成せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 57,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "表組みの基本（バリエーション 2）",
+      "prompt": "caption, thead, tbody, tfoot, th(scope)を使ったアクセシブルなtableを作成せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 58,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "フォーム入力要素（バリエーション 2）",
+      "prompt": "labelとinputを紐付け、text, email, password, checkbox, radioを配置せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 59,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メディア埋め込み（バリエーション 2）",
+      "prompt": "video/audio要素にフォールバックとキャプション（track）を設定せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 60,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メタタグとOGP（バリエーション 2）",
+      "prompt": "viewport設定、description、Open Graph Protocolのmetaタグを記述せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 61,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "fieldsetとlegend（バリエーション 2）",
+      "prompt": "関連する入力群をfieldset/legendでグループ化し、支援技術に伝えよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 62,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "datalist補完（バリエーション 2）",
+      "prompt": "inputとdatalistを組み合わせて候補付きテキスト入力を実装せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 63,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "出力要素output（バリエーション 2）",
+      "prompt": "計算結果やスライダー値を動的に示すoutput要素を配置せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 64,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "ネイティブ検証属性（バリエーション 2）",
+      "prompt": "required, pattern, min, max, minlength, maxlengthを適切に設定せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 65,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "detailsとsummary（バリエーション 2）",
+      "prompt": "JSなしで開閉できるFAQや注釈ブロックを実装せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 66,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "dialogモーダル（バリエーション 2）",
+      "prompt": "showModal()前提のdialog要素と閉じるボタン・キャンセル挙動を設計せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 67,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "popover属性（バリエーション 2）",
+      "prompt": "popover属性とpopovertargetを用いた軽量ポップオーバーを実装せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 68,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "autocomplete設計（バリエーション 2）",
+      "prompt": "住所・決済・認証フォームに適切なautocompleteトークンを付与せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 69,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "inputmodeとtype（バリエーション 2）",
+      "prompt": "数字・電話・検索・URL入力に最適なtypeとinputmodeを選定せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 70,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "複数ファイルアップロード（バリエーション 2）",
+      "prompt": "accept, multiple, capture属性を用いたファイル選択UIを構成せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 71,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "レスポンシブpicture（バリエーション 2）",
+      "prompt": "アートディレクションとWebP/AVIFフォールバックをpictureで記述せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 72,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "srcsetとsizes（バリエーション 2）",
+      "prompt": "高DPIディスプレイとレイアウト幅に応じたsrcset/sizesを設計せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 73,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "iframeサンドボックス（バリエーション 2）",
+      "prompt": "外部埋め込みにsandbox属性とallow属性を最小権限で付与せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 74,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "SVGインライン構造（バリエーション 2）",
+      "prompt": "title, desc, viewBoxを備えたアクセシブルなインラインSVGを書け。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 75,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "SVG再利用symbol（バリエーション 2）",
+      "prompt": "defs/symbolとuseでアイコンスプライトを定義・参照せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 76,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "canvasフォールバック（バリエーション 2）",
+      "prompt": "canvas要素に代替テキストとリサイズ対応の初期構造を用意せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 77,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "WebVTT字幕（バリエーション 2）",
+      "prompt": "複数言語のtrack要素とkind属性（subtitles/captions/descriptions）を設定せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 78,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "遅延読み込み（バリエーション 2）",
+      "prompt": "loading=\"lazy\"とdecoding=\"async\"の適用基準をマークアップで示せ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 79,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "figureとfigcaption（バリエーション 2）",
+      "prompt": "図表・コード例・引用にfigure/figcaptionを適切に紐付けよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 80,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "外部リソース整合性（バリエーション 2）",
+      "prompt": "script/linkにcrossoriginとintegrity（SRI）を設定せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 81,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "ランドマーク設計（バリエーション 2）",
+      "prompt": "banner, navigation, main, complementary, contentinfoの重複を避けよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 82,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "WAI-ARIAロール（バリエーション 2）",
+      "prompt": "tablist/tab/tabpanelのセマンティックなHTML構造と属性を設計せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 83,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "ライブリージョン（バリエーション 2）",
+      "prompt": "aria-live, role=\"status\", role=\"alert\"の使い分けをマークアップせよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 84,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "多言語とhreflang（バリエーション 2）",
+      "prompt": "link rel=\"alternate\" hreflangとlang属性による国際化対応を記述せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 85,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "正規化とインデックス制御（バリエーション 2）",
+      "prompt": "canonical, robots meta, noindex/nofollowを適切に配置せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 86,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "JSON-LD構造化データ（バリエーション 2）",
+      "prompt": "Article, Organization, FAQPageのJSON-LDをHTMLに組み込め。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 87,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "プリロードとプリコネクト（バリエーション 2）",
+      "prompt": "rel=\"preload\", rel=\"preconnect\", modulepreloadを設計せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 88,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "フォームエラー関連付け（バリエーション 2）",
+      "prompt": "aria-invalidとaria-describedbyでエラー文言を紐付けよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 89,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "スキップリンク構造（バリエーション 2）",
+      "prompt": "先頭付近に本文へ飛ぶアンカーリンクとターゲット要素を配置せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 90,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "印刷・引用メタ情報（バリエーション 2）",
+      "prompt": "time要素のdatetime属性、cite属性、q/blockquoteを正しく使え。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 91,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "template要素（バリエーション 2）",
+      "prompt": "クライアント描画用の再利用可能なHTML断片をtemplateで定義せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 92,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "slotとShadow DOM構造（バリエーション 2）",
+      "prompt": "名前付きslotとフォールバックコンテンツをHTMLで設計せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 93,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "カスタムデータ属性（バリエーション 2）",
+      "prompt": "data-*属性で状態・ID・設定値を安全に表現せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 94,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "inert属性による非活性化（バリエーション 2）",
+      "prompt": "背景コンテンツの操作・フォーカスをinert属性で抑止せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 95,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "CSPとnonce配置（バリエーション 2）",
+      "prompt": "インラインスクリプト/スタイル制御を前提としたHTML構造を整えよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 96,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "referrerPolicy制御（バリエーション 2）",
+      "prompt": "リンク・画像・iframeごとのreferrerpolicy属性を設計せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 97,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "フォーム送信制御（バリエーション 2）",
+      "prompt": "method, enctype, novalidate, formactionの使い分けを示せ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 98,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "番号付き引用と脚注（バリエーション 2）",
+      "prompt": "sup/aによる脚注参照とol/liによる参照リストを相互リンクせよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 99,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "ルビと発音注釈（バリエーション 2）",
+      "prompt": "ruby, rt, rpを用いて日本語・多言語のルビ表記を実装せよ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 100,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "HTMLバリデーション設計（バリエーション 2）",
+      "prompt": "曖昧なdiv乱用を排し、HTML Living Standard準拠の文書を作れ。 セマンティクス・レスポンシブ対応・アクセシビリティを考慮すること。",
+      "language": "html"
+    },
+    {
+      "id": 101,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "HTML5基本テンプレート（バリエーション 3）",
+      "prompt": "DOCTYPE宣言、lang属性、文字コード指定を含む最小限のHTML文書を作成せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 102,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "見出しと段落（バリエーション 3）",
+      "prompt": "h1〜h6とp要素を適切に使い分け、記事のアウトラインを構成せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 103,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リスト要素（バリエーション 3）",
+      "prompt": "順序ありリスト（ol）と順序なしリスト（ul）、定義リスト（dl）を実装せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 104,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リンクと属性（バリエーション 3）",
+      "prompt": "外部リンクを別タブで開き、noopener/noreferrerを付与するaタグを作成せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 105,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "画像と代替テキスト（バリエーション 3）",
+      "prompt": "alt属性・width・heightを指定したimg要素とpicture要素による出し分けを記述せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 106,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "セマンティックレイアウト（バリエーション 3）",
+      "prompt": "header, nav, main, article, aside, footerを用いたページ骨格を作成せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 107,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "表組みの基本（バリエーション 3）",
+      "prompt": "caption, thead, tbody, tfoot, th(scope)を使ったアクセシブルなtableを作成せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 108,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "フォーム入力要素（バリエーション 3）",
+      "prompt": "labelとinputを紐付け、text, email, password, checkbox, radioを配置せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 109,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メディア埋め込み（バリエーション 3）",
+      "prompt": "video/audio要素にフォールバックとキャプション（track）を設定せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 110,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メタタグとOGP（バリエーション 3）",
+      "prompt": "viewport設定、description、Open Graph Protocolのmetaタグを記述せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 111,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "fieldsetとlegend（バリエーション 3）",
+      "prompt": "関連する入力群をfieldset/legendでグループ化し、支援技術に伝えよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 112,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "datalist補完（バリエーション 3）",
+      "prompt": "inputとdatalistを組み合わせて候補付きテキスト入力を実装せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 113,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "出力要素output（バリエーション 3）",
+      "prompt": "計算結果やスライダー値を動的に示すoutput要素を配置せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 114,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "ネイティブ検証属性（バリエーション 3）",
+      "prompt": "required, pattern, min, max, minlength, maxlengthを適切に設定せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 115,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "detailsとsummary（バリエーション 3）",
+      "prompt": "JSなしで開閉できるFAQや注釈ブロックを実装せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 116,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "dialogモーダル（バリエーション 3）",
+      "prompt": "showModal()前提のdialog要素と閉じるボタン・キャンセル挙動を設計せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 117,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "popover属性（バリエーション 3）",
+      "prompt": "popover属性とpopovertargetを用いた軽量ポップオーバーを実装せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 118,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "autocomplete設計（バリエーション 3）",
+      "prompt": "住所・決済・認証フォームに適切なautocompleteトークンを付与せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 119,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "inputmodeとtype（バリエーション 3）",
+      "prompt": "数字・電話・検索・URL入力に最適なtypeとinputmodeを選定せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 120,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "複数ファイルアップロード（バリエーション 3）",
+      "prompt": "accept, multiple, capture属性を用いたファイル選択UIを構成せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 121,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "レスポンシブpicture（バリエーション 3）",
+      "prompt": "アートディレクションとWebP/AVIFフォールバックをpictureで記述せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 122,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "srcsetとsizes（バリエーション 3）",
+      "prompt": "高DPIディスプレイとレイアウト幅に応じたsrcset/sizesを設計せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 123,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "iframeサンドボックス（バリエーション 3）",
+      "prompt": "外部埋め込みにsandbox属性とallow属性を最小権限で付与せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 124,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "SVGインライン構造（バリエーション 3）",
+      "prompt": "title, desc, viewBoxを備えたアクセシブルなインラインSVGを書け。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 125,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "SVG再利用symbol（バリエーション 3）",
+      "prompt": "defs/symbolとuseでアイコンスプライトを定義・参照せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 126,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "canvasフォールバック（バリエーション 3）",
+      "prompt": "canvas要素に代替テキストとリサイズ対応の初期構造を用意せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 127,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "WebVTT字幕（バリエーション 3）",
+      "prompt": "複数言語のtrack要素とkind属性（subtitles/captions/descriptions）を設定せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 128,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "遅延読み込み（バリエーション 3）",
+      "prompt": "loading=\"lazy\"とdecoding=\"async\"の適用基準をマークアップで示せ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 129,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "figureとfigcaption（バリエーション 3）",
+      "prompt": "図表・コード例・引用にfigure/figcaptionを適切に紐付けよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 130,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "外部リソース整合性（バリエーション 3）",
+      "prompt": "script/linkにcrossoriginとintegrity（SRI）を設定せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 131,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "ランドマーク設計（バリエーション 3）",
+      "prompt": "banner, navigation, main, complementary, contentinfoの重複を避けよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 132,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "WAI-ARIAロール（バリエーション 3）",
+      "prompt": "tablist/tab/tabpanelのセマンティックなHTML構造と属性を設計せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 133,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "ライブリージョン（バリエーション 3）",
+      "prompt": "aria-live, role=\"status\", role=\"alert\"の使い分けをマークアップせよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 134,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "多言語とhreflang（バリエーション 3）",
+      "prompt": "link rel=\"alternate\" hreflangとlang属性による国際化対応を記述せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 135,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "正規化とインデックス制御（バリエーション 3）",
+      "prompt": "canonical, robots meta, noindex/nofollowを適切に配置せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 136,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "JSON-LD構造化データ（バリエーション 3）",
+      "prompt": "Article, Organization, FAQPageのJSON-LDをHTMLに組み込め。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 137,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "プリロードとプリコネクト（バリエーション 3）",
+      "prompt": "rel=\"preload\", rel=\"preconnect\", modulepreloadを設計せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 138,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "フォームエラー関連付け（バリエーション 3）",
+      "prompt": "aria-invalidとaria-describedbyでエラー文言を紐付けよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 139,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "スキップリンク構造（バリエーション 3）",
+      "prompt": "先頭付近に本文へ飛ぶアンカーリンクとターゲット要素を配置せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 140,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "印刷・引用メタ情報（バリエーション 3）",
+      "prompt": "time要素のdatetime属性、cite属性、q/blockquoteを正しく使え。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 141,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "template要素（バリエーション 3）",
+      "prompt": "クライアント描画用の再利用可能なHTML断片をtemplateで定義せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 142,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "slotとShadow DOM構造（バリエーション 3）",
+      "prompt": "名前付きslotとフォールバックコンテンツをHTMLで設計せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 143,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "カスタムデータ属性（バリエーション 3）",
+      "prompt": "data-*属性で状態・ID・設定値を安全に表現せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 144,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "inert属性による非活性化（バリエーション 3）",
+      "prompt": "背景コンテンツの操作・フォーカスをinert属性で抑止せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 145,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "CSPとnonce配置（バリエーション 3）",
+      "prompt": "インラインスクリプト/スタイル制御を前提としたHTML構造を整えよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 146,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "referrerPolicy制御（バリエーション 3）",
+      "prompt": "リンク・画像・iframeごとのreferrerpolicy属性を設計せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 147,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "フォーム送信制御（バリエーション 3）",
+      "prompt": "method, enctype, novalidate, formactionの使い分けを示せ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 148,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "番号付き引用と脚注（バリエーション 3）",
+      "prompt": "sup/aによる脚注参照とol/liによる参照リストを相互リンクせよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 149,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "ルビと発音注釈（バリエーション 3）",
+      "prompt": "ruby, rt, rpを用いて日本語・多言語のルビ表記を実装せよ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 150,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "HTMLバリデーション設計（バリエーション 3）",
+      "prompt": "曖昧なdiv乱用を排し、HTML Living Standard準拠の文書を作れ。 ブラウザ互換性とフォールバック挙動を明記すること。",
+      "language": "html"
+    },
+    {
+      "id": 151,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "HTML5基本テンプレート（バリエーション 4）",
+      "prompt": "DOCTYPE宣言、lang属性、文字コード指定を含む最小限のHTML文書を作成せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 152,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "見出しと段落（バリエーション 4）",
+      "prompt": "h1〜h6とp要素を適切に使い分け、記事のアウトラインを構成せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 153,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リスト要素（バリエーション 4）",
+      "prompt": "順序ありリスト（ol）と順序なしリスト（ul）、定義リスト（dl）を実装せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 154,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リンクと属性（バリエーション 4）",
+      "prompt": "外部リンクを別タブで開き、noopener/noreferrerを付与するaタグを作成せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 155,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "画像と代替テキスト（バリエーション 4）",
+      "prompt": "alt属性・width・heightを指定したimg要素とpicture要素による出し分けを記述せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 156,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "セマンティックレイアウト（バリエーション 4）",
+      "prompt": "header, nav, main, article, aside, footerを用いたページ骨格を作成せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 157,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "表組みの基本（バリエーション 4）",
+      "prompt": "caption, thead, tbody, tfoot, th(scope)を使ったアクセシブルなtableを作成せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 158,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "フォーム入力要素（バリエーション 4）",
+      "prompt": "labelとinputを紐付け、text, email, password, checkbox, radioを配置せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 159,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メディア埋め込み（バリエーション 4）",
+      "prompt": "video/audio要素にフォールバックとキャプション（track）を設定せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 160,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メタタグとOGP（バリエーション 4）",
+      "prompt": "viewport設定、description、Open Graph Protocolのmetaタグを記述せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 161,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "fieldsetとlegend（バリエーション 4）",
+      "prompt": "関連する入力群をfieldset/legendでグループ化し、支援技術に伝えよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 162,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "datalist補完（バリエーション 4）",
+      "prompt": "inputとdatalistを組み合わせて候補付きテキスト入力を実装せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 163,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "出力要素output（バリエーション 4）",
+      "prompt": "計算結果やスライダー値を動的に示すoutput要素を配置せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 164,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "ネイティブ検証属性（バリエーション 4）",
+      "prompt": "required, pattern, min, max, minlength, maxlengthを適切に設定せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 165,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "detailsとsummary（バリエーション 4）",
+      "prompt": "JSなしで開閉できるFAQや注釈ブロックを実装せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 166,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "dialogモーダル（バリエーション 4）",
+      "prompt": "showModal()前提のdialog要素と閉じるボタン・キャンセル挙動を設計せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 167,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "popover属性（バリエーション 4）",
+      "prompt": "popover属性とpopovertargetを用いた軽量ポップオーバーを実装せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 168,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "autocomplete設計（バリエーション 4）",
+      "prompt": "住所・決済・認証フォームに適切なautocompleteトークンを付与せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 169,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "inputmodeとtype（バリエーション 4）",
+      "prompt": "数字・電話・検索・URL入力に最適なtypeとinputmodeを選定せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 170,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "複数ファイルアップロード（バリエーション 4）",
+      "prompt": "accept, multiple, capture属性を用いたファイル選択UIを構成せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 171,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "レスポンシブpicture（バリエーション 4）",
+      "prompt": "アートディレクションとWebP/AVIFフォールバックをpictureで記述せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 172,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "srcsetとsizes（バリエーション 4）",
+      "prompt": "高DPIディスプレイとレイアウト幅に応じたsrcset/sizesを設計せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 173,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "iframeサンドボックス（バリエーション 4）",
+      "prompt": "外部埋め込みにsandbox属性とallow属性を最小権限で付与せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 174,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "SVGインライン構造（バリエーション 4）",
+      "prompt": "title, desc, viewBoxを備えたアクセシブルなインラインSVGを書け。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 175,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "SVG再利用symbol（バリエーション 4）",
+      "prompt": "defs/symbolとuseでアイコンスプライトを定義・参照せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 176,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "canvasフォールバック（バリエーション 4）",
+      "prompt": "canvas要素に代替テキストとリサイズ対応の初期構造を用意せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 177,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "WebVTT字幕（バリエーション 4）",
+      "prompt": "複数言語のtrack要素とkind属性（subtitles/captions/descriptions）を設定せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 178,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "遅延読み込み（バリエーション 4）",
+      "prompt": "loading=\"lazy\"とdecoding=\"async\"の適用基準をマークアップで示せ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 179,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "figureとfigcaption（バリエーション 4）",
+      "prompt": "図表・コード例・引用にfigure/figcaptionを適切に紐付けよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 180,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "外部リソース整合性（バリエーション 4）",
+      "prompt": "script/linkにcrossoriginとintegrity（SRI）を設定せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 181,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "ランドマーク設計（バリエーション 4）",
+      "prompt": "banner, navigation, main, complementary, contentinfoの重複を避けよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 182,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "WAI-ARIAロール（バリエーション 4）",
+      "prompt": "tablist/tab/tabpanelのセマンティックなHTML構造と属性を設計せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 183,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "ライブリージョン（バリエーション 4）",
+      "prompt": "aria-live, role=\"status\", role=\"alert\"の使い分けをマークアップせよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 184,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "多言語とhreflang（バリエーション 4）",
+      "prompt": "link rel=\"alternate\" hreflangとlang属性による国際化対応を記述せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 185,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "正規化とインデックス制御（バリエーション 4）",
+      "prompt": "canonical, robots meta, noindex/nofollowを適切に配置せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 186,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "JSON-LD構造化データ（バリエーション 4）",
+      "prompt": "Article, Organization, FAQPageのJSON-LDをHTMLに組み込め。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 187,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "プリロードとプリコネクト（バリエーション 4）",
+      "prompt": "rel=\"preload\", rel=\"preconnect\", modulepreloadを設計せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 188,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "フォームエラー関連付け（バリエーション 4）",
+      "prompt": "aria-invalidとaria-describedbyでエラー文言を紐付けよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 189,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "スキップリンク構造（バリエーション 4）",
+      "prompt": "先頭付近に本文へ飛ぶアンカーリンクとターゲット要素を配置せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 190,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "印刷・引用メタ情報（バリエーション 4）",
+      "prompt": "time要素のdatetime属性、cite属性、q/blockquoteを正しく使え。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 191,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "template要素（バリエーション 4）",
+      "prompt": "クライアント描画用の再利用可能なHTML断片をtemplateで定義せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 192,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "slotとShadow DOM構造（バリエーション 4）",
+      "prompt": "名前付きslotとフォールバックコンテンツをHTMLで設計せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 193,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "カスタムデータ属性（バリエーション 4）",
+      "prompt": "data-*属性で状態・ID・設定値を安全に表現せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 194,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "inert属性による非活性化（バリエーション 4）",
+      "prompt": "背景コンテンツの操作・フォーカスをinert属性で抑止せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 195,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "CSPとnonce配置（バリエーション 4）",
+      "prompt": "インラインスクリプト/スタイル制御を前提としたHTML構造を整えよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 196,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "referrerPolicy制御（バリエーション 4）",
+      "prompt": "リンク・画像・iframeごとのreferrerpolicy属性を設計せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 197,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "フォーム送信制御（バリエーション 4）",
+      "prompt": "method, enctype, novalidate, formactionの使い分けを示せ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 198,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "番号付き引用と脚注（バリエーション 4）",
+      "prompt": "sup/aによる脚注参照とol/liによる参照リストを相互リンクせよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 199,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "ルビと発音注釈（バリエーション 4）",
+      "prompt": "ruby, rt, rpを用いて日本語・多言語のルビ表記を実装せよ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 200,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "HTMLバリデーション設計（バリエーション 4）",
+      "prompt": "曖昧なdiv乱用を排し、HTML Living Standard準拠の文書を作れ。 キーボード操作とフォーカス可視化を満たすこと。",
+      "language": "html"
+    },
+    {
+      "id": 201,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "HTML5基本テンプレート（バリエーション 5）",
+      "prompt": "DOCTYPE宣言、lang属性、文字コード指定を含む最小限のHTML文書を作成せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 202,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "見出しと段落（バリエーション 5）",
+      "prompt": "h1〜h6とp要素を適切に使い分け、記事のアウトラインを構成せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 203,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リスト要素（バリエーション 5）",
+      "prompt": "順序ありリスト（ol）と順序なしリスト（ul）、定義リスト（dl）を実装せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 204,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リンクと属性（バリエーション 5）",
+      "prompt": "外部リンクを別タブで開き、noopener/noreferrerを付与するaタグを作成せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 205,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "画像と代替テキスト（バリエーション 5）",
+      "prompt": "alt属性・width・heightを指定したimg要素とpicture要素による出し分けを記述せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 206,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "セマンティックレイアウト（バリエーション 5）",
+      "prompt": "header, nav, main, article, aside, footerを用いたページ骨格を作成せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 207,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "表組みの基本（バリエーション 5）",
+      "prompt": "caption, thead, tbody, tfoot, th(scope)を使ったアクセシブルなtableを作成せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 208,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "フォーム入力要素（バリエーション 5）",
+      "prompt": "labelとinputを紐付け、text, email, password, checkbox, radioを配置せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 209,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メディア埋め込み（バリエーション 5）",
+      "prompt": "video/audio要素にフォールバックとキャプション（track）を設定せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 210,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メタタグとOGP（バリエーション 5）",
+      "prompt": "viewport設定、description、Open Graph Protocolのmetaタグを記述せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 211,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "fieldsetとlegend（バリエーション 5）",
+      "prompt": "関連する入力群をfieldset/legendでグループ化し、支援技術に伝えよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 212,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "datalist補完（バリエーション 5）",
+      "prompt": "inputとdatalistを組み合わせて候補付きテキスト入力を実装せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 213,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "出力要素output（バリエーション 5）",
+      "prompt": "計算結果やスライダー値を動的に示すoutput要素を配置せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 214,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "ネイティブ検証属性（バリエーション 5）",
+      "prompt": "required, pattern, min, max, minlength, maxlengthを適切に設定せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 215,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "detailsとsummary（バリエーション 5）",
+      "prompt": "JSなしで開閉できるFAQや注釈ブロックを実装せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 216,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "dialogモーダル（バリエーション 5）",
+      "prompt": "showModal()前提のdialog要素と閉じるボタン・キャンセル挙動を設計せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 217,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "popover属性（バリエーション 5）",
+      "prompt": "popover属性とpopovertargetを用いた軽量ポップオーバーを実装せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 218,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "autocomplete設計（バリエーション 5）",
+      "prompt": "住所・決済・認証フォームに適切なautocompleteトークンを付与せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 219,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "inputmodeとtype（バリエーション 5）",
+      "prompt": "数字・電話・検索・URL入力に最適なtypeとinputmodeを選定せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 220,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "複数ファイルアップロード（バリエーション 5）",
+      "prompt": "accept, multiple, capture属性を用いたファイル選択UIを構成せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 221,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "レスポンシブpicture（バリエーション 5）",
+      "prompt": "アートディレクションとWebP/AVIFフォールバックをpictureで記述せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 222,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "srcsetとsizes（バリエーション 5）",
+      "prompt": "高DPIディスプレイとレイアウト幅に応じたsrcset/sizesを設計せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 223,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "iframeサンドボックス（バリエーション 5）",
+      "prompt": "外部埋め込みにsandbox属性とallow属性を最小権限で付与せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 224,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "SVGインライン構造（バリエーション 5）",
+      "prompt": "title, desc, viewBoxを備えたアクセシブルなインラインSVGを書け。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 225,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "SVG再利用symbol（バリエーション 5）",
+      "prompt": "defs/symbolとuseでアイコンスプライトを定義・参照せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 226,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "canvasフォールバック（バリエーション 5）",
+      "prompt": "canvas要素に代替テキストとリサイズ対応の初期構造を用意せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 227,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "WebVTT字幕（バリエーション 5）",
+      "prompt": "複数言語のtrack要素とkind属性（subtitles/captions/descriptions）を設定せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 228,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "遅延読み込み（バリエーション 5）",
+      "prompt": "loading=\"lazy\"とdecoding=\"async\"の適用基準をマークアップで示せ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 229,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "figureとfigcaption（バリエーション 5）",
+      "prompt": "図表・コード例・引用にfigure/figcaptionを適切に紐付けよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 230,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "外部リソース整合性（バリエーション 5）",
+      "prompt": "script/linkにcrossoriginとintegrity（SRI）を設定せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 231,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "ランドマーク設計（バリエーション 5）",
+      "prompt": "banner, navigation, main, complementary, contentinfoの重複を避けよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 232,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "WAI-ARIAロール（バリエーション 5）",
+      "prompt": "tablist/tab/tabpanelのセマンティックなHTML構造と属性を設計せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 233,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "ライブリージョン（バリエーション 5）",
+      "prompt": "aria-live, role=\"status\", role=\"alert\"の使い分けをマークアップせよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 234,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "多言語とhreflang（バリエーション 5）",
+      "prompt": "link rel=\"alternate\" hreflangとlang属性による国際化対応を記述せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 235,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "正規化とインデックス制御（バリエーション 5）",
+      "prompt": "canonical, robots meta, noindex/nofollowを適切に配置せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 236,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "JSON-LD構造化データ（バリエーション 5）",
+      "prompt": "Article, Organization, FAQPageのJSON-LDをHTMLに組み込め。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 237,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "プリロードとプリコネクト（バリエーション 5）",
+      "prompt": "rel=\"preload\", rel=\"preconnect\", modulepreloadを設計せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 238,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "フォームエラー関連付け（バリエーション 5）",
+      "prompt": "aria-invalidとaria-describedbyでエラー文言を紐付けよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 239,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "スキップリンク構造（バリエーション 5）",
+      "prompt": "先頭付近に本文へ飛ぶアンカーリンクとターゲット要素を配置せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 240,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "印刷・引用メタ情報（バリエーション 5）",
+      "prompt": "time要素のdatetime属性、cite属性、q/blockquoteを正しく使え。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 241,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "template要素（バリエーション 5）",
+      "prompt": "クライアント描画用の再利用可能なHTML断片をtemplateで定義せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 242,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "slotとShadow DOM構造（バリエーション 5）",
+      "prompt": "名前付きslotとフォールバックコンテンツをHTMLで設計せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 243,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "カスタムデータ属性（バリエーション 5）",
+      "prompt": "data-*属性で状態・ID・設定値を安全に表現せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 244,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "inert属性による非活性化（バリエーション 5）",
+      "prompt": "背景コンテンツの操作・フォーカスをinert属性で抑止せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 245,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "CSPとnonce配置（バリエーション 5）",
+      "prompt": "インラインスクリプト/スタイル制御を前提としたHTML構造を整えよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 246,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "referrerPolicy制御（バリエーション 5）",
+      "prompt": "リンク・画像・iframeごとのreferrerpolicy属性を設計せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 247,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "フォーム送信制御（バリエーション 5）",
+      "prompt": "method, enctype, novalidate, formactionの使い分けを示せ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 248,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "番号付き引用と脚注（バリエーション 5）",
+      "prompt": "sup/aによる脚注参照とol/liによる参照リストを相互リンクせよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 249,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "ルビと発音注釈（バリエーション 5）",
+      "prompt": "ruby, rt, rpを用いて日本語・多言語のルビ表記を実装せよ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 250,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "HTMLバリデーション設計（バリエーション 5）",
+      "prompt": "曖昧なdiv乱用を排し、HTML Living Standard準拠の文書を作れ。 パフォーマンス（CLS/LCP/再描画コスト）を意識すること。",
+      "language": "html"
+    },
+    {
+      "id": 251,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "HTML5基本テンプレート（バリエーション 6）",
+      "prompt": "DOCTYPE宣言、lang属性、文字コード指定を含む最小限のHTML文書を作成せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 252,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "見出しと段落（バリエーション 6）",
+      "prompt": "h1〜h6とp要素を適切に使い分け、記事のアウトラインを構成せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 253,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リスト要素（バリエーション 6）",
+      "prompt": "順序ありリスト（ol）と順序なしリスト（ul）、定義リスト（dl）を実装せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 254,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リンクと属性（バリエーション 6）",
+      "prompt": "外部リンクを別タブで開き、noopener/noreferrerを付与するaタグを作成せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 255,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "画像と代替テキスト（バリエーション 6）",
+      "prompt": "alt属性・width・heightを指定したimg要素とpicture要素による出し分けを記述せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 256,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "セマンティックレイアウト（バリエーション 6）",
+      "prompt": "header, nav, main, article, aside, footerを用いたページ骨格を作成せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 257,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "表組みの基本（バリエーション 6）",
+      "prompt": "caption, thead, tbody, tfoot, th(scope)を使ったアクセシブルなtableを作成せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 258,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "フォーム入力要素（バリエーション 6）",
+      "prompt": "labelとinputを紐付け、text, email, password, checkbox, radioを配置せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 259,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メディア埋め込み（バリエーション 6）",
+      "prompt": "video/audio要素にフォールバックとキャプション（track）を設定せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 260,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メタタグとOGP（バリエーション 6）",
+      "prompt": "viewport設定、description、Open Graph Protocolのmetaタグを記述せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 261,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "fieldsetとlegend（バリエーション 6）",
+      "prompt": "関連する入力群をfieldset/legendでグループ化し、支援技術に伝えよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 262,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "datalist補完（バリエーション 6）",
+      "prompt": "inputとdatalistを組み合わせて候補付きテキスト入力を実装せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 263,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "出力要素output（バリエーション 6）",
+      "prompt": "計算結果やスライダー値を動的に示すoutput要素を配置せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 264,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "ネイティブ検証属性（バリエーション 6）",
+      "prompt": "required, pattern, min, max, minlength, maxlengthを適切に設定せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 265,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "detailsとsummary（バリエーション 6）",
+      "prompt": "JSなしで開閉できるFAQや注釈ブロックを実装せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 266,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "dialogモーダル（バリエーション 6）",
+      "prompt": "showModal()前提のdialog要素と閉じるボタン・キャンセル挙動を設計せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 267,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "popover属性（バリエーション 6）",
+      "prompt": "popover属性とpopovertargetを用いた軽量ポップオーバーを実装せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 268,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "autocomplete設計（バリエーション 6）",
+      "prompt": "住所・決済・認証フォームに適切なautocompleteトークンを付与せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 269,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "inputmodeとtype（バリエーション 6）",
+      "prompt": "数字・電話・検索・URL入力に最適なtypeとinputmodeを選定せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 270,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "複数ファイルアップロード（バリエーション 6）",
+      "prompt": "accept, multiple, capture属性を用いたファイル選択UIを構成せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 271,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "レスポンシブpicture（バリエーション 6）",
+      "prompt": "アートディレクションとWebP/AVIFフォールバックをpictureで記述せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 272,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "srcsetとsizes（バリエーション 6）",
+      "prompt": "高DPIディスプレイとレイアウト幅に応じたsrcset/sizesを設計せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 273,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "iframeサンドボックス（バリエーション 6）",
+      "prompt": "外部埋め込みにsandbox属性とallow属性を最小権限で付与せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 274,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "SVGインライン構造（バリエーション 6）",
+      "prompt": "title, desc, viewBoxを備えたアクセシブルなインラインSVGを書け。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 275,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "SVG再利用symbol（バリエーション 6）",
+      "prompt": "defs/symbolとuseでアイコンスプライトを定義・参照せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 276,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "canvasフォールバック（バリエーション 6）",
+      "prompt": "canvas要素に代替テキストとリサイズ対応の初期構造を用意せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 277,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "WebVTT字幕（バリエーション 6）",
+      "prompt": "複数言語のtrack要素とkind属性（subtitles/captions/descriptions）を設定せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 278,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "遅延読み込み（バリエーション 6）",
+      "prompt": "loading=\"lazy\"とdecoding=\"async\"の適用基準をマークアップで示せ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 279,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "figureとfigcaption（バリエーション 6）",
+      "prompt": "図表・コード例・引用にfigure/figcaptionを適切に紐付けよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 280,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "外部リソース整合性（バリエーション 6）",
+      "prompt": "script/linkにcrossoriginとintegrity（SRI）を設定せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 281,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "ランドマーク設計（バリエーション 6）",
+      "prompt": "banner, navigation, main, complementary, contentinfoの重複を避けよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 282,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "WAI-ARIAロール（バリエーション 6）",
+      "prompt": "tablist/tab/tabpanelのセマンティックなHTML構造と属性を設計せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 283,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "ライブリージョン（バリエーション 6）",
+      "prompt": "aria-live, role=\"status\", role=\"alert\"の使い分けをマークアップせよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 284,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "多言語とhreflang（バリエーション 6）",
+      "prompt": "link rel=\"alternate\" hreflangとlang属性による国際化対応を記述せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 285,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "正規化とインデックス制御（バリエーション 6）",
+      "prompt": "canonical, robots meta, noindex/nofollowを適切に配置せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 286,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "JSON-LD構造化データ（バリエーション 6）",
+      "prompt": "Article, Organization, FAQPageのJSON-LDをHTMLに組み込め。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 287,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "プリロードとプリコネクト（バリエーション 6）",
+      "prompt": "rel=\"preload\", rel=\"preconnect\", modulepreloadを設計せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 288,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "フォームエラー関連付け（バリエーション 6）",
+      "prompt": "aria-invalidとaria-describedbyでエラー文言を紐付けよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 289,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "スキップリンク構造（バリエーション 6）",
+      "prompt": "先頭付近に本文へ飛ぶアンカーリンクとターゲット要素を配置せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 290,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "印刷・引用メタ情報（バリエーション 6）",
+      "prompt": "time要素のdatetime属性、cite属性、q/blockquoteを正しく使え。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 291,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "template要素（バリエーション 6）",
+      "prompt": "クライアント描画用の再利用可能なHTML断片をtemplateで定義せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 292,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "slotとShadow DOM構造（バリエーション 6）",
+      "prompt": "名前付きslotとフォールバックコンテンツをHTMLで設計せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 293,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "カスタムデータ属性（バリエーション 6）",
+      "prompt": "data-*属性で状態・ID・設定値を安全に表現せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 294,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "inert属性による非活性化（バリエーション 6）",
+      "prompt": "背景コンテンツの操作・フォーカスをinert属性で抑止せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 295,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "CSPとnonce配置（バリエーション 6）",
+      "prompt": "インラインスクリプト/スタイル制御を前提としたHTML構造を整えよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 296,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "referrerPolicy制御（バリエーション 6）",
+      "prompt": "リンク・画像・iframeごとのreferrerpolicy属性を設計せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 297,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "フォーム送信制御（バリエーション 6）",
+      "prompt": "method, enctype, novalidate, formactionの使い分けを示せ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 298,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "番号付き引用と脚注（バリエーション 6）",
+      "prompt": "sup/aによる脚注参照とol/liによる参照リストを相互リンクせよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 299,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "ルビと発音注釈（バリエーション 6）",
+      "prompt": "ruby, rt, rpを用いて日本語・多言語のルビ表記を実装せよ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 300,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "HTMLバリデーション設計（バリエーション 6）",
+      "prompt": "曖昧なdiv乱用を排し、HTML Living Standard準拠の文書を作れ。 再利用可能なコンポーネント分割を設計すること。",
+      "language": "html"
+    },
+    {
+      "id": 301,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "HTML5基本テンプレート（バリエーション 7）",
+      "prompt": "DOCTYPE宣言、lang属性、文字コード指定を含む最小限のHTML文書を作成せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 302,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "見出しと段落（バリエーション 7）",
+      "prompt": "h1〜h6とp要素を適切に使い分け、記事のアウトラインを構成せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 303,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リスト要素（バリエーション 7）",
+      "prompt": "順序ありリスト（ol）と順序なしリスト（ul）、定義リスト（dl）を実装せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 304,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リンクと属性（バリエーション 7）",
+      "prompt": "外部リンクを別タブで開き、noopener/noreferrerを付与するaタグを作成せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 305,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "画像と代替テキスト（バリエーション 7）",
+      "prompt": "alt属性・width・heightを指定したimg要素とpicture要素による出し分けを記述せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 306,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "セマンティックレイアウト（バリエーション 7）",
+      "prompt": "header, nav, main, article, aside, footerを用いたページ骨格を作成せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 307,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "表組みの基本（バリエーション 7）",
+      "prompt": "caption, thead, tbody, tfoot, th(scope)を使ったアクセシブルなtableを作成せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 308,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "フォーム入力要素（バリエーション 7）",
+      "prompt": "labelとinputを紐付け、text, email, password, checkbox, radioを配置せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 309,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メディア埋め込み（バリエーション 7）",
+      "prompt": "video/audio要素にフォールバックとキャプション（track）を設定せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 310,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メタタグとOGP（バリエーション 7）",
+      "prompt": "viewport設定、description、Open Graph Protocolのmetaタグを記述せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 311,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "fieldsetとlegend（バリエーション 7）",
+      "prompt": "関連する入力群をfieldset/legendでグループ化し、支援技術に伝えよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 312,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "datalist補完（バリエーション 7）",
+      "prompt": "inputとdatalistを組み合わせて候補付きテキスト入力を実装せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 313,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "出力要素output（バリエーション 7）",
+      "prompt": "計算結果やスライダー値を動的に示すoutput要素を配置せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 314,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "ネイティブ検証属性（バリエーション 7）",
+      "prompt": "required, pattern, min, max, minlength, maxlengthを適切に設定せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 315,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "detailsとsummary（バリエーション 7）",
+      "prompt": "JSなしで開閉できるFAQや注釈ブロックを実装せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 316,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "dialogモーダル（バリエーション 7）",
+      "prompt": "showModal()前提のdialog要素と閉じるボタン・キャンセル挙動を設計せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 317,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "popover属性（バリエーション 7）",
+      "prompt": "popover属性とpopovertargetを用いた軽量ポップオーバーを実装せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 318,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "autocomplete設計（バリエーション 7）",
+      "prompt": "住所・決済・認証フォームに適切なautocompleteトークンを付与せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 319,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "inputmodeとtype（バリエーション 7）",
+      "prompt": "数字・電話・検索・URL入力に最適なtypeとinputmodeを選定せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 320,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "複数ファイルアップロード（バリエーション 7）",
+      "prompt": "accept, multiple, capture属性を用いたファイル選択UIを構成せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 321,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "レスポンシブpicture（バリエーション 7）",
+      "prompt": "アートディレクションとWebP/AVIFフォールバックをpictureで記述せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 322,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "srcsetとsizes（バリエーション 7）",
+      "prompt": "高DPIディスプレイとレイアウト幅に応じたsrcset/sizesを設計せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 323,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "iframeサンドボックス（バリエーション 7）",
+      "prompt": "外部埋め込みにsandbox属性とallow属性を最小権限で付与せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 324,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "SVGインライン構造（バリエーション 7）",
+      "prompt": "title, desc, viewBoxを備えたアクセシブルなインラインSVGを書け。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 325,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "SVG再利用symbol（バリエーション 7）",
+      "prompt": "defs/symbolとuseでアイコンスプライトを定義・参照せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 326,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "canvasフォールバック（バリエーション 7）",
+      "prompt": "canvas要素に代替テキストとリサイズ対応の初期構造を用意せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 327,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "WebVTT字幕（バリエーション 7）",
+      "prompt": "複数言語のtrack要素とkind属性（subtitles/captions/descriptions）を設定せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 328,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "遅延読み込み（バリエーション 7）",
+      "prompt": "loading=\"lazy\"とdecoding=\"async\"の適用基準をマークアップで示せ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 329,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "figureとfigcaption（バリエーション 7）",
+      "prompt": "図表・コード例・引用にfigure/figcaptionを適切に紐付けよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 330,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "外部リソース整合性（バリエーション 7）",
+      "prompt": "script/linkにcrossoriginとintegrity（SRI）を設定せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 331,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "ランドマーク設計（バリエーション 7）",
+      "prompt": "banner, navigation, main, complementary, contentinfoの重複を避けよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 332,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "WAI-ARIAロール（バリエーション 7）",
+      "prompt": "tablist/tab/tabpanelのセマンティックなHTML構造と属性を設計せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 333,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "ライブリージョン（バリエーション 7）",
+      "prompt": "aria-live, role=\"status\", role=\"alert\"の使い分けをマークアップせよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 334,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "多言語とhreflang（バリエーション 7）",
+      "prompt": "link rel=\"alternate\" hreflangとlang属性による国際化対応を記述せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 335,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "正規化とインデックス制御（バリエーション 7）",
+      "prompt": "canonical, robots meta, noindex/nofollowを適切に配置せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 336,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "JSON-LD構造化データ（バリエーション 7）",
+      "prompt": "Article, Organization, FAQPageのJSON-LDをHTMLに組み込め。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 337,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "プリロードとプリコネクト（バリエーション 7）",
+      "prompt": "rel=\"preload\", rel=\"preconnect\", modulepreloadを設計せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 338,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "フォームエラー関連付け（バリエーション 7）",
+      "prompt": "aria-invalidとaria-describedbyでエラー文言を紐付けよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 339,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "スキップリンク構造（バリエーション 7）",
+      "prompt": "先頭付近に本文へ飛ぶアンカーリンクとターゲット要素を配置せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 340,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "印刷・引用メタ情報（バリエーション 7）",
+      "prompt": "time要素のdatetime属性、cite属性、q/blockquoteを正しく使え。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 341,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "template要素（バリエーション 7）",
+      "prompt": "クライアント描画用の再利用可能なHTML断片をtemplateで定義せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 342,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "slotとShadow DOM構造（バリエーション 7）",
+      "prompt": "名前付きslotとフォールバックコンテンツをHTMLで設計せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 343,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "カスタムデータ属性（バリエーション 7）",
+      "prompt": "data-*属性で状態・ID・設定値を安全に表現せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 344,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "inert属性による非活性化（バリエーション 7）",
+      "prompt": "背景コンテンツの操作・フォーカスをinert属性で抑止せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 345,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "CSPとnonce配置（バリエーション 7）",
+      "prompt": "インラインスクリプト/スタイル制御を前提としたHTML構造を整えよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 346,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "referrerPolicy制御（バリエーション 7）",
+      "prompt": "リンク・画像・iframeごとのreferrerpolicy属性を設計せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 347,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "フォーム送信制御（バリエーション 7）",
+      "prompt": "method, enctype, novalidate, formactionの使い分けを示せ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 348,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "番号付き引用と脚注（バリエーション 7）",
+      "prompt": "sup/aによる脚注参照とol/liによる参照リストを相互リンクせよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 349,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "ルビと発音注釈（バリエーション 7）",
+      "prompt": "ruby, rt, rpを用いて日本語・多言語のルビ表記を実装せよ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 350,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "HTMLバリデーション設計（バリエーション 7）",
+      "prompt": "曖昧なdiv乱用を排し、HTML Living Standard準拠の文書を作れ。 エッジケース（長文・空要素・折り返し）を検証すること。",
+      "language": "html"
+    },
+    {
+      "id": 351,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "HTML5基本テンプレート（バリエーション 8）",
+      "prompt": "DOCTYPE宣言、lang属性、文字コード指定を含む最小限のHTML文書を作成せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 352,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "見出しと段落（バリエーション 8）",
+      "prompt": "h1〜h6とp要素を適切に使い分け、記事のアウトラインを構成せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 353,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リスト要素（バリエーション 8）",
+      "prompt": "順序ありリスト（ol）と順序なしリスト（ul）、定義リスト（dl）を実装せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 354,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リンクと属性（バリエーション 8）",
+      "prompt": "外部リンクを別タブで開き、noopener/noreferrerを付与するaタグを作成せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 355,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "画像と代替テキスト（バリエーション 8）",
+      "prompt": "alt属性・width・heightを指定したimg要素とpicture要素による出し分けを記述せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 356,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "セマンティックレイアウト（バリエーション 8）",
+      "prompt": "header, nav, main, article, aside, footerを用いたページ骨格を作成せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 357,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "表組みの基本（バリエーション 8）",
+      "prompt": "caption, thead, tbody, tfoot, th(scope)を使ったアクセシブルなtableを作成せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 358,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "フォーム入力要素（バリエーション 8）",
+      "prompt": "labelとinputを紐付け、text, email, password, checkbox, radioを配置せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 359,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メディア埋め込み（バリエーション 8）",
+      "prompt": "video/audio要素にフォールバックとキャプション（track）を設定せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 360,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メタタグとOGP（バリエーション 8）",
+      "prompt": "viewport設定、description、Open Graph Protocolのmetaタグを記述せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 361,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "fieldsetとlegend（バリエーション 8）",
+      "prompt": "関連する入力群をfieldset/legendでグループ化し、支援技術に伝えよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 362,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "datalist補完（バリエーション 8）",
+      "prompt": "inputとdatalistを組み合わせて候補付きテキスト入力を実装せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 363,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "出力要素output（バリエーション 8）",
+      "prompt": "計算結果やスライダー値を動的に示すoutput要素を配置せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 364,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "ネイティブ検証属性（バリエーション 8）",
+      "prompt": "required, pattern, min, max, minlength, maxlengthを適切に設定せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 365,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "detailsとsummary（バリエーション 8）",
+      "prompt": "JSなしで開閉できるFAQや注釈ブロックを実装せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 366,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "dialogモーダル（バリエーション 8）",
+      "prompt": "showModal()前提のdialog要素と閉じるボタン・キャンセル挙動を設計せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 367,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "popover属性（バリエーション 8）",
+      "prompt": "popover属性とpopovertargetを用いた軽量ポップオーバーを実装せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 368,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "autocomplete設計（バリエーション 8）",
+      "prompt": "住所・決済・認証フォームに適切なautocompleteトークンを付与せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 369,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "inputmodeとtype（バリエーション 8）",
+      "prompt": "数字・電話・検索・URL入力に最適なtypeとinputmodeを選定せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 370,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "複数ファイルアップロード（バリエーション 8）",
+      "prompt": "accept, multiple, capture属性を用いたファイル選択UIを構成せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 371,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "レスポンシブpicture（バリエーション 8）",
+      "prompt": "アートディレクションとWebP/AVIFフォールバックをpictureで記述せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 372,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "srcsetとsizes（バリエーション 8）",
+      "prompt": "高DPIディスプレイとレイアウト幅に応じたsrcset/sizesを設計せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 373,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "iframeサンドボックス（バリエーション 8）",
+      "prompt": "外部埋め込みにsandbox属性とallow属性を最小権限で付与せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 374,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "SVGインライン構造（バリエーション 8）",
+      "prompt": "title, desc, viewBoxを備えたアクセシブルなインラインSVGを書け。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 375,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "SVG再利用symbol（バリエーション 8）",
+      "prompt": "defs/symbolとuseでアイコンスプライトを定義・参照せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 376,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "canvasフォールバック（バリエーション 8）",
+      "prompt": "canvas要素に代替テキストとリサイズ対応の初期構造を用意せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 377,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "WebVTT字幕（バリエーション 8）",
+      "prompt": "複数言語のtrack要素とkind属性（subtitles/captions/descriptions）を設定せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 378,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "遅延読み込み（バリエーション 8）",
+      "prompt": "loading=\"lazy\"とdecoding=\"async\"の適用基準をマークアップで示せ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 379,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "figureとfigcaption（バリエーション 8）",
+      "prompt": "図表・コード例・引用にfigure/figcaptionを適切に紐付けよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 380,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "外部リソース整合性（バリエーション 8）",
+      "prompt": "script/linkにcrossoriginとintegrity（SRI）を設定せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 381,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "ランドマーク設計（バリエーション 8）",
+      "prompt": "banner, navigation, main, complementary, contentinfoの重複を避けよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 382,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "WAI-ARIAロール（バリエーション 8）",
+      "prompt": "tablist/tab/tabpanelのセマンティックなHTML構造と属性を設計せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 383,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "ライブリージョン（バリエーション 8）",
+      "prompt": "aria-live, role=\"status\", role=\"alert\"の使い分けをマークアップせよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 384,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "多言語とhreflang（バリエーション 8）",
+      "prompt": "link rel=\"alternate\" hreflangとlang属性による国際化対応を記述せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 385,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "正規化とインデックス制御（バリエーション 8）",
+      "prompt": "canonical, robots meta, noindex/nofollowを適切に配置せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 386,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "JSON-LD構造化データ（バリエーション 8）",
+      "prompt": "Article, Organization, FAQPageのJSON-LDをHTMLに組み込め。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 387,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "プリロードとプリコネクト（バリエーション 8）",
+      "prompt": "rel=\"preload\", rel=\"preconnect\", modulepreloadを設計せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 388,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "フォームエラー関連付け（バリエーション 8）",
+      "prompt": "aria-invalidとaria-describedbyでエラー文言を紐付けよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 389,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "スキップリンク構造（バリエーション 8）",
+      "prompt": "先頭付近に本文へ飛ぶアンカーリンクとターゲット要素を配置せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 390,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "印刷・引用メタ情報（バリエーション 8）",
+      "prompt": "time要素のdatetime属性、cite属性、q/blockquoteを正しく使え。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 391,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "template要素（バリエーション 8）",
+      "prompt": "クライアント描画用の再利用可能なHTML断片をtemplateで定義せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 392,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "slotとShadow DOM構造（バリエーション 8）",
+      "prompt": "名前付きslotとフォールバックコンテンツをHTMLで設計せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 393,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "カスタムデータ属性（バリエーション 8）",
+      "prompt": "data-*属性で状態・ID・設定値を安全に表現せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 394,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "inert属性による非活性化（バリエーション 8）",
+      "prompt": "背景コンテンツの操作・フォーカスをinert属性で抑止せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 395,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "CSPとnonce配置（バリエーション 8）",
+      "prompt": "インラインスクリプト/スタイル制御を前提としたHTML構造を整えよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 396,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "referrerPolicy制御（バリエーション 8）",
+      "prompt": "リンク・画像・iframeごとのreferrerpolicy属性を設計せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 397,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "フォーム送信制御（バリエーション 8）",
+      "prompt": "method, enctype, novalidate, formactionの使い分けを示せ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 398,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "番号付き引用と脚注（バリエーション 8）",
+      "prompt": "sup/aによる脚注参照とol/liによる参照リストを相互リンクせよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 399,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "ルビと発音注釈（バリエーション 8）",
+      "prompt": "ruby, rt, rpを用いて日本語・多言語のルビ表記を実装せよ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 400,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "HTMLバリデーション設計（バリエーション 8）",
+      "prompt": "曖昧なdiv乱用を排し、HTML Living Standard準拠の文書を作れ。 印刷・ハイコントラスト・ダークモードでの破綻を防ぐこと。",
+      "language": "html"
+    },
+    {
+      "id": 401,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "HTML5基本テンプレート（バリエーション 9）",
+      "prompt": "DOCTYPE宣言、lang属性、文字コード指定を含む最小限のHTML文書を作成せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 402,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "見出しと段落（バリエーション 9）",
+      "prompt": "h1〜h6とp要素を適切に使い分け、記事のアウトラインを構成せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 403,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リスト要素（バリエーション 9）",
+      "prompt": "順序ありリスト（ol）と順序なしリスト（ul）、定義リスト（dl）を実装せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 404,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リンクと属性（バリエーション 9）",
+      "prompt": "外部リンクを別タブで開き、noopener/noreferrerを付与するaタグを作成せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 405,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "画像と代替テキスト（バリエーション 9）",
+      "prompt": "alt属性・width・heightを指定したimg要素とpicture要素による出し分けを記述せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 406,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "セマンティックレイアウト（バリエーション 9）",
+      "prompt": "header, nav, main, article, aside, footerを用いたページ骨格を作成せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 407,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "表組みの基本（バリエーション 9）",
+      "prompt": "caption, thead, tbody, tfoot, th(scope)を使ったアクセシブルなtableを作成せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 408,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "フォーム入力要素（バリエーション 9）",
+      "prompt": "labelとinputを紐付け、text, email, password, checkbox, radioを配置せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 409,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メディア埋め込み（バリエーション 9）",
+      "prompt": "video/audio要素にフォールバックとキャプション（track）を設定せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 410,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メタタグとOGP（バリエーション 9）",
+      "prompt": "viewport設定、description、Open Graph Protocolのmetaタグを記述せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 411,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "fieldsetとlegend（バリエーション 9）",
+      "prompt": "関連する入力群をfieldset/legendでグループ化し、支援技術に伝えよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 412,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "datalist補完（バリエーション 9）",
+      "prompt": "inputとdatalistを組み合わせて候補付きテキスト入力を実装せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 413,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "出力要素output（バリエーション 9）",
+      "prompt": "計算結果やスライダー値を動的に示すoutput要素を配置せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 414,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "ネイティブ検証属性（バリエーション 9）",
+      "prompt": "required, pattern, min, max, minlength, maxlengthを適切に設定せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 415,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "detailsとsummary（バリエーション 9）",
+      "prompt": "JSなしで開閉できるFAQや注釈ブロックを実装せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 416,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "dialogモーダル（バリエーション 9）",
+      "prompt": "showModal()前提のdialog要素と閉じるボタン・キャンセル挙動を設計せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 417,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "popover属性（バリエーション 9）",
+      "prompt": "popover属性とpopovertargetを用いた軽量ポップオーバーを実装せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 418,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "autocomplete設計（バリエーション 9）",
+      "prompt": "住所・決済・認証フォームに適切なautocompleteトークンを付与せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 419,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "inputmodeとtype（バリエーション 9）",
+      "prompt": "数字・電話・検索・URL入力に最適なtypeとinputmodeを選定せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 420,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "複数ファイルアップロード（バリエーション 9）",
+      "prompt": "accept, multiple, capture属性を用いたファイル選択UIを構成せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 421,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "レスポンシブpicture（バリエーション 9）",
+      "prompt": "アートディレクションとWebP/AVIFフォールバックをpictureで記述せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 422,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "srcsetとsizes（バリエーション 9）",
+      "prompt": "高DPIディスプレイとレイアウト幅に応じたsrcset/sizesを設計せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 423,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "iframeサンドボックス（バリエーション 9）",
+      "prompt": "外部埋め込みにsandbox属性とallow属性を最小権限で付与せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 424,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "SVGインライン構造（バリエーション 9）",
+      "prompt": "title, desc, viewBoxを備えたアクセシブルなインラインSVGを書け。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 425,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "SVG再利用symbol（バリエーション 9）",
+      "prompt": "defs/symbolとuseでアイコンスプライトを定義・参照せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 426,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "canvasフォールバック（バリエーション 9）",
+      "prompt": "canvas要素に代替テキストとリサイズ対応の初期構造を用意せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 427,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "WebVTT字幕（バリエーション 9）",
+      "prompt": "複数言語のtrack要素とkind属性（subtitles/captions/descriptions）を設定せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 428,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "遅延読み込み（バリエーション 9）",
+      "prompt": "loading=\"lazy\"とdecoding=\"async\"の適用基準をマークアップで示せ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 429,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "figureとfigcaption（バリエーション 9）",
+      "prompt": "図表・コード例・引用にfigure/figcaptionを適切に紐付けよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 430,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "外部リソース整合性（バリエーション 9）",
+      "prompt": "script/linkにcrossoriginとintegrity（SRI）を設定せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 431,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "ランドマーク設計（バリエーション 9）",
+      "prompt": "banner, navigation, main, complementary, contentinfoの重複を避けよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 432,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "WAI-ARIAロール（バリエーション 9）",
+      "prompt": "tablist/tab/tabpanelのセマンティックなHTML構造と属性を設計せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 433,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "ライブリージョン（バリエーション 9）",
+      "prompt": "aria-live, role=\"status\", role=\"alert\"の使い分けをマークアップせよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 434,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "多言語とhreflang（バリエーション 9）",
+      "prompt": "link rel=\"alternate\" hreflangとlang属性による国際化対応を記述せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 435,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "正規化とインデックス制御（バリエーション 9）",
+      "prompt": "canonical, robots meta, noindex/nofollowを適切に配置せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 436,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "JSON-LD構造化データ（バリエーション 9）",
+      "prompt": "Article, Organization, FAQPageのJSON-LDをHTMLに組み込め。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 437,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "プリロードとプリコネクト（バリエーション 9）",
+      "prompt": "rel=\"preload\", rel=\"preconnect\", modulepreloadを設計せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 438,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "フォームエラー関連付け（バリエーション 9）",
+      "prompt": "aria-invalidとaria-describedbyでエラー文言を紐付けよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 439,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "スキップリンク構造（バリエーション 9）",
+      "prompt": "先頭付近に本文へ飛ぶアンカーリンクとターゲット要素を配置せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 440,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "印刷・引用メタ情報（バリエーション 9）",
+      "prompt": "time要素のdatetime属性、cite属性、q/blockquoteを正しく使え。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 441,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "template要素（バリエーション 9）",
+      "prompt": "クライアント描画用の再利用可能なHTML断片をtemplateで定義せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 442,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "slotとShadow DOM構造（バリエーション 9）",
+      "prompt": "名前付きslotとフォールバックコンテンツをHTMLで設計せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 443,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "カスタムデータ属性（バリエーション 9）",
+      "prompt": "data-*属性で状態・ID・設定値を安全に表現せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 444,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "inert属性による非活性化（バリエーション 9）",
+      "prompt": "背景コンテンツの操作・フォーカスをinert属性で抑止せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 445,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "CSPとnonce配置（バリエーション 9）",
+      "prompt": "インラインスクリプト/スタイル制御を前提としたHTML構造を整えよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 446,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "referrerPolicy制御（バリエーション 9）",
+      "prompt": "リンク・画像・iframeごとのreferrerpolicy属性を設計せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 447,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "フォーム送信制御（バリエーション 9）",
+      "prompt": "method, enctype, novalidate, formactionの使い分けを示せ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 448,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "番号付き引用と脚注（バリエーション 9）",
+      "prompt": "sup/aによる脚注参照とol/liによる参照リストを相互リンクせよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 449,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "ルビと発音注釈（バリエーション 9）",
+      "prompt": "ruby, rt, rpを用いて日本語・多言語のルビ表記を実装せよ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 450,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "HTMLバリデーション設計（バリエーション 9）",
+      "prompt": "曖昧なdiv乱用を排し、HTML Living Standard準拠の文書を作れ。 国際化（RTL・多言語・文字数変動）に対応すること。",
+      "language": "html"
+    },
+    {
+      "id": 451,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "HTML5基本テンプレート（バリエーション 10）",
+      "prompt": "DOCTYPE宣言、lang属性、文字コード指定を含む最小限のHTML文書を作成せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 452,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "見出しと段落（バリエーション 10）",
+      "prompt": "h1〜h6とp要素を適切に使い分け、記事のアウトラインを構成せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 453,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リスト要素（バリエーション 10）",
+      "prompt": "順序ありリスト（ol）と順序なしリスト（ul）、定義リスト（dl）を実装せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 454,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "リンクと属性（バリエーション 10）",
+      "prompt": "外部リンクを別タブで開き、noopener/noreferrerを付与するaタグを作成せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 455,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "画像と代替テキスト（バリエーション 10）",
+      "prompt": "alt属性・width・heightを指定したimg要素とpicture要素による出し分けを記述せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 456,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "セマンティックレイアウト（バリエーション 10）",
+      "prompt": "header, nav, main, article, aside, footerを用いたページ骨格を作成せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 457,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "表組みの基本（バリエーション 10）",
+      "prompt": "caption, thead, tbody, tfoot, th(scope)を使ったアクセシブルなtableを作成せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 458,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "フォーム入力要素（バリエーション 10）",
+      "prompt": "labelとinputを紐付け、text, email, password, checkbox, radioを配置せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 459,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メディア埋め込み（バリエーション 10）",
+      "prompt": "video/audio要素にフォールバックとキャプション（track）を設定せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 460,
+      "section": "HTML基礎・文書構造・セマンティクス",
+      "difficulty": "初級",
+      "title": "メタタグとOGP（バリエーション 10）",
+      "prompt": "viewport設定、description、Open Graph Protocolのmetaタグを記述せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 461,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "fieldsetとlegend（バリエーション 10）",
+      "prompt": "関連する入力群をfieldset/legendでグループ化し、支援技術に伝えよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 462,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "datalist補完（バリエーション 10）",
+      "prompt": "inputとdatalistを組み合わせて候補付きテキスト入力を実装せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 463,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "出力要素output（バリエーション 10）",
+      "prompt": "計算結果やスライダー値を動的に示すoutput要素を配置せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 464,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "ネイティブ検証属性（バリエーション 10）",
+      "prompt": "required, pattern, min, max, minlength, maxlengthを適切に設定せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 465,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "detailsとsummary（バリエーション 10）",
+      "prompt": "JSなしで開閉できるFAQや注釈ブロックを実装せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 466,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "dialogモーダル（バリエーション 10）",
+      "prompt": "showModal()前提のdialog要素と閉じるボタン・キャンセル挙動を設計せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 467,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "popover属性（バリエーション 10）",
+      "prompt": "popover属性とpopovertargetを用いた軽量ポップオーバーを実装せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 468,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "autocomplete設計（バリエーション 10）",
+      "prompt": "住所・決済・認証フォームに適切なautocompleteトークンを付与せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 469,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "inputmodeとtype（バリエーション 10）",
+      "prompt": "数字・電話・検索・URL入力に最適なtypeとinputmodeを選定せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 470,
+      "section": "HTMLフォーム・入力検証・インタラクション",
+      "difficulty": "中級",
+      "title": "複数ファイルアップロード（バリエーション 10）",
+      "prompt": "accept, multiple, capture属性を用いたファイル選択UIを構成せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 471,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "レスポンシブpicture（バリエーション 10）",
+      "prompt": "アートディレクションとWebP/AVIFフォールバックをpictureで記述せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 472,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "srcsetとsizes（バリエーション 10）",
+      "prompt": "高DPIディスプレイとレイアウト幅に応じたsrcset/sizesを設計せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 473,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "iframeサンドボックス（バリエーション 10）",
+      "prompt": "外部埋め込みにsandbox属性とallow属性を最小権限で付与せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 474,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "SVGインライン構造（バリエーション 10）",
+      "prompt": "title, desc, viewBoxを備えたアクセシブルなインラインSVGを書け。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 475,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "SVG再利用symbol（バリエーション 10）",
+      "prompt": "defs/symbolとuseでアイコンスプライトを定義・参照せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 476,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "canvasフォールバック（バリエーション 10）",
+      "prompt": "canvas要素に代替テキストとリサイズ対応の初期構造を用意せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 477,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "WebVTT字幕（バリエーション 10）",
+      "prompt": "複数言語のtrack要素とkind属性（subtitles/captions/descriptions）を設定せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 478,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "遅延読み込み（バリエーション 10）",
+      "prompt": "loading=\"lazy\"とdecoding=\"async\"の適用基準をマークアップで示せ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 479,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "figureとfigcaption（バリエーション 10）",
+      "prompt": "図表・コード例・引用にfigure/figcaptionを適切に紐付けよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 480,
+      "section": "HTMLメディア・グラフィック・埋め込み",
+      "difficulty": "中級",
+      "title": "外部リソース整合性（バリエーション 10）",
+      "prompt": "script/linkにcrossoriginとintegrity（SRI）を設定せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 481,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "ランドマーク設計（バリエーション 10）",
+      "prompt": "banner, navigation, main, complementary, contentinfoの重複を避けよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 482,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "WAI-ARIAロール（バリエーション 10）",
+      "prompt": "tablist/tab/tabpanelのセマンティックなHTML構造と属性を設計せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 483,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "ライブリージョン（バリエーション 10）",
+      "prompt": "aria-live, role=\"status\", role=\"alert\"の使い分けをマークアップせよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 484,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "多言語とhreflang（バリエーション 10）",
+      "prompt": "link rel=\"alternate\" hreflangとlang属性による国際化対応を記述せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 485,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "正規化とインデックス制御（バリエーション 10）",
+      "prompt": "canonical, robots meta, noindex/nofollowを適切に配置せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 486,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "JSON-LD構造化データ（バリエーション 10）",
+      "prompt": "Article, Organization, FAQPageのJSON-LDをHTMLに組み込め。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 487,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "プリロードとプリコネクト（バリエーション 10）",
+      "prompt": "rel=\"preload\", rel=\"preconnect\", modulepreloadを設計せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 488,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "フォームエラー関連付け（バリエーション 10）",
+      "prompt": "aria-invalidとaria-describedbyでエラー文言を紐付けよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 489,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "スキップリンク構造（バリエーション 10）",
+      "prompt": "先頭付近に本文へ飛ぶアンカーリンクとターゲット要素を配置せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 490,
+      "section": "HTMLアクセシビリティ・SEO・メタデータ",
+      "difficulty": "上級",
+      "title": "印刷・引用メタ情報（バリエーション 10）",
+      "prompt": "time要素のdatetime属性、cite属性、q/blockquoteを正しく使え。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 491,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "template要素（バリエーション 10）",
+      "prompt": "クライアント描画用の再利用可能なHTML断片をtemplateで定義せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 492,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "slotとShadow DOM構造（バリエーション 10）",
+      "prompt": "名前付きslotとフォールバックコンテンツをHTMLで設計せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 493,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "カスタムデータ属性（バリエーション 10）",
+      "prompt": "data-*属性で状態・ID・設定値を安全に表現せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 494,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "inert属性による非活性化（バリエーション 10）",
+      "prompt": "背景コンテンツの操作・フォーカスをinert属性で抑止せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 495,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "CSPとnonce配置（バリエーション 10）",
+      "prompt": "インラインスクリプト/スタイル制御を前提としたHTML構造を整えよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 496,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "referrerPolicy制御（バリエーション 10）",
+      "prompt": "リンク・画像・iframeごとのreferrerpolicy属性を設計せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 497,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "フォーム送信制御（バリエーション 10）",
+      "prompt": "method, enctype, novalidate, formactionの使い分けを示せ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 498,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "番号付き引用と脚注（バリエーション 10）",
+      "prompt": "sup/aによる脚注参照とol/liによる参照リストを相互リンクせよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 499,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "ルビと発音注釈（バリエーション 10）",
+      "prompt": "ruby, rt, rpを用いて日本語・多言語のルビ表記を実装せよ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    },
+    {
+      "id": 500,
+      "section": "HTMLモダン機能・Web Components・セキュリティ",
+      "difficulty": "上級",
+      "title": "HTMLバリデーション設計（バリエーション 10）",
+      "prompt": "曖昧なdiv乱用を排し、HTML Living Standard準拠の文書を作れ。 テスト容易性（ID/属性設計・状態表現）を高めること。",
+      "language": "html"
+    }
+  ]
+}
