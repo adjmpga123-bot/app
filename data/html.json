@@ -1,0 +1,22 @@
+[
+  { "id": 1, "level": "basic", "question": "HTML5の文書型宣言として正しいものは？", "options": ["<!DOCTYPE html>", "<html5>", "<doctype html5>", "<?html?>"], "answer": 0, "explanation": "HTML5では <!DOCTYPE html> を先頭に書きます。" },
+  { "id": 2, "level": "basic", "question": "ブラウザのタブに表示されるタイトルを指定するタグは？", "options": ["<title>", "<meta>", "<head>", "<caption>"], "answer": 0, "explanation": "<title> は <head> 内に記述します。" },
+  { "id": 3, "level": "basic", "question": "水平線（区切り）を表す空要素は？", "options": ["<hr>", "<br>", "<line>", "<divider>"], "answer": 0, "explanation": "<hr> はテーマの区切りを表す要素です。" },
+  { "id": 4, "level": "basic", "question": "番号付きリストを作るタグは？", "options": ["<ol>", "<ul>", "<dl>", "<menu>"], "answer": 0, "explanation": "<ol> は順序ありリスト、<ul> は順序なしリストです。" },
+  { "id": 5, "level": "basic", "question": "テーブルの見出しセルを表すタグは？", "options": ["<th>", "<td>", "<tr>", "<thead>"], "answer": 0, "explanation": "<th> は見出しセル、<td> はデータセルです。" },
+  { "id": 6, "level": "basic", "question": "外部リンクで opener 経由の脆弱性を防ぐ属性値は？", "code": "<a href='...' target='_blank' rel='____'>", "options": ["noopener", "nofollow", "noreferrer_only", "sandbox"], "answer": 0, "explanation": "noopener（必要に応じて noreferrer）を指定します。" },
+  { "id": 7, "level": "basic", "question": "ドロップダウン選択欄を作る要素は？", "options": ["<select>", "<dropdown>", "<datalist>", "<combo>"], "answer": 0, "explanation": "<select> と <option> を組み合わせて使います。" },
+  { "id": 8, "level": "basic", "question": "複数行テキスト入力欄を作る要素は？", "options": ["<textarea>", "<input type='multi'>", "<multiline>", "<textbox>"], "answer": 0, "explanation": "複数行の入力には <textarea> を使います。" },
+  { "id": 9, "level": "basic", "question": "記事や独立した投稿単位を表す要素は？", "options": ["<article>", "<aside>", "<nav>", "<footer>"], "answer": 0, "explanation": "<article> は自己完結したコンテンツを表します。" },
+  { "id": 10, "level": "basic", "question": "補足情報やサイドバーを表す要素は？", "options": ["<aside>", "<main>", "<section>", "<header>"], "answer": 0, "explanation": "<aside> は本文と間接的に関連する補足領域です。" },
+  { "id": 11, "level": "intermediate", "question": "開閉可能なアコーディオンUIを作る要素の組み合わせは？", "options": ["<details> と <summary>", "<accordion> と <title>", "<fold> と <label>", "<dialog> と <open>"], "answer": 0, "explanation": "<details> の中に <summary> を置くと標準で開閉できます。" },
+  { "id": 12, "level": "intermediate", "question": "画面幅やDPIに応じて画像を出し分ける要素は？", "options": ["<picture>", "<canvas>", "<source-set>", "<figure>"], "answer": 0, "explanation": "<picture> と <source media='...'> でレスポンシブ画像を制御できます。" },
+  { "id": 13, "level": "intermediate", "question": "入力欄のプレースホルダと別で必須を示す属性は？", "options": ["required", "mandatory", "must", "valid"], "answer": 0, "explanation": "required 属性で送信時の必須チェックが有効になります。" },
+  { "id": 14, "level": "intermediate", "question": "ラベル要素とinputを明示的に紐づける属性は？", "code": "<label ____='mail'>メール</label>", "options": ["for", "target", "link", "idref"], "answer": 0, "explanation": "label の for 属性と input の id を一致させます。" },
+  { "id": 15, "level": "intermediate", "question": "スクリプトのHTML解析ブロックを防ぎつつ順序実行する属性は？", "code": "<script src='app.js' ____></script>", "options": ["defer", "async_sync", "inline", "lock"], "answer": 0, "explanation": "defer はHTMLパース完了後に記述順で実行します。" },
+  { "id": 16, "level": "intermediate", "question": "カスタムデータ属性の正しい命名プレフィックスは？", "options": ["data-", "custom-", "meta-", "x-"], "answer": 0, "explanation": "data- で始まる属性は JS の dataset から参照できます。" },
+  { "id": 17, "level": "intermediate", "question": "フォームの送信先URLを指定する属性は？", "code": "<form ____='/submit' method='post'>", "options": ["action", "to", "href", "endpoint"], "answer": 0, "explanation": "action 属性に送信先URLを指定します。" },
+  { "id": 18, "level": "intermediate", "question": "SVGの描画領域を定義する要素は？", "options": ["<svg>", "<vector>", "<draw>", "<path-root>"], "answer": 0, "explanation": "<svg> 内に <path> や <circle> を配置します。" },
+  { "id": 19, "level": "intermediate", "question": "モーダルダイアログを扱う標準要素は？", "options": ["<dialog>", "<modal>", "<popup>", "<sheet>"], "answer": 0, "explanation": "<dialog> は showModal() でモーダル表示できます。" },
+  { "id": 20, "level": "intermediate", "question": "検索エンジンにインデックスさせないmeta指定は？", "options": ["noindex", "nofollow-page", "hidden-bot", "skip-crawl"], "answer": 0, "explanation": "<meta name='robots' content='noindex'> で検索除外を指定します。" }
+]
