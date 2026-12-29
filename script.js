@@ -50,6 +50,11 @@ const LESSONS = {
   ]
 };
 
+const EXTERNAL_SOURCES = {
+  HTML: "./data/html_css.json",
+  CSS: "./data/html_css.json"
+};
+
 const GUIDES = {
   Python: [
     { title: "変数とf文字列", desc: "型宣言は不要。文字列の前に f を付けると変数をそのまま埋め込める。", code: "name = 'Aoi'\nscore = 92\nprint(f'{name}: {score}点')" },
@@ -104,6 +109,56 @@ let state = {
 
 let currentQuestion = null;
 
+function normalizeExternalQuestion(raw) {
+  if (!raw || typeof raw !== "object") return null;
+  if (Array.isArray(raw.choices) && typeof raw.ans === "number") {
+    return {
+      q: raw.q ?? raw.question ?? "",
+      code: raw.code ?? "",
+      choices: raw.choices,
+      ans: raw.ans,
+      tip: raw.tip ?? raw.explanation ?? ""
+    };
+  }
+  if (Array.isArray(raw.options) && typeof raw.answer === "number") {
+    return {
+      q: raw.question ?? "",
+      code: raw.code ?? "",
+      choices: raw.options,
+      ans: raw.answer,
+      tip: raw.explanation ?? ""
+    };
+  }
+  return null;
+}
+
+async function loadExternalLessons() {
+  const uniqueUrls = [...new Set(Object.values(EXTERNAL_SOURCES))];
+  const cache = new Map();
+
+  await Promise.all(
+    uniqueUrls.map(async (url) => {
+      try {
+        const res = await fetch(`${url}?v=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) return;
+        const data = await res.json();
+        if (Array.isArray(data)) {
+          cache.set(url, data.map(normalizeExternalQuestion).filter(Boolean));
+        }
+      } catch (_) {}
+    })
+  );
+
+  for (const [lang, url] of Object.entries(EXTERNAL_SOURCES)) {
+    const items = cache.get(url);
+    if (items && items.length > 0 && LESSONS[lang]) {
+      const existingPrompts = new Set(LESSONS[lang].map(item => item.q));
+      const merged = items.filter(item => !existingPrompts.has(item.q));
+      LESSONS[lang] = [...LESSONS[lang], ...merged];
+    }
+  }
+}
+
 function buildShuffledChoices(item) {
   const indexed = item.choices.map((text, idx) => ({ text, isCorrect: idx === item.ans }));
   for (let i = indexed.length - 1; i > 0; i--) {
@@ -123,6 +178,9 @@ function load() {
       const parsed = JSON.parse(raw);
       state = { ...state, ...parsed };
       if (!Array.isArray(state.mistakes)) state.mistakes = [];
+      for (const l of LANGS) {
+        if (!Array.isArray(state.solved[l])) state.solved[l] = [];
+      }
     }
   } catch (_) {}
 }
@@ -161,8 +219,8 @@ function renderQuizCard(targetLang, qIdx, posLabel, isReview) {
       <span class="badge ${isReview ? "review" : ""}">${isReview ? "🔁 復習中" : "📝 通常"} ・ ${targetLang}</span>
       <span>${posLabel}</span>
     </div>
-    <p class="prompt">${item.q}</p>
-    <pre>${escapeHtml(item.code)}</pre>
+    <p class="prompt">${escapeHtml(item.q)}</p>
+    ${item.code ? `<pre>${escapeHtml(item.code)}</pre>` : ""}
     <div class="choices" id="q-choices">
       ${shuffled.choices.map((c, i) => `<button class="choice" type="button" onclick="answer(${i})">${escapeHtml(c)}</button>`).join("")}
     </div>
@@ -289,3 +347,4 @@ if ("serviceWorker" in navigator) {
 
 load();
 renderAll();
+loadExternalLessons().then(() => renderAll());
