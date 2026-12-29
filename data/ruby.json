@@ -1,0 +1,22 @@
+[
+  { "id": 1, "level": "basic", "question": "配列の末尾に要素を追加する演算子はどれ？", "code": "nums ____ 4", "options": ["<<", "+=", "->", "append"], "answer": 0, "explanation": "Rubyでは <<（シャベル演算子）で配列末尾に破壊的追加がよく使われます。" },
+  { "id": 2, "level": "basic", "question": "配列の要素数を返すメソッドは？", "code": "[1, 2, 3].____", "options": ["length", "count_all", "len", "sizeof_ary"], "answer": 0, "explanation": "length または size（別名）で要素数を取得します。" },
+  { "id": 3, "level": "basic", "question": "ハッシュ（連想配列）のキー一覧を返すメソッドは？", "code": "{ a: 1, b: 2 }.____", "options": ["keys", "names", "index", "fields"], "answer": 0, "explanation": "Hash#keys でキー配列、Hash#values で値配列を得ます。" },
+  { "id": 4, "level": "basic", "question": "nilかどうかを判定するメソッドは？", "code": "x.____", "options": ["nil?", "null?", "empty_nil?", "none?"], "answer": 0, "explanation": "Rubyの述語メソッドは末尾に ? が付きます。" },
+  { "id": 5, "level": "basic", "question": "条件が偽のときに実行する制御構文は？", "code": "____ logged_in?\n  redirect_login\nend", "options": ["unless", "if_not", "except", "until_not"], "answer": 0, "explanation": "unless は !条件 と同等の読みやすい分岐です。" },
+  { "id": 6, "level": "basic", "question": "配列の各要素を変換して新配列を作るメソッドは？", "code": "[1, 2, 3].____ { |n| n * 2 }", "options": ["map", "each", "reduce", "tap"], "answer": 0, "explanation": "map（別名 collect）は変換結果の配列を返します。" },
+  { "id": 7, "level": "basic", "question": "範囲オブジェクト（1〜5、5を含む）の書き方は？", "options": ["1..5", "1...5", "1..=5", "range(1,5)"], "answer": 0, "explanation": ".. は終端を含む範囲、... は終端を含まない範囲です。" },
+  { "id": 8, "level": "basic", "question": "文字列を配列に分割するメソッドは？", "code": "\"a,b,c\".____(',')", "options": ["split", "explode", "chars_at", "divide"], "answer": 0, "explanation": "String#split で区切り文字ごとの配列になります。" },
+  { "id": 9, "level": "basic", "question": "配列の要素を区切り文字で結合するメソッドは？", "code": "['a', 'b'].____('-')", "options": ["join", "concat", "implode", "merge"], "answer": 0, "explanation": "Array#join で文字列に結合します。" },
+  { "id": 10, "level": "basic", "question": "クラスを定義するキーワードは？", "options": ["class", "struct_cls", "def_class", "type"], "answer": 0, "explanation": "class User ... end でクラスを定義します。" },
+  { "id": 11, "level": "intermediate", "question": "インスタンス変数の先頭に付ける記号は？", "code": "____name = name", "options": ["@", "@@", "$", "::"], "answer": 0, "explanation": "@name はインスタンス変数、@@ はクラス変数です。" },
+  { "id": 12, "level": "intermediate", "question": "ゲッター・セッターを自動生成するメソッドは？", "code": "____ :name", "options": ["attr_accessor", "property", "get_set", "field"], "answer": 0, "explanation": "attr_accessor で読み書き両用のアクセサを定義します。" },
+  { "id": 13, "level": "intermediate", "question": "nilのときだけ代入する演算子は？", "code": "cache ____ compute_value", "options": ["||=", "??=", "&&=", ":="], "answer": 0, "explanation": "||= は未定義または nil/false のときに右辺を代入します。" },
+  { "id": 14, "level": "intermediate", "question": "ブロックをProcとして受け取る引数修飾子は？", "code": "def run(____block)", "options": ["&", "*", "**", "@"], "answer": 0, "explanation": "&block を付けるとブロックをオブジェクトとして扱えます。" },
+  { "id": 15, "level": "intermediate", "question": "破壊的（元の値を変更する）メソッドの慣習的な記号は？", "code": "str.____", "options": ["!", "?", "=", "~"], "answer": 0, "explanation": "! は破壊的変更や例外発生版の慣習、? は真偽値返却です。" },
+  { "id": 16, "level": "intermediate", "question": "例外を捕捉する節の名前は？", "options": ["rescue", "catch", "except", "recover"], "answer": 0, "explanation": "begin ... rescue StandardError ... end を使います。" },
+  { "id": 17, "level": "intermediate", "question": "キーワード引数を定義する書き方は？", "code": "def greet(____)", "options": ["name:", "name=", ":name", "opt: name"], "answer": 0, "explanation": "name: で必須キーワード引数、name: 'ゲスト' で既定値付きになります。" },
+  { "id": 18, "level": "intermediate", "question": "配列の重複を取り除くメソッドは？", "code": "[1, 1, 2].____", "options": ["uniq", "distinct", "unique", "dedup"], "answer": 0, "explanation": "Array#uniq で重複要素を除去します。" },
+  { "id": 19, "level": "intermediate", "question": "メソッドの戻り値としてよく使われる暗黙ルールは？", "options": ["最後に評価された式が返る", "必ず return が必須", "常に nil が返る", "第1引数が返る"], "answer": 0, "explanation": "Rubyは明示的な return を書かなくても最終評価値が返ります。" },
+  { "id": 20, "level": "intermediate", "question": "名前空間やミックスインに使う構造は？", "options": ["module", "namespace", "trait", "package"], "answer": 0, "explanation": "module で名前空間や include 用のミックスインを作れます。" }
+]
