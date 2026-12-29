@@ -1,4 +1,4 @@
-const CACHE_NAME = "codedeck-v6";
+const CACHE_NAME = "codedeck-v7";
 const ASSETS = [
   "./",
   "./index.html",
@@ -6,7 +6,13 @@ const ASSETS = [
   "./script.js",
   "./manifest.json",
   "./icons/icon-192.svg",
-  "./data/html_css.json"
+  "./data/python.json",
+  "./data/html.json",
+  "./data/css.json",
+  "./data/javascript.json",
+  "./data/typescript.json",
+  "./data/ruby.json",
+  "./data/php.json"
 ];
 
 self.addEventListener("install", (event) => {
