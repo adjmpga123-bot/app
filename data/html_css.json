@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "level": "basic",
+    "question": "HTML5で文書がHTML5であることを宣言する記述はどれ？",
+    "options": ["<!DOCTYPE html>", "<html5>", "<meta charset=\"html5\">", "<?xml version=\"1.0\"?>"],
+    "answer": 0,
+    "explanation": "HTML5の文書型宣言は <!DOCTYPE html> です。"
+  },
+  {
+    "id": 2,
+    "level": "basic",
+    "question": "HTMLで最も大きな見出しを表すタグはどれ？",
+    "options": ["<head>", "<h1>", "<header>", "<h6>"],
+    "answer": 1,
+    "explanation": "見出しタグは h1〜h6 まであり、h1 が最も重要で大きな見出しを表します。"
+  },
+  {
+    "id": 3,
+    "level": "basic",
+    "question": "段落を表すHTMLタグはどれ？",
+    "options": ["<br>", "<p>", "<div>", "<span>"],
+    "answer": 1,
+    "explanation": "<p> は段落（paragraph）を表す要素です。"
+  },
+  {
+    "id": 4,
+    "level": "basic",
+    "question": "ハイパーリンクを作成するタグはどれ？",
+    "options": ["<link>", "<a>", "<href>", "<url>"],
+    "answer": 1,
+    "explanation": "リンクは <a> タグと href 属性を使って作成します。"
+  },
+  {
+    "id": 5,
+    "level": "basic",
+    "question": "画像を表示するために必須となる属性の組み合わせはどれ？",
+    "options": ["href と title", "src と alt", "url と name", "link と rel"],
+    "answer": 1,
+    "explanation": "<img> では画像パスの src と代替テキストの alt を指定するのが基本です。"
+  },
+  {
+    "id": 6,
+    "level": "basic",
+    "question": "順序なしリスト（箇条書き）を作るタグはどれ？",
+    "options": ["<ol>", "<ul>", "<li>", "<dl>"],
+    "answer": 1,
+    "explanation": "<ul> は順序なしリスト、その中の各項目は <li> で表します。"
+  },
+  {
+    "id": 7,
+    "level": "basic",
+    "question": "番号付きリストを作るタグはどれ？",
+    "options": ["<ul>", "<ol>", "<menu>", "<list>"],
+    "answer": 1,
+    "explanation": "<ol> は順序あり（番号付き）リストを表します。"
+  },
+  {
+    "id": 8,
+    "level": "basic",
+    "question": "HTMLで改行を入れるための空要素はどれ？",
+    "options": ["<hr>", "<br>", "<lb>", "<newline>"],
+    "answer": 1,
+    "explanation": "<br> はテキスト内の改行を表します。<hr> は区切り線です。"
+  },
+  {
+    "id": 9,
+    "level": "basic",
+    "question": "外部CSSファイルをHTMLに読み込む正しい記述はどれ？",
+    "options": ["<style src=\"style.css\">", "<link rel=\"stylesheet\" href=\"style.css\">", "<script href=\"style.css\">", "<css file=\"style.css\">"],
+    "answer": 1,
+    "explanation": "外部スタイルシートは <link rel=\"stylesheet\" href=\"style.css\"> で読み込みます。"
+  },
+  {
+    "id": 10,
+    "level": "basic",
+    "question": "文字コードをUTF-8に指定するmetaタグはどれ？",
+    "options": ["<meta encoding=\"utf-8\">", "<meta charset=\"UTF-8\">", "<meta lang=\"utf-8\">", "<meta type=\"utf-8\">"],
+    "answer": 1,
+    "explanation": "<meta charset=\"UTF-8\"> で文字エンコーディングを指定します。"
+  },
+  {
+    "id": 11,
+    "level": "basic",
+    "question": "HTMLコメントの正しい書き方はどれ？",
+    "options": ["// コメント", "/* コメント */", "<!-- コメント -->", "# コメント"],
+    "answer": 2,
+    "explanation": "HTMLのコメントは <!-- と --> で囲みます。"
+  },
+  {
+    "id": 12,
+    "level": "basic",
+    "question": "CSSコメントの正しい書き方はどれ？",
+    "options": ["<!-- コメント -->", "// コメント", "/* コメント */", "' コメント"],
+    "answer": 2,
+    "explanation": "CSSのコメントは /* と */ で囲みます。"
+  },
+  {
+    "id": 13,
+    "level": "basic",
+    "question": "CSSでクラス名「card」を指定するセレクタはどれ？",
+    "options": ["#card", ".card", "*card", "@card"],
+    "answer": 1,
+    "explanation": "クラスセレクタはドット（.）を先頭に付けます。# はIDセレクタです。"
+  },
+  {
+    "id": 14,
+    "level": "basic",
+    "question": "CSSでID「header」を指定するセレクタはどれ？",
+    "options": [".header", "#header", "$header", ":header"],
+    "answer": 1,
+    "explanation": "IDセレクタはシャープ（#）を先頭に付けます。"
+  },
+  {
+    "id": 15,
+    "level": "basic",
+    "question": "文字色を変更するCSSプロパティはどれ？",
+    "options": ["font-color", "text-color", "color", "foreground"],
+    "answer": 2,
+    "explanation": "文字色は color プロパティで指定します。"
+  },
+  {
+    "id": 16,
+    "level": "basic",
+    "question": "背景色を指定するCSSプロパティはどれ？",
+    "options": ["bg-color", "background-color", "surface-color", "fill"],
+    "answer": 1,
+    "explanation": "背景色は background-color（または background）で指定します。"
+  },
+  {
+    "id": 17,
+    "level": "basic",
+    "question": "要素の「内側」の余白を指定するプロパティはどれ？",
+    "options": ["margin", "padding", "gap", "inset"],
+    "answer": 1,
+    "explanation": "padding は枠線（border）の内側の余白、margin は外側の余白です。"
+  },
+  {
+    "id": 18,
+    "level": "basic",
+    "question": "要素の「外側」の余白を指定するプロパティはどれ？",
+    "options": ["padding", "margin", "outline", "spacing"],
+    "answer": 1,
+    "explanation": "margin は要素の外側の余白を指定します。"
+  },
+  {
+    "id": 19,
+    "level": "basic",
+    "question": "文字サイズを指定するCSSプロパティはどれ？",
+    "options": ["text-size", "font-size", "size", "type-scale"],
+    "answer": 1,
+    "explanation": "フォントサイズは font-size プロパティで指定します。"
+  },
+  {
+    "id": 20,
+    "level": "basic",
+    "question": "文字を太字にするCSSプロパティと値の組み合わせはどれ？",
+    "options": ["font-style: bold;", "font-weight: bold;", "text-weight: 700;", "font-bold: true;"],
+    "answer": 1,
+    "explanation": "太さは font-weight で指定します。bold は 700 相当です。"
+  },
+  {
+    "id": 21,
+    "level": "basic",
+    "question": "リンクを新しいタブで開くために<a>タグに付ける属性はどれ？",
+    "options": ["window=\"new\"", "target=\"_blank\"", "open=\"tab\"", "rel=\"new\""],
+    "answer": 1,
+    "explanation": "target=\"_blank\" を指定すると新しいタブ/ウィンドウで開きます。"
+  },
+  {
+    "id": 22,
+    "level": "basic",
+    "question": "ページ内のナビゲーションリンク群を表すセマンティック要素はどれ？",
+    "options": ["<menu>", "<nav>", "<aside>", "<section>"],
+    "answer": 1,
+    "explanation": "<nav> は主要なナビゲーションブロックを表すセマンティック要素です。"
+  },
+  {
+    "id": 23,
+    "level": "basic",
+    "question": "ページの主要コンテンツを囲む要素はどれ？",
+    "options": ["<main>", "<body>", "<article>", "<content>"],
+    "answer": 0,
+    "explanation": "<main> は文書内の中心的なコンテンツを表します。"
+  },
+  {
+    "id": 24,
+    "level": "basic",
+    "question": "フォームの入力欄を作るタグはどれ？",
+    "options": ["<field>", "<input>", "<textbox>", "<enter>"],
+    "answer": 1,
+    "explanation": "<input> は type 属性に応じてテキスト欄、チェックボックス、ボタンなどになります。"
+  },
+  {
+    "id": 25,
+    "level": "basic",
+    "question": "入力欄と紐づけるラベル要素はどれ？",
+    "options": ["<caption>", "<label>", "<tag>", "<legend>"],
+    "answer": 1,
+    "explanation": "<label for=\"id\"> を使うとクリック領域が広がり、アクセシビリティも向上します。"
+  },
+  {
+    "id": 26,
+    "level": "basic",
+    "question": "表（テーブル）の1行を表すタグはどれ？",
+    "options": ["<td>", "<th>", "<tr>", "<row>"],
+    "answer": 2,
+    "explanation": "<tr> は table row（行）、<td> はデータセル、<th> は見出しセルです。"
+  },
+  {
+    "id": 27,
+    "level": "basic",
+    "question": "CSSで要素を非表示にしつつレイアウト上のスペースも消す指定はどれ？",
+    "options": ["visibility: hidden;", "opacity: 0;", "display: none;", "clip-path: inset(100%);"],
+    "answer": 2,
+    "explanation": "display: none; は描画もレイアウト占有も行いません。visibility: hidden; は枠が残ります。"
+  },
+  {
+    "id": 28,
+    "level": "basic",
+    "question": "widthやheightにpaddingとborderを含めて計算させる指定はどれ？",
+    "options": ["box-sizing: content-box;", "box-sizing: border-box;", "box-model: total;", "layout: border;"],
+    "answer": 1,
+    "explanation": "box-sizing: border-box; にすると指定幅の中にpaddingとborderが収まります。"
+  },
+  {
+    "id": 29,
+    "level": "basic",
+    "question": "角丸を作るCSSプロパティはどれ？",
+    "options": ["corner-radius", "border-radius", "round-border", "edge-curve"],
+    "answer": 1,
+    "explanation": "border-radius で四隅の丸みを指定します。"
+  },
+  {
+    "id": 30,
+    "level": "basic",
+    "question": "フレックスボックスを有効にする指定はどれ？",
+    "options": ["display: flexbox;", "display: flex;", "layout: flex;", "position: flex;"],
+    "answer": 1,
+    "explanation": "親要素に display: flex; を指定するとフレックスコンテナになります。"
+  },
+  {
+    "id": 31,
+    "level": "basic",
+    "question": "Flexboxで主軸方向の揃え方を指定するプロパティはどれ？",
+    "options": ["align-items", "justify-content", "flex-wrap", "place-self"],
+    "answer": 1,
+    "explanation": "justify-content は主軸、align-items は交差軸の揃え方を制御します。"
+  },
+  {
+    "id": 32,
+    "level": "basic",
+    "question": "Flexboxで交差軸方向の揃え方を指定するプロパティはどれ？",
+    "options": ["justify-content", "align-items", "flex-direction", "order"],
+    "answer": 1,
+    "explanation": "align-items は交差軸（通常は縦方向）の揃え方を指定します。"
+  },
+  {
+    "id": 33,
+    "level": "basic",
+    "question": "CSS Gridを有効にする指定はどれ？",
+    "options": ["display: grid;", "display: table;", "grid: enable;", "layout: grid;"],
+    "answer": 0,
+    "explanation": "親要素に display: grid; を指定してグリッドレイアウトを使います。"
+  },
+  {
+    "id": 34,
+    "level": "basic",
+    "question": "ルート要素（<html>）のフォントサイズを基準にする単位はどれ？",
+    "options": ["em", "rem", "vh", "ch"],
+    "answer": 1,
+    "explanation": "rem は root em の略で、<html> の font-size を基準にします。"
+  },
+  {
+    "id": 35,
+    "level": "basic",
+    "question": "ビューポートの高さの1%を表す単位はどれ？",
+    "options": ["vw", "vh", "%", "vmin"],
+    "answer": 1,
+    "explanation": "vh は viewport height の1%、vw は viewport width の1%です。"
+  },
+  {
+    "id": 36,
+    "level": "basic",
+    "question": "モバイル対応で画面幅に合わせるために必要なmetaタグはどれ？",
+    "options": ["<meta name=\"mobile\">", "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">", "<meta name=\"responsive\">", "<meta name=\"scale\" content=\"1\">"],
+    "answer": 1,
+    "explanation": "viewport の width=device-width, initial-scale=1.0 がレスポンシブの基本です。"
+  },
+  {
+    "id": 37,
+    "level": "basic",
+    "question": "メディアクエリで画面幅600px以下に適用する書き方はどれ？",
+    "options": ["@media (min-width: 600px) {}", "@media (max-width: 600px) {}", "@screen (max: 600px) {}", "@responsive 600px {}"],
+    "answer": 1,
+    "explanation": "max-width: 600px は「600px以下」の条件になります。"
+  },
+  {
+    "id": 38,
+    "level": "basic",
+    "question": "要素をスクロール位置に固定しつつ通常フローの領域も保つpositionはどれ？",
+    "options": ["static", "relative", "absolute", "sticky"],
+    "answer": 3,
+    "explanation": "position: sticky; は通常配置から始まり、しきい値に達すると固定されます。"
+  },
+  {
+    "id": 39,
+    "level": "basic",
+    "question": "重なり順（前後関係）を指定するCSSプロパティはどれ？",
+    "options": ["z-index", "layer-order", "depth", "stack"],
+    "answer": 0,
+    "explanation": "z-index は positioned 要素や flex/grid アイテムの重なり順を指定します。"
+  },
+  {
+    "id": 40,
+    "level": "basic",
+    "question": "ホバー時のスタイルを指定する擬似クラスはどれ？",
+    "options": [":active", ":hover", ":focus", ":visited"],
+    "answer": 1,
+    "explanation": ":hover はマウスポインタが要素に乗っている状態をMATCHします。"
+  },
+  {
+    "id": 41,
+    "level": "basic",
+    "question": "要素の直前に疑似要素を生成する記述はどれ？",
+    "options": ["::before", ":prepend", "::start", ":first-child"],
+    "answer": 0,
+    "explanation": "::before は content プロパティと組み合わせて要素の前に装飾を挿入します。"
+  },
+  {
+    "id": 42,
+    "level": "basic",
+    "question": "CSS変数を定義するときの接頭辞はどれ？",
+    "options": ["$", "@", "--", "%"],
+    "answer": 2,
+    "explanation": "カスタムプロパティ（CSS変数）は --主語: 値; の形式で定義し、var(--主語) で参照します。"
+  },
+  {
+    "id": 43,
+    "level": "basic",
+    "question": "テキストの水平揃えを中央にする指定はどれ？",
+    "options": ["align-text: center;", "text-align: center;", "justify: center;", "font-align: center;"],
+    "answer": 1,
+    "explanation": "text-align: center; でインライン内容やテキストを中央揃えにします。"
+  },
+  {
+    "id": 44,
+    "level": "basic",
+    "question": "下線などのテキスト装飾を消す指定はどれ？",
+    "options": ["text-decoration: none;", "underline: none;", "font-decoration: off;", "border-bottom: none;"],
+    "answer": 0,
+    "explanation": "リンクの下線を消すときなどに text-decoration: none; を使います。"
+  },
+  {
+    "id": 45,
+    "level": "basic",
+    "question": "要素の透過度（0〜1）を指定するプロパティはどれ？",
+    "options": ["alpha", "opacity", "transparent", "visibility"],
+    "answer": 1,
+    "explanation": "opacity: 0; で完全透明、opacity: 1; で不透明になります。"
+  },
+  {
+    "id": 46,
+    "level": "basic",
+    "question": "画像のアスペクト比を保ちつつ枠いっぱいにトリミングして収める指定はどれ？",
+    "options": ["object-fit: cover;", "object-fit: contain;", "background-size: auto;", "resize: fill;"],
+    "answer": 0,
+    "explanation": "object-fit: cover; は比率を維持したまま領域を覆います。"
+  },
+  {
+    "id": 47,
+    "level": "basic",
+    "question": "CSSプロパティの変化を滑らかにアニメーションさせるプロパティはどれ？",
+    "options": ["animation-ease", "transition", "morph", "tween"],
+    "answer": 1,
+    "explanation": "transition で対象プロパティ・時間・イージングを指定して滑らかに変化させます。"
+  },
+  {
+    "id": 48,
+    "level": "basic",
+    "question": "複数行テキストやはみ出た要素のスクロール制御を行うプロパティはどれ？",
+    "options": ["overflow", "scroll", "clip", "wrap"],
+    "answer": 0,
+    "explanation": "overflow: auto / hidden / scroll などで領域外のはみ出しを制御します。"
+  },
+  {
+    "id": 49,
+    "level": "basic",
+    "question": "チェックボックスを作る<input>のtype属性はどれ？",
+    "options": ["check", "checkbox", "toggle", "tick"],
+    "answer": 1,
+    "explanation": "<input type=\"checkbox\"> でチェックボックスを作成します。"
+  },
+  {
+    "id": 50,
+    "level": "basic",
+    "question": "フォーム送信ボタンを作る要素として適切なのはどれ？",
+    "options": ["<button type=\"submit\">", "<a type=\"submit\">", "<label type=\"submit\">", "<form type=\"button\">"],
+    "answer": 0,
+    "explanation": "フォーム送信には <button type=\"submit\"> または <input type=\"submit\"> を使います。"
+  }
+]
