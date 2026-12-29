@@ -51,8 +51,13 @@ const LESSONS = {
 };
 
 const EXTERNAL_SOURCES = {
-  HTML: "./data/html_css.json",
-  CSS: "./data/html_css.json"
+  Python: "./data/python.json",
+  HTML: "./data/html.json",
+  CSS: "./data/css.json",
+  JavaScript: "./data/javascript.json",
+  TypeScript: "./data/typescript.json",
+  Ruby: "./data/ruby.json",
+  PHP: "./data/php.json"
 };
 
 const GUIDES = {
@@ -204,9 +209,11 @@ function load() {
     }
   } catch (_) {}
 }
+
 function save() {
   try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (_) {}
 }
+
 function keyMatch(m, lang, idx) { return m.lang === lang && m.idx === idx; }
 function setMode(mode) { state.mode = mode; state.reviewIndex = 0; save(); renderAll(); }
 function selectLang(lang) { state.lang = lang; state.qIndex = 0; if (state.mode === "review") state.mode = "quiz"; save(); renderAll(); }
