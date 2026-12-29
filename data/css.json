@@ -1,0 +1,22 @@
+[
+  { "id": 1, "level": "basic", "question": "要素の枠線を描画するプロパティは？", "options": ["border", "frame", "stroke", "edge"], "answer": 0, "explanation": "border で太さ・スタイル・色をまとめて指定します。" },
+  { "id": 2, "level": "basic", "question": "行間を指定するCSSプロパティは？", "options": ["line-height", "text-gap", "leading", "row-space"], "answer": 0, "explanation": "line-height で行の高さを調整します。" },
+  { "id": 3, "level": "basic", "question": "要素を画面に対して固定配置するpositionは？", "options": ["fixed", "static", "relative", "sticky"], "answer": 0, "explanation": "position: fixed; はビューポート基準で固定されます。" },
+  { "id": 4, "level": "basic", "question": "中央寄せ（ブロック要素を左右均等）にするmarginは？", "code": "margin: 0 ____;", "options": ["auto", "center", "middle", "equal"], "answer": 0, "explanation": "幅を指定したブロック要素に margin: 0 auto; で左右中央になります。" },
+  { "id": 5, "level": "basic", "question": "ドロップシャドウ（要素の影）を付けるプロパティは？", "options": ["box-shadow", "drop-shadow", "shadow-box", "elevation"], "answer": 0, "explanation": "要素の箱に影を付けるには box-shadow を使います。" },
+  { "id": 6, "level": "basic", "question": "テキストを大文字変換するプロパティは？", "code": "text-transform: ____;", "options": ["uppercase", "capitalize-all", "big", "caps"], "answer": 0, "explanation": "text-transform: uppercase; で大文字表示になります。" },
+  { "id": 7, "level": "basic", "question": "Flexboxで折り返しを許可するプロパティは？", "code": "flex-wrap: ____;", "options": ["wrap", "break", "multi", "flow"], "answer": 0, "explanation": "flex-wrap: wrap; で入りきらないアイテムを折り返します。" },
+  { "id": 8, "level": "basic", "question": "Gridで列数を定義するプロパティは？", "options": ["grid-template-columns", "grid-columns", "columns", "grid-cols"], "answer": 0, "explanation": "grid-template-columns: repeat(3, 1fr); のように指定します。" },
+  { "id": 9, "level": "basic", "question": "フォーカス時にアウトラインを表示する擬似クラスは？", "options": [":focus", ":hover", ":target", ":active"], "answer": 0, "explanation": ":focus はキーボード操作やタップで選択中の状態に一致します。" },
+  { "id": 10, "level": "basic", "question": "子要素のn番目に一致する擬似クラスは？", "options": [":nth-child()", ":child-at()", ":index()", ":item()"], "answer": 0, "explanation": ":nth-child(2n) などで交互の行スタイルなどに使えます。" },
+  { "id": 11, "level": "intermediate", "question": "最小値・推奨値・最大値を同時に指定する関数は？", "code": "font-size: ____(1rem, 2.5vw, 1.5rem);", "options": ["clamp", "minmax", "fit", "range"], "answer": 0, "explanation": "clamp(min, preferred, max) で滑らかなレスポンシブ文字サイズが作れます。" },
+  { "id": 12, "level": "intermediate", "question": "背面の要素をぼかす半透明表現に使うプロパティは？", "options": ["backdrop-filter", "filter-bg", "blur-layer", "glass"], "answer": 0, "explanation": "backdrop-filter: blur(12px); でグラスモーフィズムが作れます。" },
+  { "id": 13, "level": "intermediate", "question": "アスペクト比を固定するプロパティは？", "code": "aspect-ratio: ____;", "options": ["16 / 9", "ratio(16,9)", "16:9", "box(16,9)"], "answer": 0, "explanation": "aspect-ratio: 16 / 9; で縦横比を維持できます。" },
+  { "id": 14, "level": "intermediate", "question": "CSSアニメーションのキーフレームを定義する規則は？", "options": ["@keyframes", "@animation", "@frames", "@timeline"], "answer": 0, "explanation": "@keyframes 名前 { from {} to {} } でアニメーションを定義します。" },
+  { "id": 15, "level": "intermediate", "question": "ユーザーのOSダークモード設定を検知するメディアクエリは？", "options": ["@media (prefers-color-scheme: dark)", "@media (theme: dark)", "@dark-mode {}", "@color-scheme dark"], "answer": 0, "explanation": "prefers-color-scheme: dark でシステムテーマに追従できます。" },
+  { "id": 16, "level": "intermediate", "question": "指定したセレクタ以外を除外する擬似クラスは？", "options": [":not(.active)", ":except(.active)", ":skip(.active)", ":without(.active)"], "answer": 0, "explanation": ":not() で条件に当てはまらない要素を指定できます。" },
+  { "id": 17, "level": "intermediate", "question": "はみ出たテキストを三点リーダー（...）にする組み合わせは？", "options": ["text-overflow: ellipsis;", "overflow-dots: true;", "truncate: ellipsis;", "wrap: dots;"], "answer": 0, "explanation": "white-space: nowrap; overflow: hidden; text-overflow: ellipsis; が定番です。" },
+  { "id": 18, "level": "intermediate", "question": "親要素のスクロールを他領域に波及させない指定は？", "options": ["overscroll-behavior: contain;", "scroll-lock: true;", "overscroll: stop;", "wheel-chain: none;"], "answer": 0, "explanation": "モーダル内のスクロールが背面ページへ抜けるのを防げます。" },
+  { "id": 19, "level": "intermediate", "question": "カスタムプロパティのフォールバック値を指定する書き方は？", "code": "color: var(--fg, ____);", "options": ["#fff", "default(#fff)", "or(#fff)", "fallback(#fff)"], "answer": 0, "explanation": "var(--変数, 代替値) で未定義時の色を指定できます。" },
+  { "id": 20, "level": "intermediate", "question": "ポインタ操作を無効化する指定は？", "options": ["pointer-events: none;", "click-events: off;", "user-select: none;", "touch-action: none;"], "answer": 0, "explanation": "pointer-events: none; でクリックやホバーを透過させます。" }
+]
