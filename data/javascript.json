@@ -1,0 +1,22 @@
+[
+  { "id": 1, "level": "basic", "question": "配列の末尾に要素を追加するメソッドは？", "code": "arr.____(4)", "options": ["push", "append", "add", "insert"], "answer": 0, "explanation": "JSの配列は push() で末尾に追加します。" },
+  { "id": 2, "level": "basic", "question": "条件に合う要素だけを抽出して新配列を返すメソッドは？", "code": "nums.____(n => n > 2)", "options": ["filter", "where", "select", "findAll"], "answer": 0, "explanation": "filter() は条件を満たす要素を集めた新配列を返します。" },
+  { "id": 3, "level": "basic", "question": "配列を1つの値に集約するメソッドは？", "code": "nums.____((acc, n) => acc + n, 0)", "options": ["reduce", "fold", "sum", "aggregate"], "answer": 0, "explanation": "reduce() は初期値とコールバックで累積値を計算します。" },
+  { "id": 4, "level": "basic", "question": "JSON文字列をオブジェクトに変換するメソッドは？", "code": "JSON.____(text)", "options": ["parse", "stringify", "decode", "fromJSON"], "answer": 0, "explanation": "JSON.parse() で文字列→JS値、stringify() で逆変換します。" },
+  { "id": 5, "level": "basic", "question": "配列やオブジェクトを展開する演算子は？", "code": "const copy = [____arr];", "options": ["...", "**", "&&", "??"], "answer": 0, "explanation": "... はスプレッド構文（または残余引数）です。" },
+  { "id": 6, "level": "basic", "question": "テンプレートリテラルで式を埋め込む記法は？", "code": "`合計: ${total}`", "options": ["${式}", "#{式}", "{{式}}", "%(式)"], "answer": 0, "explanation": "バッククォート文字列内で ${式} を使います。" },
+  { "id": 7, "level": "basic", "question": "配列に特定の値が含まれるか判定するメソッドは？", "code": "list.____('admin')", "options": ["includes", "contains", "has", "exists"], "answer": 0, "explanation": "includes() は真偽値（true/false）を返します。" },
+  { "id": 8, "level": "basic", "question": "ネストしたプロパティを安全に参照する演算子は？", "code": "user?.profile?.name", "options": ["?.", "??", "!.", "::"], "answer": 0, "explanation": "オプショナルチェイニング ?. は null/undefined で落ちずに undefined を返します。" },
+  { "id": 9, "level": "basic", "question": "DOM要素をCSSセレクタで1つ取得するメソッドは？", "code": "document.____('.card')", "options": ["querySelector", "getElement", "findSelector", "selectOne"], "answer": 0, "explanation": "querySelector() は最初に一致する要素を返します。" },
+  { "id": 10, "level": "basic", "question": "イベントリスナを登録するメソッドは？", "code": "btn.____('click', handler)", "options": ["addEventListener", "onEvent", "attachEvent", "listen"], "answer": 0, "explanation": "addEventListener('イベント名', 関数) が標準です。" },
+  { "id": 11, "level": "intermediate", "question": "すべてのPromiseが完了するのを待つメソッドは？", "code": "await Promise.____([p1, p2])", "options": ["all", "race", "any", "join"], "answer": 0, "explanation": "Promise.all() は全成功で結果配列を返し、1つでも失敗すると reject します。" },
+  { "id": 12, "level": "intermediate", "question": "オブジェクトのキー配列を取得するメソッドは？", "code": "Object.____(user)", "options": ["keys", "fields", "names", "props"], "answer": 0, "explanation": "Object.keys()、Object.values()、Object.entries() を使います。" },
+  { "id": 13, "level": "intermediate", "question": "配列の重複をSetを使って消す書き方は？", "code": "[...new Set(arr)]", "options": ["[...new Set(arr)]", "Array.unique(arr)", "arr.distinct()", "Set.from(arr)"], "answer": 0, "explanation": "Set で重複を除去し、スプレッド構文で配列に戻します。" },
+  { "id": 14, "level": "intermediate", "question": "分割代入で残りのプロパティをまとめる書き方は？", "code": "const { id, ____rest } = user;", "options": ["...", "*", "&", "#"], "answer": 0, "explanation": "...rest で残りのキーを別オブジェクトに集めます。" },
+  { "id": 15, "level": "intermediate", "question": "タイマーIDを解除する関数は？", "code": "clearTimeout(____)", "options": ["timerId", "0", "true", "reset"], "answer": 0, "explanation": "setTimeout() の戻り値を clearTimeout() に渡します。" },
+  { "id": 16, "level": "intermediate", "question": "ESモジュールで外部へ公開するキーワードは？", "options": ["export", "public", "expose", "module"], "answer": 0, "explanation": "export 付けた関数や定数を別ファイルから import できます。" },
+  { "id": 17, "level": "intermediate", "question": "文字列の前後の空白を削除するメソッドは？", "code": "\"  hi  \".____()", "options": ["trim", "strip", "clean", "squeeze"], "answer": 0, "explanation": "trim() は先頭と末尾の空白文字を取り除きます。" },
+  { "id": 18, "level": "intermediate", "question": "配列の最初の要素を取り出して削除するメソッドは？", "code": "arr.____()", "options": ["shift", "pop", "unshift", "slice"], "answer": 0, "explanation": "shift() は先頭削除、unshift() は先頭追加です。" },
+  { "id": 19, "level": "intermediate", "question": "デフォルトのイベント動作を抑止するメソッドは？", "code": "e.____()", "options": ["preventDefault", "stopEvent", "cancel", "blockDefault"], "answer": 0, "explanation": "フォーム送信やリンク遷移の既定動作を止めます。" },
+  { "id": 20, "level": "intermediate", "question": "数値配列を昇順ソートするときの比較関数は？", "code": "nums.sort((a, b) => ____)", "options": ["a - b", "b - a", "a > b", "a === b"], "answer": 0, "explanation": "a - b で昇順、b - a で降順になります。" }
+]
