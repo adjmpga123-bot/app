@@ -1,6 +1,6 @@
-const CACHE_NAME = "codedeck-v4";
+const CACHE_NAME = "codedeck-v5";
 const ASSETS = [
-  "./data/html_css.json",
+  "./",
   "./index.html",
   "./style.css",
   "./script.js",
